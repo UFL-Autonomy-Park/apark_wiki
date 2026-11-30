@@ -1,7 +1,7 @@
 ---
 title: Edit the Wiki
 author: Max Gardenswartz
-updated: 2026-10-21
+updated: 2026-11-30
 status: active
 assisted_by: Claude
 glance: >-
@@ -171,22 +171,23 @@ git lfs ls-files
 
 ## Publish Your Changes
 
-Stage all changes
+Stage all changes:
 
 ```bash
-git add 
+git add .
 ```
 
-Commmit changes
+Commit changes:
 
 ```bash
 git commit -m "docs: <what you changed and why>"
 ```
 
-Push changes
+Push changes:
 
 ```bash
-git push -u origin <branch-name>
+git push
 ```
+
 - **Write what and why** in the commit message. Start it with `docs:` for content, `fix:` for corrections, or `feat:` for new sections in the style of [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/#specification).
 - **Update the page when you change a robot.** If you changed a robot's configuration, network, or software, document it here. Anyone who inherits the robot depends on it.
