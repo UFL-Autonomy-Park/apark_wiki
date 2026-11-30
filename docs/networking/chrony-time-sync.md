@@ -11,8 +11,6 @@ glance: >-
 
 Every computer that runs ROS 2 nodes for the lab runs **chrony**: the Homebrew Jetsons, the ground station computers, and the discovery server. The discovery server (`192.168.1.201` on the Autonomy Park network) is the time server. It syncs to the internet and serves time to the network. Everything else syncs to it.
 
-This page is adapted from [TIME_SYNC.md](https://github.com/UFL-Autonomy-Park/homebrew_docker/blob/main/docs/TIME_SYNC.md) in `homebrew_docker`.
-
 ## Why
 
 * **Message ages are computed across machines.** MAVROS stamps PX4 data with the Jetson's clock. A node on a ground computer compares that stamp with its own clock, so any offset between the two clocks goes straight into the computed age.
