@@ -7,7 +7,7 @@ Read these before changing anything:
 
 Hard rules:
 
-- Work on a branch. Never commit to `main` (it auto-publishes). Small, single-purpose commits.
+- Branching is not required; committing to `main` is fine. Pushing `main` publishes the site, so push only when Max says to. Small, single-purpose commits.
 - Never invent commands, parameters, IP addresses, or safety guidance. If unsure, write "unknown" and add a question to `meta/TASKS.md`.
 - The repo and site are public. No passwords, tokens, 2FA details, or personal data beyond what the maintainer approved.
 - Never write security findings, or how credentials are arranged, into any tracked file. If `meta/private/` exists (local, gitignored), read it for open security items; keep such notes only there. Do not push or merge `overhaul/foundation` until Max has approved cleaning its history (see `meta/private/SECURITY.md`).
