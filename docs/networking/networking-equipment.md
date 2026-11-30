@@ -10,7 +10,7 @@ glance: >-
   The Autonomy Park's UniFi (Ubiquiti) switches, access points, and gateway, and how they connect. Includes how to read the UniFi device list.
 ---
 
-All our networking equipment is Ubiquiti. It is managed in the UniFi network console (see [Reserving a Static IP Address](reserving-a-static-ip-address.md)).
+All our networking equipment is Ubiquiti. It is managed in the UniFi network console (see [IP Reservations](ip-reservations.md#reserving-a-static-ip-address)).
 
 ## Autonomy Park
 

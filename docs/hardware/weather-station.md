@@ -16,7 +16,7 @@ The Autonomy Park has an anemometer (wind) and a barometer (pressure). Both are 
 
 NPort 5150A
 
-It has a web portal as its IP. For IPs, see [IP Reservations](../software/ip-reservations.md).
+It has a web portal as its IP. For IPs, see [IP Reservations](../networking/ip-reservations.md).
 
 ## Barometer
 

@@ -132,14 +132,13 @@ nav:
   - Networking:
       - Networking Equipment: networking/networking-equipment.md
       - Networking Setup (Indoor Lab): networking/networking-setup-indoor-lab.md
-      - Reserving a Static IP Address: networking/reserving-a-static-ip-address.md
+      - IP Reservations: networking/ip-reservations.md
       - Chrony Time Sync: networking/chrony-time-sync.md
       - ZeroTier VPN Install: networking/zerotier-vpn-install.md
       - File Backup Server: networking/file-backup-server.md
       - NTRIP Caster for RTK on Quadcopters: networking/ntrip-caster-for-rtk-on-quadcopters.md
   - Software:
       - Software We Use: software/software-we-use.md
-      - IP Reservations: software/ip-reservations.md
       - Quadcopter Flight Practice: software/quadcopter-flight-practice.md
       - Upgrading ROS 2: software/upgrading-ros-2.md
       - AI for Debugging Jetsons: software/ai-for-debugging-jetsons.md

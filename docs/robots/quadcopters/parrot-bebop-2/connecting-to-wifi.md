@@ -48,7 +48,7 @@ cd multiple_bebops
   IP: 192.168.1.1XX
   ```
 
-- The IP must be in the correct range—refer to [IP Reservations](../../../software/ip-reservations.md).
+- The IP must be in the correct range—refer to [IP Reservations](../../../networking/ip-reservations.md).
 - After configuring, **add the new IP** to the reservations list.
 
 ---
@@ -149,7 +149,7 @@ Unplug the USB and restart the drone.
 ### Assign Static IP to Bebop
 
 
-Now,the Bebop will show up on the TP-Link portal. Once the Bebop connects, log into the router and assign the IP reservation for the desired address under Advanced -> DHCP Server. **Don't forget to add the IP to the Google Sheet! (see [IP Reservations](../../../software/ip-reservations.md))**
+Now,the Bebop will show up on the TP-Link portal. Once the Bebop connects, log into the router and assign the IP reservation for the desired address under Advanced -> DHCP Server. **Don't forget to add the IP to the Google Sheet! (see [IP Reservations](../../../networking/ip-reservations.md))**
 
 ---
 

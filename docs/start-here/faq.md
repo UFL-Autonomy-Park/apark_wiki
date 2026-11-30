@@ -55,7 +55,7 @@ It is due west of the Autonomy Park, on the north side of the Student Design bui
 
 ## Where Do I Find a Device's IP Address?
 
-See [IP Reservations](../software/ip-reservations.md).
+See [IP Reservations](../networking/ip-reservations.md).
 
 ## How Do I Fix a Mistake on This Wiki?
 

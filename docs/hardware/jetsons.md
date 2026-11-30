@@ -23,7 +23,7 @@ A Jetson lets a robot run high-compute autonomous programs on board, instead of 
 
 ## Use a Jetson That Is Already Set Up
 
-Most Jetsons are already flashed. To use one, connect it to Ethernet and SSH in, finding its IP address on the Client Devices page of the UniFi gateway. Or connect a keyboard, mouse, and monitor. The Jetsons' IP addresses are on [IP Reservations](../software/ip-reservations.md).
+Most Jetsons are already flashed. To use one, connect it to Ethernet and SSH in, finding its IP address on the Client Devices page of the UniFi gateway. Or connect a keyboard, mouse, and monitor. The Jetsons' IP addresses are on [IP Reservations](../networking/ip-reservations.md).
 
 A Jetson in the Indoor Lab needs Ethernet with Internet access, or its Wi-Fi changed, to download anything: the Indoor Lab network has no Internet. See [Networking Setup (Indoor Lab)](../networking/networking-setup-indoor-lab.md).
 
@@ -123,7 +123,7 @@ The Jetson is now ready for commissioning. To log in, connect it to a display an
 
 #### Set the IP Before the Hostname
 
-Jetsons are finicky. Set the Jetson's IP address **before** you change its hostname. At the Autonomy Park, see [Reserving a Static IP Address](../networking/reserving-a-static-ip-address.md).
+Jetsons are finicky. Set the Jetson's IP address **before** you change its hostname. At the Autonomy Park, see [Reserving a Static IP Address](../networking/ip-reservations.md#reserving-a-static-ip-address).
 
 #### The apt Sources Are Messed Up
 

@@ -669,6 +669,13 @@ Proposal (to review when we get to it):
 - **Open:** Q84 to Q87.
 - Max:
 
+### T-162 Merge IP Reservations into Networking (2026-11-30) — `REVIEW`
+- Max 2026-11-30: move IP Reservations from Software to Networking and combine it with Reserving a Static IP Address; the page is called "IP Reservations".
+- Done: one page, `networking/ip-reservations.md` (sheet buttons at the top, then a "Reserving a Static IP Address" section with the UniFi steps); `software/ip-reservations.md` and `networking/reserving-a-static-ip-address.md` removed; nav updated (Networking, in the old Reserving slot); every link fixed (links that pointed to the steps go to `#reserving-a-static-ip-address`). No redirects (old links are not maintained).
+- Commits: `git log --grep='T-162'`.
+- How to verify: Networking > IP Reservations in the nav; Software no longer lists it; the links from Jetsons (both), Networking Equipment and the FAQ land on the right place; `uv run mkdocs build` shows no `WARNING`.
+- Max:
+
 ### T-160 Max's tenth batch (2026-11-10): Indoor Lab facts, Astro readiness, config files — `APPROVED`
 - Max 2026-11-10: T-044 (20 OptiTrack Prime 17W mounted; spares' location unknown), T-027 (`NCRLab` and `NCRLab_5GHz`), T-142 (Indoor Lab ammo can on a bottom shelf), T-131 (USW Lite 19 PoE, U7 Pro, Cloud Gateway Ultra; the UniFi list is still missing), T-150 (`main.cal` is the Indoor Lab calibration; it is already on the Motive computer in `C:\Motive 2.02 NCR Calibration Files`; new spaces need new calibrations), T-094 (three netplan files). T-118 and T-056 done by Max. Q86 (astro1 ready; astro2 flies but its remote has range issues; astro3 in storage), Q89 (5 MB/s; names checked against the v1.16.2 source: `MC_AIRMODE`, `MC_BAT_SCALE_EN`, `MPC_THR_HOVER` and `SDLOG_PROFILE` are real, `BAT_SCALE_EN` and `MC_AIRMODE_EN` are not), Q90 (assigned to Brandon, in the note on Go1).
 - Config files in `docs/networking/configs/`, copied byte for byte (the XMLs are identical to the originals; do not edit them, not even the spacing): `indoor-lab-superclient-config.xml` (was `uf_fastdds_profile.xml`), `autonomy-park-superclient-config.xml`, and three netplan files named for their computers.
