@@ -2,7 +2,6 @@
 title: Arm-Motor Subassembly Instructions
 author: "Mingyuan (Damian) Gao"
 updated: 2026-10-21
-assisted_by: Claude
 applies_to: [apark]
 glance: >-
   Assemble one Homebrew arm and motor. This is a step in building a Homebrew.

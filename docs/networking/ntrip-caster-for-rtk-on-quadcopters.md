@@ -3,7 +3,6 @@ title: NTRIP Caster for RTK on Quadcopters
 author: Max Gardenswartz
 updated: 2026-11-10
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   How the Autonomy Park's local NTRIP caster is built from the Emlid RS3 and RTKLIB's str2str, so the quadcopters get RTK corrections over the network. Reference only: the caster is already running.
 ---

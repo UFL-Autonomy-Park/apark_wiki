@@ -4,7 +4,6 @@ author: Max Gardenswartz
 updated: 2026-11-10
 status: active
 applies_to: [indoor-lab]
-assisted_by: Claude
 glance: >-
   How to run autonomous code on a Bebop in the Indoor Lab with the bebop_common repository, with a video that also covers the mocap setup.
 ---

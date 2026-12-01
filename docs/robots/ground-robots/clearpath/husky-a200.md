@@ -3,7 +3,6 @@ title: Husky A200
 author: "Wyatt Cross, Max Gardenswartz"
 updated: 2026-11-06
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   The Clearpath Husky A200, our large wheeled ground robot: its startup video and manual.
 ---

@@ -3,7 +3,6 @@ title: Harness
 author: Max Gardenswartz, Wyatt Cross
 updated: 2026-11-18
 applies_to: [indoor-lab]
-assisted_by: Claude
 glance: >-
   A harness lets you test a low-level motor controller (for example, reinforcement learning) on a Go1 or B1 safely.
 ---

@@ -3,7 +3,6 @@ title: Service and Repair Manual
 author: "Nicklaus Witham, Mingyuan (Damian) Gao, Max Gardenswartz"
 updated: 2026-10-21
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   How to repair common mechanical failures on a Homebrew, starting with the landing gear.
 ---

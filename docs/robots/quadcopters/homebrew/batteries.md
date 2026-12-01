@@ -2,7 +2,6 @@
 title: Batteries
 author: "Max Gardenswartz"
 updated: 2026-11-10
-assisted_by: Claude
 applies_to: [apark, indoor-lab]
 glance: >-
   The Homebrews fly on 6S LiPo batteries. No one has counted them, and track each pack's cycles on its plastic sheet.

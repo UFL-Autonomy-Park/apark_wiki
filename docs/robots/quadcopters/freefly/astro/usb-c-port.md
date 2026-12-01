@@ -3,7 +3,6 @@ title: USB-C Port
 author: "Max Gardenswartz"
 updated: 2026-11-06
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   Where the USB-C port is on an Astro and how to reach it.
 ---

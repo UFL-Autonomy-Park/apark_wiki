@@ -5,7 +5,6 @@ updated: 2026-11-03
 status: draft
 status_note: Written from Max's notes. The commands are the standard PX4 ones. The macOS tab has not been run by the lab.
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   How to build PX4 firmware for the Homebrews, for any future version or to get an old one. The official guide is almost enough; this page fills the gap.
 ---

@@ -4,7 +4,6 @@ author: Max Gardenswartz
 updated: 2026-11-06
 status: active
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   Every computer that runs our ROS 2 nodes syncs its clock with chrony to the discovery server, which serves time to the Autonomy Park network. How to set up the server and the clients.
 ---

@@ -4,7 +4,6 @@ author: Max Gardenswartz
 updated: 2026-11-10
 status: active
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   A Homebrew gets RTK corrections automatically once the ground station is on, homebrew_docker is set up, and the parameters are set.
 ---

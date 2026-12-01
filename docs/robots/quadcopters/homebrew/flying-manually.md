@@ -2,7 +2,6 @@
 title: Flying Manually
 author: "Max Gardenswartz"
 updated: 2026-11-10
-assisted_by: Claude
 applies_to: [apark]
 glance: >-
   How to fly a Homebrew manually: pre-flight, the transmitter's switches, takeoff, in-flight conduct, and landing. Read the warnings first.

@@ -3,7 +3,6 @@ title: Autonomy
 author: "Max Gardenswartz"
 updated: 2026-11-10
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   A Docker container that runs MAVROS and the ZED ROS 2 wrapper on any Homebrew. Use it instead of installing them by hand.
 ---

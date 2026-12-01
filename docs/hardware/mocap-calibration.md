@@ -3,7 +3,6 @@ title: Mocap Calibration
 author: "Max Gardenswartz"
 updated: 2026-11-10
 applies_to: [indoor-lab]
-assisted_by: Claude
 glance: >-
   Recalibrate the Indoor Lab's motion capture when a camera goes down or is replaced. Also covers the Motive version and the USB license key you must never lose.
 ---

@@ -2,7 +2,6 @@
 title: File Backup Server
 author: "Max Gardenswartz"
 updated: 2026-10-21
-assisted_by: Claude
 glance: >-
   Connect to the Autonomy Park's shared TrueNAS file share (192 TB) from Linux, Windows, or macOS. You must be on the Park network or connected through ZeroTier.
 ---

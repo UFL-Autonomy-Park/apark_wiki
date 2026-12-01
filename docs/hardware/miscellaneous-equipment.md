@@ -3,7 +3,6 @@ title: Miscellaneous Equipment
 author: Max Gardenswartz
 updated: 2026-11-10
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   Where to find the walkie-talkies, spare cables, keyboards, mice, chairs, extension cords, and the table at the Autonomy Park.
 ---

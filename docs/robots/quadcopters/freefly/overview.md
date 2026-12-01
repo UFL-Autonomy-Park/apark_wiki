@@ -3,7 +3,6 @@ title: Overview
 author: Max Gardenswartz
 updated: 2026-11-06
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   Our Freefly quadcopters, the Astro and the retired Alta X, and how to send either back for repair.
 ---

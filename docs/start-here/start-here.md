@@ -5,7 +5,6 @@ updated: 2026-11-09
 status: active
 status_note: This overview is waiting for Max's approval.
 applies_to: [apark, indoor-lab]
-assisted_by: Claude
 glance: >-
   Read this first. It tells you what to do before you work in either lab, in order, and where each page is.
 ---

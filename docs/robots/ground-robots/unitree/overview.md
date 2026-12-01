@@ -3,7 +3,6 @@ title: Overview
 author: Max Gardenswartz
 updated: 2026-11-18
 applies_to: [apark, indoor-lab]
-assisted_by: Claude
 glance: >-
   Our Unitree robot dogs, the Go1 and the B1, and harness information.
 ---

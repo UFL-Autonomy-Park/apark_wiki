@@ -2,7 +2,6 @@
 title: Accessory Wires Overview
 author: "Mingyuan (Damian) Gao"
 updated: 2026-10-21
-assisted_by: Claude
 applies_to: [apark]
 glance: >-
   The accessory wires a Homebrew needs, which can be used out of the box and which need modification.

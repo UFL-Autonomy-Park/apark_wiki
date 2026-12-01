@@ -4,7 +4,6 @@ author: Max Gardenswartz
 updated: 2026-11-03
 status: active
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   The Autonomy Park cameras record to a Lorex NVR that keeps only the last 24 hours. Getting good footage out of it is very difficult.
 ---

@@ -2,7 +2,6 @@
 title: GitHub Contribution Guide
 author: "Max Gardenswartz"
 updated: 2026-11-10
-assisted_by: Claude
 applies_to: [apark, indoor-lab]
 glance: >-
   How to commit, branch, review, tag, and archive code in our GitHub organization, and when a repository is public or private. Read it before you push.

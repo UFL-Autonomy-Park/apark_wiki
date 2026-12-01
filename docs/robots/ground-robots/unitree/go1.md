@@ -3,7 +3,6 @@ title: Go1
 author: "Wyatt Cross, Max Gardenswartz"
 updated: 2026-11-18
 applies_to: [apark]
-assisted_by: Claude
 # glance: >-
 #   The Unitree Go1, the smaller of our two robot dogs: startup video, static transforms for the old dog hardware, and the manual.
 ---

@@ -3,7 +3,6 @@ title: Repairs
 author: "Brandon Fallin, Max Gardenswartz"
 updated: 2026-11-09
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   How to send a damaged Freefly drone back for repair. Follow the steps in order: the transfer step in Auterion Suite is the most important.
 ---

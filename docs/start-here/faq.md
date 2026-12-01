@@ -4,7 +4,6 @@ author: Max Gardenswartz
 updated: 2026-11-09
 status: active
 applies_to: [apark, indoor-lab]
-assisted_by: Claude
 glance: >-
   Quick answers to questions newcomers ask. Add a question when you notice one.
 ---

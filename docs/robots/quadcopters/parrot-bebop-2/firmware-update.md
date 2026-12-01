@@ -3,7 +3,6 @@ title: Firmware Update
 author: "Max Gardenswartz, Brandon Fallin"
 updated: 2026-11-09
 applies_to: [indoor-lab]
-assisted_by: Claude
 glance: >-
   For reference only: how to update a Bebop's firmware. There is no reason to update the Bebops; they all work as they are.
 ---

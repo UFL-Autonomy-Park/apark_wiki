@@ -669,6 +669,13 @@ Proposal (to review when we get to it):
 - **Open:** Q84 to Q87.
 - Max:
 
+### T-164 Remove `assisted_by` (2026-12-01) — `REVIEW`
+- Max 2026-12-01: remove all "assisted-by".
+- Done: `assisted_by` removed from the front matter of every page in `docs/` (91 pages), from the front-matter key table and example in `meta/DESIGN.md`, and from the checks in `tools/lint_pages.py`. Older task entries that mention it are left as history.
+- Commits: `git log --grep='T-164'`.
+- How to verify: `grep -rn assisted_by docs tools meta/DESIGN.md` finds nothing; `uv run mkdocs build` shows no `WARNING`.
+- Max:
+
 ### T-163 Emlid fresh-flash Wi-Fi note and M+ rovers on RTK Setup (2026-12-01) — `REVIEW`
 - Max 2026-12-01: a freshly flashed Emlid creates its own Wi-Fi network named with the last four of its MAC address; the password is `emlidreach` (OK to publish: Emlid documents it publicly). Turn off mobile data and configure in Emlid Flow. Inventory: the four RS+ (Emlid RS 001 to 004) were already right; add four M+ units labelled `EMLID-M-001` to `EMLID-M-004`, configured the same as the RS+ rovers.
 - Done: note box "Configuring a Freshly Flashed Unit" in the rover section of `hardware/rtk-setup.md`; the "Our Emlid units" line and the rover section now say eight rovers (four RS+, four M+), all configured identically.

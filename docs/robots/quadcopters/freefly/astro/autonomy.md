@@ -3,7 +3,6 @@ title: Autonomy
 author: "Max Gardenswartz, Brandon Fallin"
 updated: 2026-11-10
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   How offboard control works on the Astros and its limits: the astro_mavros app, no SSH, no torque-level control.
 ---

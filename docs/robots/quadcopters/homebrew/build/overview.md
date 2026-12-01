@@ -5,7 +5,6 @@ updated: 2026-11-09
 status: draft
 status_note: Mingyuan Gao is asked to write this page. Only the page list is here.
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   How the Homebrews were built, and the build guides that are kept as reference. This page is waiting for Mingyuan Gao.
 ---

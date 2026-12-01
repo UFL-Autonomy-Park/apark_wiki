@@ -3,7 +3,6 @@ title: Freefly Alta X
 author: "Max Gardenswartz, Brandon Fallin"
 updated: 2026-11-06
 applies_to: [apark]
-assisted_by: Claude
 status: deprecated
 status_note: The Alta X is retired and has no batteries. This page is kept for reference and is no longer updated.
 glance: >-

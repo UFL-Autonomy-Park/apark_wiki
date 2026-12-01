@@ -132,7 +132,6 @@ author: Max Gardenswartz
 updated: 2026-10-21
 status: active
 applies_to: [indoor-lab]
-assisted_by: Claude
 glance: >-
   One or two plain sentences: what this is and why the reader should care.
 ---
@@ -145,7 +144,6 @@ glance: >-
 | `updated` | yes | Last time the content changed (`YYYY-MM-DD`). |
 | `status` | no | `active` (default), `deprecated`, `draft`, `unknown`. Anything but `active` shows a badge. |
 | `applies_to` | no | `[apark]`, `[indoor-lab]`, or both. Omit for pages that are not facility-specific (such as editing the wiki). |
-| `assisted_by` | no | `Claude` when an agent drafted or substantially edited the page. Kept as data only: the byline does not display it. |
 | `glance` | on every robot, procedure and how-to page | One or two sentences (a string), see §5. |
 
 Rules:

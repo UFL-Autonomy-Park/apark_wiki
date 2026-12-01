@@ -5,7 +5,6 @@ updated: 2026-11-06
 status: draft
 status_note: Still in development. The first release is expected in December 2026.
 applies_to: [apark, indoor-lab]
-assisted_by: Claude
 glance: >-
   The Autonomy Park SITL is a simulation environment for testing robot-ready code. It is in development; a release for one quadcopter is expected in December 2026.
 ---

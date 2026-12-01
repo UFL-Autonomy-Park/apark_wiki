@@ -2,7 +2,6 @@
 title: Motor Soldering Guide
 author: "Mingyuan (Damian) Gao, Max Gardenswartz"
 updated: 2026-11-10
-assisted_by: Claude
 applies_to: [apark]
 glance: >-
   Safety, tools, and steps for soldering male connectors to a Homebrew's motor wires. This is a step in building a Homebrew.

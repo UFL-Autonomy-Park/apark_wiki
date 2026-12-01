@@ -4,7 +4,6 @@ author: Max Gardenswartz
 updated: 2026-11-06
 status: active
 applies_to: [apark, indoor-lab]
-assisted_by: Claude
 glance: >-
   Some of our GitHub repositories are private. Email one of the people on the Contacts page to get access.
 ---

@@ -2,7 +2,6 @@
 title: ESC to PDB Soldering
 author: "Mingyuan (Damian) Gao"
 updated: 2026-10-21
-assisted_by: Claude
 applies_to: [apark]
 glance: >-
   Mount the power distribution board (PDB) and solder the ESC wires to it. This is a step in building a Homebrew.

@@ -2,7 +2,6 @@
 title: Calibration and Per-Drone Parameters
 author: "Max Gardenswartz"
 updated: 2026-10-21
-assisted_by: Claude
 applies_to: [apark]
 glance: >-
   The PX4 parameters that are unique to each Homebrew and never copied between drones. Read it so you know what parameters should differ between drones.

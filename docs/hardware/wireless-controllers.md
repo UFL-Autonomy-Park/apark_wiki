@@ -4,7 +4,6 @@ author: Max Gardenswartz
 updated: 2026-10-21
 status: active
 applies_to: [apark, indoor-lab]
-assisted_by: Claude
 glance: >-
   Use the PlayStation 5 DualSense controllers to drive robots from ROS 2. They connect over Bluetooth on Linux with no setup, which Xbox controllers do not.
 ---

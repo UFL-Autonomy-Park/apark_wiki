@@ -2,7 +2,6 @@
 title: ESC Soldering Guide
 author: "Mingyuan (Damian) Gao"
 updated: 2026-10-21
-assisted_by: Claude
 applies_to: [apark]
 glance: >-
   Solder female connectors to an ESC for a Homebrew. The wires are short, so try to get each joint right the first time.

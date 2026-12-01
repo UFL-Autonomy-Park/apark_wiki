@@ -5,7 +5,6 @@ updated: 2026-11-03
 status: active
 status_note: Valid only for PX4 main at commit 5f429033bf on 2026-10-22. Do not use it to port to 1.18.0 or any other stable release.
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   A worked example of porting the Homebrew parameter template from PX4 1.16.2 to PX4 main: the method, the kinds of changes you will meet, and the decisions made. Read it before upgrading the fleet.
 ---

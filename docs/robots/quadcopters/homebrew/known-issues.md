@@ -4,7 +4,6 @@ author: Max Gardenswartz
 updated: 2026-11-10
 status: active
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   Half of the Homebrews have bad lidar cables, battery readings are voltage-only and sag, and nothing turns off a low-battery Homebrew that is not armed.
 ---

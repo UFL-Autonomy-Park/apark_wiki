@@ -3,7 +3,6 @@ title: AI for Debugging Jetsons
 author: Max Gardenswartz
 updated: 2026-11-10
 applies_to: [apark, indoor-lab]
-assisted_by: Claude
 glance: >-
   How to give an AI coding agent such as Claude Code restricted, logged SSH access to a Jetson, so it can pull logs, add new logging, and speed up debugging on a quadcopter or any other Jetson.
 ---

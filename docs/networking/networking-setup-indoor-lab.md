@@ -2,7 +2,6 @@
 title: Networking Setup (Indoor Lab)
 author: "Max Gardenswartz, Brandon Fallin"
 updated: 2026-11-10
-assisted_by: Claude
 applies_to: [indoor-lab]
 glance: >-
   The Indoor Lab network has no Internet, so every computer needs a special netplan file. Follow this page to set one up.

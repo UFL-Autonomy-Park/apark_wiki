@@ -3,7 +3,6 @@ title: RTK Setup
 author: Max Gardenswartz
 updated: 2026-12-01
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   RTK corrections come from our Emlid Reach RS3 ground station. Ground robots with an Emlid unit get them over LoRa radio; all other robots get them from the RTKLib caster, never the RS3's embedded caster.
 ---

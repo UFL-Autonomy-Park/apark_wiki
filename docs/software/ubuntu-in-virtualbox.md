@@ -5,7 +5,6 @@ updated: 2026-11-06
 status: draft
 status_note: Only a video so far. The written steps are not written yet.
 applies_to: [apark, indoor-lab]
-assisted_by: Claude
 glance: >-
   A video walkthrough for installing Ubuntu 22.04 in a VirtualBox virtual machine. There are no written steps yet.
 ---

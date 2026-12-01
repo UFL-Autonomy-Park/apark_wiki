@@ -4,7 +4,6 @@ author: Max Gardenswartz
 updated: 2026-11-09
 status: active
 applies_to: [indoor-lab]
-assisted_by: Claude
 glance: >-
   Two Indoor Lab computers are managed by UF IT. To get admin access to them, talk to Dr. Kamalapurkar first, then submit a UF Engineering IT ticket.
 ---

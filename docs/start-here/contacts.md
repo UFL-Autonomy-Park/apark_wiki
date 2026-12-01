@@ -2,7 +2,6 @@
 title: Contacts
 author: "Max Gardenswartz"
 updated: 2026-10-21
-assisted_by: Claude
 glance: >-
   Who to ask about the Autonomy Park and the Indoor Lab: the PI and the lab managers.
 ---

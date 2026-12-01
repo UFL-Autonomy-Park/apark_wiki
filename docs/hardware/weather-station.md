@@ -3,7 +3,6 @@ title: Weather Station
 author: Max Gardenswartz
 updated: 2026-11-03
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   The anemometer and barometer at the Autonomy Park, and how to read the local wind and pressure, for example when a reviewer asks for the wind in a controls experiment.
 ---

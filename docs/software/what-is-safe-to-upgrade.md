@@ -4,7 +4,6 @@ author: Max Gardenswartz
 updated: 2026-11-06
 status: active
 applies_to: [apark, indoor-lab]
-assisted_by: Claude
 glance: >-
   Which software and firmware you can upgrade without breaking our code, and which need serious expertise. When in doubt, do not upgrade.
 ---

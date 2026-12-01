@@ -3,7 +3,6 @@ title: Radio and RC Setup Guide
 author: "Max Gardenswartz"
 updated: 2026-11-09
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   The lab's legacy radio setup (FrSky Taranis X9D+ and X8R), how to someday replace it, and how to flash, bind, and set it up with a FrSky X8R receiver, of which we have two.
 ---

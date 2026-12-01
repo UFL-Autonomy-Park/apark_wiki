@@ -5,7 +5,6 @@ updated: 2026-11-03
 status: draft
 status_note: Future work. Not installed on any Homebrew yet.
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   Microhard radios are the planned data link for multi-agent flights with the Homebrews. This page is mostly blank until the first one is installed.
 ---

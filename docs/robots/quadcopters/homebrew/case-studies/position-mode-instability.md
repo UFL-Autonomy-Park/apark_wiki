@@ -5,7 +5,6 @@ updated: 2026-11-03
 status: active
 status_note: Written from flight notes, not from log analysis. The root cause of the Homebrew 05 hard fault is still unknown.
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   In early 2026, Max was test flying all new Homebrews as they were built. 50% of Homebrews flew well in Stabilized mode but twitched, drifted, or crashed in Position mode randomly and intermittently (every third flight or every 10 minutes of flight time). This is what was tried and what changed after the 1.16.2 upgrade with lidar and optical flow enabled.
 ---

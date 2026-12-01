@@ -4,7 +4,6 @@ author: Max Gardenswartz
 updated: 2026-10-21
 status: active
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   Every Homebrew quadcopter is configured the same way and then calibrated on its own. Skipping a step, or reusing another drone's calibration, causes intermittent problems and crashes.
 ---

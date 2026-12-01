@@ -3,7 +3,6 @@ title: Overview
 author: "Max Gardenswartz"
 updated: 2026-11-10
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   The Freefly Astro: our three Astros, their software versions, and where to find every Astro page.
 ---

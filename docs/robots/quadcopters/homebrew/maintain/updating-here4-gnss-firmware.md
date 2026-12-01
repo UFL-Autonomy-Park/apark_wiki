@@ -3,7 +3,6 @@ title: Updating Here4 GNSS Firmware
 author: "Max Gardenswartz"
 updated: 2026-10-21
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   The only reliable method we found to update a Here4 GNSS module on a PX4 drone. For reference only: it made no difference for RTK.
 ---

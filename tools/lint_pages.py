@@ -35,8 +35,6 @@ def check(path):
     for k in REQUIRED:
         if not re.search(rf"^{k}:", fm, re.M):
             out.append(f"front matter missing {k}")
-    if "assisted_by" not in fm:
-        out.append("front matter missing assisted_by")
     body_nosnip = re.sub(r"```.*?```", "", body, flags=re.S)
     if re.search(r"^# ", body_nosnip, re.M):
         out.append("body has an H1")

@@ -5,7 +5,6 @@ updated: 2026-11-10
 status: draft
 status_note: Copied from the Autonomy Park's UniFi device list on 2026-11-06. The physical locations are not documented yet.
 applies_to: [apark, indoor-lab]
-assisted_by: Claude
 glance: >-
   The Autonomy Park's UniFi (Ubiquiti) switches, access points, and gateway, and how they connect. Includes how to read the UniFi device list.
 ---

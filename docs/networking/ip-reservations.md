@@ -4,7 +4,6 @@ author: Max Gardenswartz
 updated: 2026-11-30
 status: active
 applies_to: [apark, indoor-lab]
-assisted_by: Claude
 glance: >-
   Every device on the Autonomy Park and Indoor Lab networks has a reserved IP address. The addresses are not published on the wiki; the sheets below have them. To reserve a new one, use the UniFi network console.
 ---

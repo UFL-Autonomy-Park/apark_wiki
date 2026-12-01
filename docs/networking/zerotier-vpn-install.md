@@ -3,7 +3,6 @@ title: ZeroTier VPN Install
 author: "Max Gardenswartz, Jordan Insinger"
 updated: 2026-10-21
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   Install ZeroTier to reach the Autonomy Park's computers and robots remotely. You need it to use the file share and robots from off site.
 ---

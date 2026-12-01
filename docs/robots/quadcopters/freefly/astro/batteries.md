@@ -3,7 +3,6 @@ title: Batteries
 author: "Max Gardenswartz"
 updated: 2026-11-10
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   Which batteries the Astros use, how many there are, which two have problems, and their firmware.
 ---

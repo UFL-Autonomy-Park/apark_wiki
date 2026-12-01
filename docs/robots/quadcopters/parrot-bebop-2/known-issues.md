@@ -5,7 +5,6 @@ updated: 2026-11-09
 status: active
 status_note: Statuses were copied on 2026-10-21 from the lab's Google Sheet. Each row has its own last-updated date.
 applies_to: [indoor-lab]
-assisted_by: Claude
 glance: >-
   Propellers can fly off the Bebops at takeoff. Wear safety glasses and stand behind the net. The page also lists the condition of each Bebop.
 ---

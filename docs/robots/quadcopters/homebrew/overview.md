@@ -2,7 +2,6 @@
 title: Overview
 author: "Brandon Fallin, Max Gardenswartz"
 updated: 2026-11-10
-assisted_by: Claude
 applies_to: [apark]
 glance: >-
   Quick facts about the Homebrew: physical measurements, manuals, and video guides. Look here when you need a number or a manual.

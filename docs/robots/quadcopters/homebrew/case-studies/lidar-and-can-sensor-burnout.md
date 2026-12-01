@@ -4,7 +4,6 @@ author: Max Gardenswartz
 updated: 2026-11-10
 status: active
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   Lidars wired any way except the included connector on I2C 2 slowly burn out other sensors on the CAN bus, and a lidar that is already failing can damage the next drone it is plugged into. This is how the problem was found.
 ---

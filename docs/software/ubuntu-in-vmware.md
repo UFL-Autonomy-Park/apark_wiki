@@ -5,7 +5,6 @@ updated: 2026-11-06
 status: draft
 status_note: Moved from a PDF dated 2025-01-24. The steps are transcribed from it and have not been re-run by Max.
 applies_to: [apark, indoor-lab]
-assisted_by: Claude
 glance: >-
   Runs on: Windows. How to install Ubuntu 22.04.5 in a VMware virtual machine on a Windows computer, so you can do the ROS 2 tutorials without deleting Windows. There is also a video walkthrough for VirtualBox: see Ubuntu in VirtualBox.
 ---

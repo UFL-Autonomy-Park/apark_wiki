@@ -3,7 +3,6 @@ title: Dashboard
 author: "Brandon Fallin, Max Gardenswartz"
 updated: 2026-11-06
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   How to open the settings panel that each Astro serves, from a web browser.
 ---

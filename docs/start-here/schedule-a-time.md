@@ -4,7 +4,6 @@ author: Max Gardenswartz
 updated: 2026-11-03
 status: active
 applies_to: [apark, indoor-lab]
-assisted_by: Claude
 glance: >-
   To book time at the Autonomy Park, email one of the people on the Contacts page.
 ---

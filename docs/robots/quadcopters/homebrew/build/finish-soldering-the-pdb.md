@@ -2,7 +2,6 @@
 title: Finish Soldering the PDB
 author: "Mingyuan (Damian) Gao"
 updated: 2026-10-21
-assisted_by: Claude
 applies_to: [apark]
 glance: >-
   Solder the remaining components onto the PDB after the four ESCs. This is a step in building a Homebrew.

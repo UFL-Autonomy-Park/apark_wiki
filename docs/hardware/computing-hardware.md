@@ -3,7 +3,6 @@ title: Computing Hardware
 author: "Brandon Fallin, Max Gardenswartz"
 updated: 2026-11-06
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   The specifications and roles of the Autonomy Park's computers and the NAS. Look here to pick the right machine for a job.
 ---

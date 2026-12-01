@@ -3,7 +3,6 @@ title: Overview
 author: Max Gardenswartz
 updated: 2026-11-06
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   Our Clearpath ground robots, the Husky A200 and the Jackal UGV.
 ---

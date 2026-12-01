@@ -4,7 +4,6 @@ author: Max Gardenswartz
 updated: 2026-10-22
 status: active
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   Upgrading PX4 on a Homebrew is expert work. PX4 has no tool to port parameters between versions, so the template must be ported by hand and tested on one quadcopter first.
 ---

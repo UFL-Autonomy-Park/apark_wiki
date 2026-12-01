@@ -3,7 +3,6 @@ title: Batteries
 author: "Max Gardenswartz"
 updated: 2026-11-09
 applies_to: [indoor-lab]
-assisted_by: Claude
 glance: >-
   Status of the Bebop batteries, and where to record battery and hardware problems. Check it before you pick a battery.
 ---

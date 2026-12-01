@@ -3,7 +3,6 @@ title: Passwords
 author: "Brandon Fallin, Max Gardenswartz"
 updated: 2026-10-21
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   The lab's shared Chrome profile and the Bitwarden password manager. Use them so that accounts and bookmarks stay consistent across lab computers.
 ---

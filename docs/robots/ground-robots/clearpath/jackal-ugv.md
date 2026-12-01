@@ -3,7 +3,6 @@ title: Jackal UGV
 author: "Wyatt Cross, Max Gardenswartz"
 updated: 2026-11-18
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   The Jackal UGV, our small wheeled ground robot: its manual.
 ---

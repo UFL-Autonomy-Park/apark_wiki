@@ -4,7 +4,6 @@ author: Max Gardenswartz
 updated: 2026-11-10
 status: active
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   The Astros are great for most work, but not for offboard controls research. Their remotes drain fast, and a repair takes a year or more.
 ---

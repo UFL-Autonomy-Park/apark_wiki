@@ -3,7 +3,6 @@ title: Software We Use
 author: "Max Gardenswartz, Brandon Fallin"
 updated: 2026-11-06
 applies_to: [apark, indoor-lab]
-assisted_by: Claude
 glance: >-
   Every piece of software the lab uses, with the version, a download link, and lab-specific install notes. Check it before you install anything.
 ---

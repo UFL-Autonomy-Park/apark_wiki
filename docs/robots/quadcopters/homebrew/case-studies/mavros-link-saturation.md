@@ -4,7 +4,6 @@ author: Max Gardenswartz
 updated: 2026-11-10
 status: active
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   On 2026-10-09, Homebrew 03 flew into the net because MAVROS saturated the serial link to the flight controller and offboard control acted on old state data. Read this before you run offboard code of any kind on a Homebrew.
 ---

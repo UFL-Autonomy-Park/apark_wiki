@@ -4,7 +4,6 @@ author: "Max Gardenswartz"
 updated: 2026-11-10
 status: active
 applies_to: [indoor-lab]
-assisted_by: Claude
 glance: >-
   The Indoor Lab has 20 Parrot Bebop 2 drones. Check Known Issues for the condition of each one, then follow the set-up steps here before you fly.
 ---

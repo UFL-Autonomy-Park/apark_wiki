@@ -3,7 +3,6 @@ title: Connecting to WiFi
 author: "Max Gardenswartz, Jordan Insinger"
 updated: 2026-11-10
 applies_to: [indoor-lab]
-assisted_by: Claude
 glance: >-
   For reference only: working Bebops are already on the Indoor Lab LAN. This tutorial sets a Bebop's Wi-Fi network and static IP address.
 ---

@@ -4,7 +4,6 @@ author: Max Gardenswartz
 updated: 2026-11-10
 status: active
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   How to fly an Astro by hand with its Herelink remote, and how to use autonomy with it. Watch the video, and read the warnings first.
 ---

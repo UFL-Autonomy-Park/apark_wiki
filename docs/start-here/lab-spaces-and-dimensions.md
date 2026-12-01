@@ -3,7 +3,6 @@ title: Lab Spaces and Dimensions
 author: Max Gardenswartz
 updated: 2026-11-03
 status: active
-assisted_by: Claude
 glance: >-
   Know how much room you have before planning an experiment. This page gives the usable size of the Indoor Lab and the Autonomy Park, and the axes of the Indoor Lab's motion-capture system.
 ---

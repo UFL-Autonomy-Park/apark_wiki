@@ -2,7 +2,6 @@
 title: Upgrading ROS 2
 author: "Max Gardenswartz"
 updated: 2026-11-10
-assisted_by: Claude
 applies_to: [apark, indoor-lab]
 glance: >-
   Why a ROS 2 upgrade is a months-long project, and how to find everything that must be checked first. Read it before you plan one.

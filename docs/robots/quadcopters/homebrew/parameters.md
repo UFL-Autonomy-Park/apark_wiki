@@ -2,7 +2,6 @@
 title: Parameters
 author: "Max Gardenswartz"
 updated: 2026-11-10
-assisted_by: Claude
 applies_to: [apark]
 glance: >-
   Every PX4 parameter the Homebrew template sets, what it is set to, and why. Use it with the PX4 v1.16 reference only.

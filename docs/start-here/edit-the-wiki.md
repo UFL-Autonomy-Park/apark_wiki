@@ -3,7 +3,6 @@ title: Edit the Wiki
 author: Max Gardenswartz
 updated: 2026-11-30
 status: active
-assisted_by: Claude
 glance: >-
   All users of the Autonomy Park and the Indoor Lab are expected to track their hardware issues, document useful facts, and correct errors in this wiki. This guide teaches how to edit it.
 ---

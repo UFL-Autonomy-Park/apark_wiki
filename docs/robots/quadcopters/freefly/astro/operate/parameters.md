@@ -3,7 +3,6 @@ title: Parameters
 author: "Brandon Fallin, Max Gardenswartz"
 updated: 2026-11-10
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   The parameters to set on every Astro, and which are critical for safety. The PX4 wiki is not a reliable guide for them.
 ---

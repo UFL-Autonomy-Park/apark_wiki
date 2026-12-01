@@ -4,7 +4,6 @@ author: Max Gardenswartz
 updated: 2026-11-09
 status: active
 applies_to: [apark, indoor-lab]
-assisted_by: Claude
 glance: >-
   Read the Lab Rules and finish the safety training before you work in the Autonomy Park. Access is denied until you finish the safety video and pass the quiz!
 ---

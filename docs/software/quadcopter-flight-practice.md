@@ -2,7 +2,6 @@
 title: Quadcopter Flight Practice
 author: "Max Gardenswartz"
 updated: 2026-11-10
-assisted_by: Claude
 applies_to: [apark, indoor-lab]
 glance: >-
   Practice flying with the Liftoff simulator on Steam before you fly a real quadcopter. You need an RC controller and a computer.

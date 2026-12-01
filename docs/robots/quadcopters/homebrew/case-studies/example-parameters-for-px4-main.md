@@ -5,7 +5,6 @@ updated: 2026-10-22
 status: draft
 status_note: An example for the case study only. Valid only for PX4 main at commit 5f429033bf and the PR 29368 branch on 2026-10-22.
 applies_to: [apark]
-assisted_by: Claude
 glance: >-
   The parameter reference produced by the porting case study. It is an example of the result, not a template to load on a real Homebrew.
 ---

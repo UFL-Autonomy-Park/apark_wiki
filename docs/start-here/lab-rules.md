@@ -5,7 +5,6 @@ updated: 2026-11-10
 status: active
 status_note: This list is not complete. Rules are added as they are decided.
 applies_to: [apark, indoor-lab]
-assisted_by: Claude
 glance: >-
   The rules everyone follows in the lab, in one short list. Read it before you fly, charge a battery, or use anything.
 ---

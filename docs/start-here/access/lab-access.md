@@ -3,7 +3,6 @@ title: Lab Access
 author: "Max Gardenswartz"
 updated: 2026-11-09
 applies_to: [apark, indoor-lab]
-assisted_by: Claude
 glance: >-
   How to request access to the Autonomy Park and the Indoor Lab. Do the safety training first, or your request is denied.
 ---
