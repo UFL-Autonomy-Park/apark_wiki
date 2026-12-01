@@ -669,6 +669,13 @@ Proposal (to review when we get to it):
 - **Open:** Q84 to Q87.
 - Max:
 
+### T-163 Emlid fresh-flash Wi-Fi note and M+ rovers on RTK Setup (2026-12-01) — `REVIEW`
+- Max 2026-12-01: a freshly flashed Emlid creates its own Wi-Fi network named with the last four of its MAC address; the password is `emlidreach` (OK to publish: Emlid documents it publicly). Turn off mobile data and configure in Emlid Flow. Inventory: the four RS+ (Emlid RS 001 to 004) were already right; add four M+ units labelled `EMLID-M-001` to `EMLID-M-004`, configured the same as the RS+ rovers.
+- Done: note box "Configuring a Freshly Flashed Unit" in the rover section of `hardware/rtk-setup.md`; the "Our Emlid units" line and the rover section now say eight rovers (four RS+, four M+), all configured identically.
+- Commits: `git log --grep='T-163'`.
+- How to verify: Hardware > RTK Setup, sections "Our Emlid units" and "Emlid Flow Settings for Rovers/Clients"; `uv run mkdocs build` shows no `WARNING`.
+- Max:
+
 ### T-162 Merge IP Reservations into Networking (2026-11-30) — `REVIEW`
 - Max 2026-11-30: move IP Reservations from Software to Networking and combine it with Reserving a Static IP Address; the page is called "IP Reservations".
 - Done: one page, `networking/ip-reservations.md` (sheet buttons at the top, then a "Reserving a Static IP Address" section with the UniFi steps); `software/ip-reservations.md` and `networking/reserving-a-static-ip-address.md` removed; nav updated (Networking, in the old Reserving slot); every link fixed (links that pointed to the steps go to `#reserving-a-static-ip-address`). No redirects (old links are not maintained).

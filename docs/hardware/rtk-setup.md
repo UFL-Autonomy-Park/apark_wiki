@@ -1,7 +1,7 @@
 ---
 title: RTK Setup
 author: Max Gardenswartz
-updated: 2026-11-10
+updated: 2026-12-01
 applies_to: [apark]
 assisted_by: Claude
 glance: >-
@@ -85,11 +85,18 @@ The screenshots below are the same settings in the app.
 
 </div>
 
-* **Our Emlid units:** four rover units labelled Emlid RS 001 to 004, and one RS3, which is the ground station. All four rovers are RS+ units, and they are configured identically.
+* **Our Emlid units:** one RS3, which is the ground station, and eight rover units: four RS+ units labelled Emlid RS 001 to 004, and four M+ units labelled EMLID-M-001 to EMLID-M-004. All eight rovers are configured identically.
 
 ## Emlid Flow Settings for Rovers/Clients
 
-These are the settings of one of the rover Emlid RS+ units in the Emlid Flow app. All four (RS+) are configured identically. While any could be used as a base station, we use them on robots as recipients of RTK corrections ("rovers"). 
+These are the settings of one of the rover Emlid RS+ units in the Emlid Flow app. All eight rovers (four RS+ and four M+) are configured identically. While any could be used as a base station, we use them on robots as recipients of RTK corrections ("rovers").
+
+!!! note "Configuring a Freshly Flashed Unit"
+    When freshly flashed, an Emlid unit creates its own Wi-Fi network, named with the last four characters of its MAC address. The password is `emlidreach`. To configure it:
+
+    1. On your phone, turn off mobile data, so the phone stays on the Emlid's network even though that network has no internet.
+    2. Join the Emlid's Wi-Fi network.
+    3. Configure the unit in the Emlid Flow app, with the settings below.
 
 | Setting | Value |
 |---|---|
