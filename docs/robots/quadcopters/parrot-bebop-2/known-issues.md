@@ -27,7 +27,7 @@ glance: >-
 | bebop109 | 🔴 Red | ✅ | All clear | 2025-10-29 |
 | bebop110 | 🔴 Red | ✅ | All clear | 2025-10-29 |
 | bebop111 | 🔵 Blue | ✅ | All clear | 2025-10-29 |
-| bebop112 | 🔴 Red | ✅ | All clear | 2025-10-29 |
+| bebop112 | 🔴 Red | ❌  | Won't takeoff anymore. Max crashed in 2026-11. | 2026-12-03 |
 | bebop113 | 🔴 Red | ✅ | All clear | 2025-10-29 |
 | bebop114 | 🔴 Red | ❌ | Small twitches when flying; unclear cause | 2026-04-28 |
 | bebop115 | 🔴 Red | ✅ | All clear | 2025-10-29 |
