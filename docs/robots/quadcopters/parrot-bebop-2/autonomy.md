@@ -1,20 +1,16 @@
 ---
 title: Autonomy
 author: Max Gardenswartz
-updated: 2026-11-10
+updated: 2026-12-03
 status: active
 applies_to: [indoor-lab]
 glance: >-
-  How to run autonomous code on a Bebop in the Indoor Lab with the bebop_common repository, with a video that also covers the mocap setup.
+  How to run autonomous code on a Bebop in the Indoor Lab with the bebop_common repository. The setup video, which also covers the mocap setup, is on the Overview.
 ---
 
 The `https://github.com/UFL-Autonomy-Park/bebop_common`  repo contains all of the necessary packages for a minimal startup, joy control, and setpoint control for the Parrot Bebop 2 drones in the Indoor Lab. To build all packages and install the ROS2 driver for the Bebop, follow the instructions in the README.mds. Make sure to read all submodules README.mds.
 
-## Setup Video
-
-This video covers the `bebop_common` autonomy stack and the mocap tutorial.
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/2qiJW6F9iWw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+The [video on the Bebop Overview](overview.md#mocap-and-autonomy-video) shows how to set up motion capture and run offboard autonomy on the Bebops with `bebop_common`.
 
 <!-- 
 DO NOT FORGET TO CORRECTLY ROTATE THE BEBOP's FRAME IN THE MOCAP SOFTWARE.

@@ -1,13 +1,13 @@
 ---
 title: Autonomy
 author: "Max Gardenswartz, Brandon Fallin"
-updated: 2026-11-10
+updated: 2026-12-03
 applies_to: [apark]
 glance: >-
   How offboard control works on the Astros and its limits: the astro_mavros app, no SSH, no torque-level control.
 ---
 
-[Flying Manually](operate/flying-manually.md#tutorial-video) has a tutorial video on flying the Astros and using autonomy with them.
+The [Astro Overview](overview.md#flying-and-autonomy-video) has a video on how autonomy and flying manually work on the Astros.
 
 MAVROS is needed for off-board control or teleoperation. See our [astro_mavros](https://github.com/UFL-Autonomy-Park/astro_mavros) app on GitHub.
 

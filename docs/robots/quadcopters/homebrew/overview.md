@@ -1,7 +1,7 @@
 ---
 title: Overview
 author: "Brandon Fallin, Max Gardenswartz"
-updated: 2026-11-10
+updated: 2026-12-03
 applies_to: [apark]
 glance: >-
   Quick facts about the Homebrew: physical measurements, manuals, and video guides. Look here when you need a number or a manual.
@@ -10,6 +10,15 @@ glance: >-
 ![A Homebrew quadcopter on a wooden floor, seen from behind, with a black carbon-pattern canopy, a GPS puck on a short mast, and four arms with motors.](../../../images/homebrew/homebrew.jpg){ width="40%" }
 
 *A Homebrew.*
+
+## Setup Video
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Wczulgm0QgA" title="Homebrew setup video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+What a Homebrew should look like, how to set one up and wire the Jetson and other accessories, charging the batteries, and hardware quirks. It also gives a general orientation to the RC and QGroundControl radio setups.
+
+!!! note
+    It is okay to cut the case to make room for cables.
 
 [Bill of Materials](https://drive.google.com/drive/folders/1Uk_7wlghpHyelc945v2afTTQlUkaxDso?usp=sharing){ .md-button }
 
@@ -50,15 +59,6 @@ glance: >-
 | [Case Studies](case-studies/porting-the-parameters-to-px4-main.md) | What went wrong, and what we learned |
 | [Jetsons](../../../hardware/jetsons.md) | Using and flashing the Jetsons (in Hardware) |
 | [Radio and RC Setup Guide](../../../hardware/radio-and-rc-setup-guide.md) | The legacy FrSky radio setup (in Hardware) |
-
-## Setup Video
-
-A video on setting up the Jetson, what to look for, and a general orientation to the RC and QGroundControl radio setups:
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Wczulgm0QgA" title="Homebrew setup video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-!!! note
-    It is okay to cut the case to make room for cables.
 
 ## Manuals
 

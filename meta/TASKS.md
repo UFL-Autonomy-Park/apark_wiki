@@ -669,6 +669,13 @@ Proposal (to review when we get to it):
 - **Open:** Q84 to Q87.
 - Max:
 
+### T-165 Videos at the top of the Bebop, Homebrew and Astro Overviews (2026-12-03) — `REVIEW`
+- Max 2026-12-03: move the Bebop, Homebrew and Astro videos to the top of their Overview pages, and link the reader there from pages that had them. Bebop video: setting up motion capture and running offboard autonomy. Homebrew video: what the drone should look like, setting it up and wiring the Jetson and accessories, charging batteries, hardware quirks. Astro video (`mfO1cMVsej4`): how autonomy and flying manually work.
+- Done: each video now sits directly under the Overview's hero image, under its own heading (`#mocap-and-autonomy-video`, `#setup-video`, `#flying-and-autonomy-video`), with a one-line text summary below it (DESIGN §7). The Homebrew summary keeps the older line about the RC and QGroundControl orientation, and the "cut the case" note moved with the video. The embeds on Bebop Autonomy, Mocap Calibration and Astro Flying Manually are now links to the Overview video; the Bebop Overview set-up step 5, Astro Autonomy and the two glances point there too. Homebrew RTK Setup's `overview.md#setup-video` link still works.
+- Commits: `git log --grep='T-165'`.
+- How to verify: the three Overview pages (video right under the picture); Bebop Autonomy, Hardware > Mocap Calibration, Astro Flying Manually and Astro Autonomy link to the right video; `uv run mkdocs build` shows no `WARNING`.
+- Max:
+
 ### T-164 Remove `assisted_by` (2026-12-01) — `REVIEW`
 - Max 2026-12-01: remove all "assisted-by".
 - Done: `assisted_by` removed from the front matter of every page in `docs/` (91 pages), from the front-matter key table and example in `meta/DESIGN.md`, and from the checks in `tools/lint_pages.py`. Older task entries that mention it are left as history.

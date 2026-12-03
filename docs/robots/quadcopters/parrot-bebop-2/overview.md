@@ -1,7 +1,7 @@
 ---
 title: Overview
 author: "Max Gardenswartz"
-updated: 2026-11-10
+updated: 2026-12-03
 status: active
 applies_to: [indoor-lab]
 glance: >-
@@ -11,6 +11,12 @@ glance: >-
 ![A white and black Parrot Bebop 2 quadcopter seen from the front, with its camera lens facing the viewer.](../../../images/parrot-bebop-2/parrot-bebop-2.jpg){ width="40%" }
 
 *The Parrot Bebop 2 (Parrot product image).*
+
+## Mocap and Autonomy Video
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/2qiJW6F9iWw" title="Bebop mocap and autonomy setup" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+How to set up motion capture in the Indoor Lab and run offboard autonomy on the Bebops with the `bebop_common` stack.
 
 The Bebops fly in the Indoor Lab. The Bebop fleet is to be replaced.
 
@@ -32,7 +38,7 @@ Battery status is on [Batteries](batteries.md). The addresses are on [IP Reserva
 2. Grab a battery, and insert it into the Bebop. Check the [Batteries](batteries.md) page first.
 3. Double press the button on the rear until the LED turns on. It chirps and whirrs to show it is starting up.
 4. Make sure the propellers are tight, using the propeller tool below.
-5. Check that each propeller is on the correct motor. Nothing stops you from putting the wrong propellers on the wrong motors, so watch the video on the [Autonomy](autonomy.md) page for details.
+5. Check that each propeller is on the correct motor. Nothing stops you from putting the wrong propellers on the wrong motors, so watch the [video](#mocap-and-autonomy-video) at the top of this page for details.
 6. Inspect the arms for bending.
 7. Use hot glue to attach a motion capture marker, or pick a Bebop that already has one.
 

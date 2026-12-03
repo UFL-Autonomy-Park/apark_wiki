@@ -1,7 +1,7 @@
 ---
 title: Overview
 author: "Max Gardenswartz"
-updated: 2026-11-10
+updated: 2026-12-03
 applies_to: [apark]
 glance: >-
   The Freefly Astro: our three Astros, their software versions, and where to find every Astro page.
@@ -10,6 +10,12 @@ glance: >-
 ![A Freefly Astro quadcopter with two black battery packs with yellow labels on top.](../../../../images/freefly/astro.jpg){ width="50%" }
 
 *The Freefly Astro (Freefly product image).*
+
+## Flying and Autonomy Video
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/mfO1cMVsej4" title="Flying and autonomy with the Astros" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+How flying an Astro manually works, and how autonomy works on the Astros.
 
 --8<-- "rtk-first.md"
 

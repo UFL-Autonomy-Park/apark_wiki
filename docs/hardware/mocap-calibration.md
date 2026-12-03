@@ -1,7 +1,7 @@
 ---
 title: Mocap Calibration
 author: "Max Gardenswartz"
-updated: 2026-11-10
+updated: 2026-12-03
 applies_to: [indoor-lab]
 glance: >-
   Recalibrate the Indoor Lab's motion capture when a camera goes down or is replaced. Also covers the Motive version and the USB license key you must never lose.
@@ -27,9 +27,7 @@ The Indoor Lab's motion capture runs on OptiTrack Motive, version 2.0.2.
 
 ## Mocap Tutorial Video
 
-This video covers the mocap tutorial and the `bebop_common` autonomy stack for the Bebops.
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/2qiJW6F9iWw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+The [video on the Bebop Overview](../robots/quadcopters/parrot-bebop-2/overview.md#mocap-and-autonomy-video) shows how to set up motion capture and run offboard autonomy on the Bebops.
 
 ## The Cameras
 
