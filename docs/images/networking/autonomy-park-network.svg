@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif" font-size="15">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 495" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif" font-size="15">
   <title id="t">Autonomy Park network, plan view</title>
   <desc id="d">Schematic plan of the Autonomy Park network. A Starlink dish feeds the gateway in the main shed. The gateway connects, by Ethernet, to the main switch, to a Wi-Fi access point in the main shed, and to an outdoor Wi-Fi access point at the near end of the field. The main switch connects to a Wi-Fi access point and a small switch in the storage shed, and to an outdoor Wi-Fi access point at the far end of the field. Robots on the field join over Wi-Fi. It is a general overview; device locations are illustrative.</desc>
   <defs>
@@ -87,7 +87,5 @@
     <text x="260" y="477">Wi-Fi: robots</text>
     <use href="#ap" x="390" y="458" width="28" height="28"/>
     <text x="426" y="477">Wi-Fi access point</text>
-    <text x="40" y="512" fill="#737373" font-size="13">A general overview of how the network connects; device locations are illustrative.</text>
-    <text x="40" y="530" fill="#737373" font-size="13">Models, addresses and ports are on the Networking Equipment page.</text>
   </g>
 </svg>

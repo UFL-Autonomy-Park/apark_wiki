@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 760" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif" font-size="15">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 705" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif" font-size="15">
   <title id="t">Indoor Lab network, plan view</title>
   <desc id="d">Top-down view of the Indoor Lab, north up, with the door in the east wall near the north end. Four desktop computers stand along the east wall, evenly spaced between the south-east corner and the door. From the south: an Ubuntu ground station, the Windows motion-capture computer, and two more Ubuntu ground stations. Every computer is wired by Ethernet to one UniFi router and access point, which has no Internet. The robots join that router over Wi-Fi. The three Ubuntu ground stations also reach the Internet over the university eduroam Wi-Fi.</desc>
   <defs>
@@ -112,6 +112,5 @@
     <text x="428" y="633">Ubuntu ground station</text>
     <use href="#windows" x="404" y="648" width="16" height="16"/>
     <text x="428" y="661">Windows mocap PC</text>
-    <text x="40" y="726" fill="#737373" font-size="13">One ground station is also the ROS 2 discovery server. The router's place in the room is not to scale.</text>
   </g>
 </svg>
