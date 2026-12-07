@@ -21,6 +21,9 @@ markdown_extensions:
   - admonition
   - codehilite
   - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - pymdownx.superfences
   - pymdownx.snippets:
       base_path: snippets
@@ -121,6 +124,7 @@ nav:
               - Harness: robots/ground-robots/unitree/harness.md
           - ROSbot 2 Pro: robots/ground-robots/rosbot-2-pro.md
   - Hardware:
+      - hardware/index.md
       - Computing Hardware: hardware/computing-hardware.md
       - Jetsons: hardware/jetsons.md
       - Radio and RC Setup Guide: hardware/radio-and-rc-setup-guide.md
@@ -131,6 +135,7 @@ nav:
       - Weather Station: hardware/weather-station.md
       - Miscellaneous Equipment: hardware/miscellaneous-equipment.md
   - Networking:
+      - networking/index.md
       - Networking Equipment: networking/networking-equipment.md
       - Networking Setup (Indoor Lab): networking/networking-setup-indoor-lab.md
       - IP Reservations: networking/ip-reservations.md
@@ -139,6 +144,7 @@ nav:
       - File Backup Server: networking/file-backup-server.md
       - NTRIP Caster for RTK on Quadcopters: networking/ntrip-caster-for-rtk-on-quadcopters.md
   - Software:
+      - software/index.md
       - Software We Use: software/software-we-use.md
       - Quadcopter Flight Practice: software/quadcopter-flight-practice.md
       - Upgrading ROS 2: software/upgrading-ros-2.md
