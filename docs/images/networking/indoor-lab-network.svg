@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 760" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif" font-size="15">
+  <title id="t">Indoor Lab network, plan view</title>
+  <desc id="d">Top-down view of the Indoor Lab, north up, with the door in the east wall near the north end. Four desktop computers stand along the east wall, evenly spaced between the south-east corner and the door. From the south: an Ubuntu ground station, the Windows motion-capture computer, and two more Ubuntu ground stations. Every computer is wired by Ethernet to one UniFi router and access point, which has no Internet. The robots join that router over Wi-Fi. The three Ubuntu ground stations also reach the Internet over the university eduroam Wi-Fi.</desc>
+  <defs>
+    <symbol id="pc" viewBox="0 0 64 44" overflow="visible">
+      <rect x="0" y="4" width="14" height="36" rx="2" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+      <circle cx="7" cy="12" r="2" fill="#212121"/>
+      <rect x="20" y="0" width="44" height="30" rx="3" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+      <rect x="24" y="4" width="36" height="22" rx="1" fill="#eceff1"/>
+      <line x1="42" y1="30" x2="42" y2="38" stroke="#212121" stroke-width="2"/>
+      <line x1="32" y1="40" x2="52" y2="40" stroke="#212121" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="ubuntu" viewBox="-10 -10 20 20" overflow="visible">
+      <circle r="9" fill="#e95420"/>
+      <circle r="4.6" fill="none" stroke="#ffffff" stroke-width="2.2"/>
+      <circle cx="-5.6" cy="0" r="1.9" fill="#ffffff" stroke="#e95420" stroke-width="0.8"/>
+      <circle cx="2.8" cy="-4.85" r="1.9" fill="#ffffff" stroke="#e95420" stroke-width="0.8"/>
+      <circle cx="2.8" cy="4.85" r="1.9" fill="#ffffff" stroke="#e95420" stroke-width="0.8"/>
+    </symbol>
+    <symbol id="windows" viewBox="-10 -10 20 20" overflow="visible">
+      <rect x="-8" y="-8" width="7.4" height="7.4" fill="#0078d4"/>
+      <rect x="0.6" y="-8" width="7.4" height="7.4" fill="#0078d4"/>
+      <rect x="-8" y="0.6" width="7.4" height="7.4" fill="#0078d4"/>
+      <rect x="0.6" y="0.6" width="7.4" height="7.4" fill="#0078d4"/>
+    </symbol>
+    <symbol id="quad" viewBox="-30 -30 60 60" overflow="visible">
+      <line x1="-16" y1="-16" x2="16" y2="16" stroke="#212121" stroke-width="3"/>
+      <line x1="16" y1="-16" x2="-16" y2="16" stroke="#212121" stroke-width="3"/>
+      <rect x="-7" y="-7" width="14" height="14" rx="3" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+      <circle cx="-17" cy="-17" r="9" fill="none" stroke="#212121" stroke-width="2"/>
+      <circle cx="17" cy="-17" r="9" fill="none" stroke="#212121" stroke-width="2"/>
+      <circle cx="-17" cy="17" r="9" fill="none" stroke="#212121" stroke-width="2"/>
+      <circle cx="17" cy="17" r="9" fill="none" stroke="#212121" stroke-width="2"/>
+    </symbol>
+    <symbol id="rover" viewBox="-30 -30 60 60" overflow="visible">
+      <rect x="-22" y="-13" width="9" height="11" rx="2" fill="#212121"/>
+      <rect x="13" y="-13" width="9" height="11" rx="2" fill="#212121"/>
+      <rect x="-22" y="7" width="9" height="11" rx="2" fill="#212121"/>
+      <rect x="13" y="7" width="9" height="11" rx="2" fill="#212121"/>
+      <rect x="-14" y="-17" width="28" height="38" rx="4" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+      <circle cx="0" cy="-5" r="5" fill="none" stroke="#212121" stroke-width="2"/>
+    </symbol>
+  </defs>
+
+  <!-- Room: same outline as the Indoor Lab plan on Lab Spaces and Dimensions (12 px per ft) -->
+  <rect x="140" y="60" width="216" height="528" fill="#808080" fill-opacity="0.08"/>
+  <path d="M356,96 V60 H140 V588 H356 V132" fill="none" stroke="#737373" stroke-width="2"/>
+  <line x1="356" y1="132" x2="320" y2="132" stroke="#737373" stroke-width="3"/>
+  <path d="M320,132 A36,36 0 0 1 356,96" fill="none" stroke="#737373" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="350" y1="96" x2="362" y2="96" stroke="#737373" stroke-width="2"/>
+  <line x1="350" y1="132" x2="362" y2="132" stroke="#737373" stroke-width="2"/>
+  <text x="368" y="118" fill="#737373" font-style="italic">hallway</text>
+  <text x="248" y="46" text-anchor="middle" fill="#737373">N</text>
+  <polygon points="248,22 243,34 253,34" fill="#737373"/>
+
+  <!-- Internet over eduroam: Ubuntu ground stations only -->
+  <path d="M520,330 a26,26 0 0 1 44,-18 a32,32 0 0 1 58,10 a24,24 0 0 1 8,46 h-104 a22,22 0 0 1 -6,-38 z" fill="#fff8e1" stroke="#ef6c00" stroke-width="2"/>
+  <text x="578" y="346" text-anchor="middle" fill="#ef6c00" font-weight="600">eduroam</text>
+  <text x="578" y="364" text-anchor="middle" fill="#737373" font-size="13">Internet</text>
+  <path d="M354,497 C 430,497 470,420 516,370" fill="none" stroke="#ef6c00" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <path d="M354,314 C 430,314 470,330 512,338" fill="none" stroke="#ef6c00" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <path d="M354,223 C 430,223 480,280 530,312" fill="none" stroke="#ef6c00" stroke-width="2.5" stroke-dasharray="8 6"/>
+
+  <!-- Router and access point (position in the room is schematic) -->
+  <rect x="166" y="332" width="66" height="30" rx="6" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+  <circle cx="180" cy="347" r="3" fill="#43a047"/>
+  <circle cx="192" cy="347" r="3" fill="#43a047"/>
+  <circle cx="204" cy="347" r="3" fill="#43a047"/>
+  <line x1="220" y1="332" x2="226" y2="316" stroke="#212121" stroke-width="2"/>
+  <text x="199" y="380" text-anchor="middle" fill="#212121" font-size="13" font-weight="600">Router +</text>
+  <text x="199" y="396" text-anchor="middle" fill="#212121" font-size="13" font-weight="600">access point</text>
+  <text x="199" y="412" text-anchor="middle" fill="#737373" font-size="12">no Internet</text>
+
+  <!-- Ethernet from every computer -->
+  <g fill="none" stroke="#616161" stroke-width="2.5">
+    <path d="M286,497 C 256,497 256,358 232,358"/>
+    <path d="M286,406 C 260,406 256,352 232,352"/>
+    <path d="M286,314 C 260,314 256,342 232,342"/>
+    <path d="M286,223 C 256,223 256,336 232,336"/>
+  </g>
+
+  <!-- Computers along the east wall, south to north: Ubuntu, Windows (mocap), Ubuntu, Ubuntu -->
+  <use href="#pc" x="286" y="475" width="64" height="44"/>
+  <use href="#ubuntu" x="319" y="480" width="16" height="16"/>
+  <use href="#pc" x="286" y="384" width="64" height="44"/>
+  <use href="#windows" x="319" y="389" width="16" height="16"/>
+  <use href="#pc" x="286" y="292" width="64" height="44"/>
+  <use href="#ubuntu" x="319" y="297" width="16" height="16"/>
+  <use href="#pc" x="286" y="201" width="64" height="44"/>
+  <use href="#ubuntu" x="319" y="206" width="16" height="16"/>
+
+  <!-- Robots on the lab Wi-Fi -->
+  <g fill="none" stroke="#1e88e5" stroke-width="2">
+    <path d="M216,312 a14,14 0 0 0 -16,-10"/>
+    <path d="M222,304 a24,24 0 0 0 -26,-16"/>
+  </g>
+  <path d="M206,296 C 200,250 200,220 196,196" fill="none" stroke="#1e88e5" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <path d="M196,300 C 180,270 175,250 172,236" fill="none" stroke="#1e88e5" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <use href="#quad" x="176" y="140" width="56" height="56"/>
+  <use href="#rover" x="150" y="190" width="44" height="44"/>
+  <text x="204" y="132" text-anchor="middle" fill="#1e88e5" font-size="13" font-weight="600">robots</text>
+
+  <!-- Legend -->
+  <g font-size="14" fill="#212121">
+    <line x1="40" y1="628" x2="90" y2="628" stroke="#616161" stroke-width="2.5"/>
+    <text x="100" y="633">Ethernet: the lab network, no Internet</text>
+    <line x1="40" y1="656" x2="90" y2="656" stroke="#1e88e5" stroke-width="2.5" stroke-dasharray="8 6"/>
+    <text x="100" y="661">Lab Wi-Fi: robots</text>
+    <line x1="40" y1="684" x2="90" y2="684" stroke="#ef6c00" stroke-width="2.5" stroke-dasharray="8 6"/>
+    <text x="100" y="689">eduroam Wi-Fi: Internet for the ground stations</text>
+    <use href="#ubuntu" x="404" y="620" width="16" height="16"/>
+    <text x="428" y="633">Ubuntu ground station</text>
+    <use href="#windows" x="404" y="648" width="16" height="16"/>
+    <text x="428" y="661">Windows mocap PC</text>
+    <text x="40" y="726" fill="#737373" font-size="13">One ground station is also the ROS 2 discovery server. The router's place in the room is not to scale.</text>
+  </g>
+</svg>

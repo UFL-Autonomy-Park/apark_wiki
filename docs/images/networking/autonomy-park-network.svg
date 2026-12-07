@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif" font-size="15">
+  <title id="t">Autonomy Park network, plan view</title>
+  <desc id="d">Schematic plan of the Autonomy Park network. A Starlink dish feeds the gateway in the main shed. The gateway connects, by Ethernet, to the main switch, to a Wi-Fi access point in the main shed, and to an outdoor Wi-Fi access point at the near end of the field. The main switch connects to a Wi-Fi access point and a small switch in the storage shed, and to an outdoor Wi-Fi access point at the far end of the field. Robots on the field join over Wi-Fi. Device positions are approximate.</desc>
+  <defs>
+    <symbol id="ap" viewBox="-20 -20 40 40" overflow="visible">
+      <circle r="13" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+      <circle r="3" fill="#1e88e5"/>
+      <path d="M-7,-4 a8,8 0 0 1 14,0" fill="none" stroke="#1e88e5" stroke-width="2"/>
+      <path d="M-10,-7 a12,12 0 0 1 20,0" fill="none" stroke="#1e88e5" stroke-width="2"/>
+    </symbol>
+    <symbol id="quad" viewBox="-30 -30 60 60" overflow="visible">
+      <line x1="-16" y1="-16" x2="16" y2="16" stroke="#212121" stroke-width="3"/>
+      <line x1="16" y1="-16" x2="-16" y2="16" stroke="#212121" stroke-width="3"/>
+      <rect x="-7" y="-7" width="14" height="14" rx="3" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+      <circle cx="-17" cy="-17" r="9" fill="none" stroke="#212121" stroke-width="2"/>
+      <circle cx="17" cy="-17" r="9" fill="none" stroke="#212121" stroke-width="2"/>
+      <circle cx="-17" cy="17" r="9" fill="none" stroke="#212121" stroke-width="2"/>
+      <circle cx="17" cy="17" r="9" fill="none" stroke="#212121" stroke-width="2"/>
+    </symbol>
+    <symbol id="rover" viewBox="-30 -30 60 60" overflow="visible">
+      <rect x="-22" y="-13" width="9" height="11" rx="2" fill="#212121"/>
+      <rect x="13" y="-13" width="9" height="11" rx="2" fill="#212121"/>
+      <rect x="-22" y="7" width="9" height="11" rx="2" fill="#212121"/>
+      <rect x="13" y="7" width="9" height="11" rx="2" fill="#212121"/>
+      <rect x="-14" y="-17" width="28" height="38" rx="4" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+      <circle cx="0" cy="-5" r="5" fill="none" stroke="#212121" stroke-width="2"/>
+    </symbol>
+  </defs>
+
+  <!-- Field and sheds: same layout as the Autonomy Park plan on Lab Spaces and Dimensions, sheds enlarged -->
+  <rect x="330" y="170" width="540" height="150" fill="#808080" fill-opacity="0.08" stroke="#737373" stroke-width="2"/>
+  <text x="600" y="345" text-anchor="middle" fill="#737373" font-style="italic">netted flight area</text>
+  <rect x="180" y="200" width="130" height="120" fill="#808080" fill-opacity="0.15" stroke="#737373" stroke-width="2"/>
+  <text x="246" y="340" fill="#737373" font-size="13">main shed</text>
+  <rect x="30" y="230" width="120" height="90" fill="#808080" fill-opacity="0.15" stroke="#737373" stroke-width="2"/>
+  <text x="90" y="340" text-anchor="middle" fill="#737373" font-size="13">storage shed</text>
+
+  <!-- Starlink -->
+  <path d="M222,96 a26,26 0 0 1 46,-14 l-36,36 a26,26 0 0 1 -10,-22 z" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+  <line x1="240" y1="110" x2="236" y2="132" stroke="#212121" stroke-width="2"/>
+  <line x1="226" y1="132" x2="248" y2="132" stroke="#212121" stroke-width="3" stroke-linecap="round"/>
+  <text x="282" y="84" fill="#212121" font-weight="600">Starlink</text>
+  <text x="282" y="102" fill="#737373" font-size="13">Internet</text>
+
+  <!-- Ethernet -->
+  <g fill="none" stroke="#616161" stroke-width="2.5">
+    <line x1="237" y1="134" x2="237" y2="214"/>
+    <line x1="237" y1="240" x2="237" y2="256"/>
+    <path d="M276,227 H286 V290"/>
+    <path d="M276,227 C 330,227 330,150 362,150 H372"/>
+    <path d="M200,269 H120 V256"/>
+    <path d="M200,276 H66 V284"/>
+    <path d="M237,282 V420 H854 V340"/>
+  </g>
+
+  <!-- Main shed: gateway, main switch, access point -->
+  <rect x="198" y="214" width="78" height="26" rx="5" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+  <text x="237" y="232" text-anchor="middle" fill="#212121" font-size="13" font-weight="600">Gateway</text>
+  <rect x="198" y="256" width="78" height="26" rx="5" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+  <text x="237" y="274" text-anchor="middle" fill="#212121" font-size="13" font-weight="600">Switch</text>
+  <use href="#ap" x="272" y="286" width="28" height="28"/>
+
+  <!-- Storage shed: small switch and access point -->
+  <use href="#ap" x="106" y="236" width="28" height="28"/>
+  <rect x="44" y="284" width="44" height="20" rx="4" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+  <text x="66" y="298" text-anchor="middle" fill="#212121" font-size="11">switch</text>
+
+  <!-- Outdoor access points at both ends of the field -->
+  <use href="#ap" x="364" y="136" width="28" height="28"/>
+  <text x="400" y="138" fill="#212121" font-size="13">outdoor Wi-Fi</text>
+  <use href="#ap" x="840" y="312" width="28" height="28"/>
+  <text x="832" y="362" text-anchor="end" fill="#212121" font-size="13">outdoor Wi-Fi</text>
+
+  <!-- Robots on Wi-Fi -->
+  <use href="#quad" x="560" y="200" width="56" height="56"/>
+  <use href="#rover" x="660" y="230" width="48" height="48"/>
+  <g fill="none" stroke="#1e88e5" stroke-width="2.5" stroke-dasharray="8 6">
+    <path d="M392,160 C 470,170 520,190 560,218"/>
+    <path d="M842,316 C 780,300 740,270 708,258"/>
+  </g>
+
+  <!-- Legend -->
+  <g font-size="14" fill="#212121">
+    <line x1="40" y1="472" x2="90" y2="472" stroke="#616161" stroke-width="2.5"/>
+    <text x="100" y="477">Ethernet</text>
+    <line x1="200" y1="472" x2="250" y2="472" stroke="#1e88e5" stroke-width="2.5" stroke-dasharray="8 6"/>
+    <text x="260" y="477">Wi-Fi: robots</text>
+    <use href="#ap" x="390" y="458" width="28" height="28"/>
+    <text x="426" y="477">Wi-Fi access point</text>
+    <text x="40" y="520" fill="#737373" font-size="13">Device positions are approximate. Models, addresses and ports are on the Networking Equipment page.</text>
+  </g>
+</svg>
