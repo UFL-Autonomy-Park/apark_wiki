@@ -1,7 +1,7 @@
 ---
 title: RTK Setup
 author: Max Gardenswartz
-updated: 2026-12-01
+updated: 2026-12-07
 applies_to: [apark]
 glance: >-
   RTK corrections come from our Emlid Reach RS3 ground station. Ground robots with an Emlid unit get them over LoRa radio; all other robots get them from the RTKLib caster, never the RS3's embedded caster.
@@ -84,11 +84,34 @@ The screenshots below are the same settings in the app.
 
 </div>
 
-* **Our Emlid units:** one RS3, which is the ground station, and eight rover units: four RS+ units labelled Emlid RS 001 to 004, and four M+ units labelled EMLID-M-001 to EMLID-M-004. All eight rovers are configured identically.
+## Inventory
+
+Our ground station is the Emlid Reach RS3 [above](#ground-station). The rovers, the units that go on the robots, are labelled EMLID-RS-00# (Reach RS+) and EMLID-M-00# (Reach M+). All nine are configured identically.
+
+| Name | Ready to Use | Model | Last Updated |
+|---|---|---|---|
+| EMLID-RS-001 | ✅ | Reach RS+ | 2026-12-07 |
+| EMLID-RS-002 | ✅ | Reach RS+ | 2026-12-07 |
+| EMLID-RS-003 | ✅ | Reach RS+ | 2026-12-07 |
+| EMLID-RS-004 | ✅ | Reach RS+ | 2026-12-07 |
+| EMLID-RS-005 | ✅ | Reach RS+ | 2026-12-07 |
+| EMLID-M-001 | ❌ | Reach M+ | 2026-12-07 |
+| EMLID-M-002 | ✅ | Reach M+ | 2026-12-07 |
+| EMLID-M-003 | ❌ | Reach M+ | 2026-12-07 |
+| EMLID-M-004 | ❌ | Reach M+ | 2026-12-07 |
+
+!!! warning "The M+ Units Are Very Unreliable"
+    Only EMLID-M-002 works. The others never converge to a stable estimate. Switching the corrections between LoRa and NTRIP, changing the LoRa antenna, and changing the GPS antenna did not help.
+
+!!! warning "No RTK Fix on a Moving Go1"
+    As of 2026-12-07, every Emlid unit we tested on a Unitree Go1, RS+ and M+ alike, loses its RTK fix as soon as the robot moves, with corrections over NTRIP or over LoRa. The cause is *Unknown*{ .unknown }.
+
+!!! note "Which Satellite Constellations to Track"
+    This page does not specify which satellite constellations (such as GLONASS) each receiver tracks. Tracking as many as possible is generally fine: that data stays on the receiver, so it does not reach LoRa's data limits or clog the Wi-Fi network. Corrections are different. They are messages sent from the base station over LoRa or Wi-Fi, so their size matters.
 
 ## Emlid Flow Settings for Rovers/Clients
 
-These are the settings of one of the rover Emlid RS+ units in the Emlid Flow app. All eight rovers (four RS+ and four M+) are configured identically. While any could be used as a base station, we use them on robots as recipients of RTK corrections ("rovers").
+These are the settings of one of the rover Emlid RS+ units in the Emlid Flow app. All nine rovers (five RS+ and four M+) are configured identically. While any could be used as a base station, we use them on robots as recipients of RTK corrections ("rovers").
 
 !!! note "Configuring a Freshly Flashed Unit"
     When freshly flashed, an Emlid unit creates its own Wi-Fi network, named with the last four characters of its MAC address. The password is `emlidreach`. To configure it:
@@ -147,3 +170,6 @@ The caster is already running. For how it was built, see [NTRIP Caster for RTK o
 ## Knowing the Fix Is Good
 
 --8<-- "good-fix-quadcopter.md"
+
+!!! warning "Standing Over an M+ Degrades Its Fix"
+    The Emlid M+ units are extremely sensitive. Simply standing over one is enough to degrade its fix.
