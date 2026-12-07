@@ -52,7 +52,7 @@ The Motive 2.0.2 installer needs no login to download. Running Motive still need
 1. **Remove all robots with markers from the camera field of view**  
 	- Place the robots in a locker or cover them to avoid interference.
 
-![Coordinate System](../images/facilities/coords.png){ align="center" width="50%" }
+![The OptiTrack CS-200 calibration square with the X axis (red) along one arm, the Z axis (blue) along the other, and the Y axis (green) pointing up from the corner.](../images/facilities/optitrack-cs-200-axes.jpg){ align="center" width="50%" }
 
 ![Calibration Wand](../images/facilities/wand.jpg){ align="center" width="50%" }
 
