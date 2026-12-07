@@ -100,6 +100,10 @@ Our ground station is the Emlid Reach RS3 [above](#ground-station). The rovers, 
 | EMLID-M-003 | ❌ | Reach M+ | 2026-12-07 |
 | EMLID-M-004 | ❌ | Reach M+ | 2026-12-07 |
 
+![An Emlid Reach M+ RTK GNSS module, a small black box, wired to a separate Emlid LoRa radio with a black antenna.](../images/facilities/emlid-reach-m-plus.jpg){ width="50%" }
+
+*The Emlid Reach M+ with its LoRa radio (stock image).*
+
 !!! warning "The M+ Units Are Very Unreliable"
     Only EMLID-M-002 works. The others never converge to a stable estimate. Switching the corrections between LoRa and NTRIP, changing the LoRa antenna, and changing the GPS antenna did not help.
 
