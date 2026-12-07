@@ -15,4 +15,4 @@ Hard rules:
 - Large binaries go through Git LFS. Use `.jpg`, never `.jpeg`.
 - Never infer a page's `author`. Ask Max; if he says unknown, write `Unknown` (rendered red italic). Same convention for any other missing fact (DESIGN section 6).
 - Use the canonical names: Autonomy Park, Indoor Lab, SCC Lab. Never "Mocap Lab", "Outdoor Lab", or NCR (DESIGN section 3).
-- Max Gardenswartz reviews and signs off every task.
+- The user reviews and signs off every task.

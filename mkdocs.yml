@@ -8,6 +8,7 @@ theme:
     - content.tabs.link
     - navigation.tabs
     - navigation.sections
+    - navigation.indexes
 extra:
   generator: false
 extra_css:
@@ -53,6 +54,7 @@ nav:
       - Edit the Wiki: start-here/edit-the-wiki.md
       - FAQ: start-here/faq.md
   - Robots:
+      - robots/index.md
       - Quadcopters:
           - Parrot Bebop 2:
               - Overview: robots/quadcopters/parrot-bebop-2/overview.md
