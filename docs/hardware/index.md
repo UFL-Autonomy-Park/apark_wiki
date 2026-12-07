@@ -13,7 +13,7 @@ The equipment that is not a robot, at the Autonomy Park and the Indoor Lab. The 
 
 <div class="pic-card" markdown>
 
-![An NVIDIA Jetson AGX Orin, a gray box with a slatted top, next to a Jetson Orin Nano developer kit, a small board with a black fan.](../images/hardware/jetson-agx-orin-and-orin-nano.jpg){ .off-glb }
+[![An NVIDIA Jetson AGX Orin, a gray box with a slatted top, next to a Jetson Orin Nano developer kit, a small board with a black fan.](../images/hardware/jetson-agx-orin-and-orin-nano.jpg){ .off-glb }](jetsons.md)
 
 **NVIDIA Jetson AGX Orin and Orin Nano**
 
@@ -23,7 +23,7 @@ The equipment that is not a robot, at the Autonomy Park and the Indoor Lab. The 
 
 <div class="pic-card" markdown>
 
-![A silver FrSky Taranis X9D Plus radio transmitter with two sticks, toggle switches, and a blue screen.](../images/hardware/frsky-taranis-x9d-plus.jpg){ .off-glb }
+[![A silver FrSky Taranis X9D Plus radio transmitter with two sticks, toggle switches, and a blue screen.](../images/hardware/frsky-taranis-x9d-plus.jpg){ .off-glb }](radio-and-rc-setup-guide.md)
 
 **FrSky Taranis X9D Plus**
 
@@ -33,7 +33,7 @@ The equipment that is not a robot, at the Autonomy Park and the Indoor Lab. The 
 
 <div class="pic-card" markdown>
 
-![A white PlayStation 5 DualSense wireless controller.](../images/controllers/dualsense-wireless-controller.jpg){ .off-glb }
+[![A white PlayStation 5 DualSense wireless controller.](../images/controllers/dualsense-wireless-controller.jpg){ .off-glb }](wireless-controllers.md)
 
 **PlayStation 5 DualSense Controller**
 
@@ -43,7 +43,7 @@ The equipment that is not a robot, at the Autonomy Park and the Indoor Lab. The 
 
 <div class="pic-card" markdown>
 
-![An Emlid Reach RS3 GNSS receiver beside its carrying case.](../images/facilities/emlid-reach-rs3.jpg){ .off-glb }
+[![An Emlid Reach RS3 GNSS receiver beside its carrying case.](../images/facilities/emlid-reach-rs3.jpg){ .off-glb }](rtk-setup.md)
 
 **Emlid Reach RS3**
 
@@ -53,7 +53,7 @@ The equipment that is not a robot, at the Autonomy Park and the Indoor Lab. The 
 
 <div class="pic-card" markdown>
 
-![The OptiTrack CS-200 calibration square, a black L-shaped plate with three markers, on a wooden floor.](../images/facilities/optitrack.jpg){ .off-glb }
+[![An OptiTrack Prime 17W camera: a black square face with a lens ringed by LEDs and a blue light ring.](../images/hardware/optitrack-prime-17w.jpg){ .off-glb }](mocap-calibration.md)
 
 **OptiTrack Motion Capture**
 
@@ -63,7 +63,7 @@ The equipment that is not a robot, at the Autonomy Park and the Indoor Lab. The 
 
 <div class="pic-card" markdown>
 
-![A white Lorex bullet security camera on a wall mount.](../images/hardware/lorex-security-camera.jpg){ .off-glb }
+[![A white Lorex bullet security camera on a wall mount.](../images/hardware/lorex-security-camera.jpg){ .off-glb }](security-cameras.md)
 
 **Lorex Security Cameras**
 
@@ -73,9 +73,19 @@ The equipment that is not a robot, at the Autonomy Park and the Indoor Lab. The 
 
 <div class="pic-card" markdown>
 
-![A drawing of weather instruments: a thermometer, a windsock, a barometer, and a pressure gauge.](../images/hardware/weather-station.jpg){ .off-glb }
+[![A drawing of weather instruments: a thermometer, a windsock, a barometer, and a pressure gauge.](../images/hardware/weather-station.jpg){ .off-glb }](weather-station.md)
 
 **Weather Station**
+
+<span class="place-tag place-tag--apark">Autonomy Park</span>
+
+</div>
+
+<div class="pic-card" markdown>
+
+[![A coiled yellow extension cord.](../images/hardware/extension-cable.jpg){ .off-glb }](miscellaneous-equipment.md)
+
+**Miscellaneous Equipment**
 
 <span class="place-tag place-tag--apark">Autonomy Park</span>
 
