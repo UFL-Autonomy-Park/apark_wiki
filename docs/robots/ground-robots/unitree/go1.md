@@ -1,10 +1,12 @@
 ---
 title: Go1
 author: "Wyatt Cross, Max Gardenswartz"
-updated: 2026-11-18
+updated: 2026-12-07
 applies_to: [apark]
-# glance: >-
-#   The Unitree Go1, the smaller of our two robot dogs: startup video, static transforms for the old dog hardware, and the manual.
+glance: >-
+  The Go1 is the smaller of our two robot dogs, light enough for one person to carry.
+  Its motors stay powered after it sits down and can crush fingers, so learn the shutdown
+  sequence on this page before you touch it.
 ---
 
 ![The Unitree Go1 quadruped robot in white and gray, with a carrying handle on top.](../../../images/ground-robots/unitree-go1-orthographicview.jpeg){ width="40%" }
