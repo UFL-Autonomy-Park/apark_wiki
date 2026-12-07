@@ -45,7 +45,7 @@ A virtual machine (VMware) lets you run Linux on your Windows computer without d
 
 2. Fill in your name, a username and a password for the virtual machine.
 
-3. When it asks how large the disk should be, leave the standard size (20 GB) for just the ROS tutorials. If you need to flash NVIDIA Jetsons or do more with your VM, select 100 GB. Larger projects need more: see the note on disk space in [Software We Use](software-we-use.md#ubuntu).
+3. When it asks how large the disk should be, leave the standard size (20 GB) for just the ROS tutorials. If you need to flash NVIDIA Jetsons or do more with your VM, select 100 GB. Larger projects need more: see the note on disk space in [Installation Help](installation-help.md#ubuntu).
 
     ![The New Virtual Machine Wizard disk capacity step with a maximum disk size of 20 GB.](../images/tutorials/vm-disk-size.jpg){ width="50%" }
 
@@ -83,7 +83,7 @@ A virtual machine (VMware) lets you run Linux on your Windows computer without d
 
 ## Next: ROS 2
 
-Open the terminal and install ROS 2 by following the official Humble guide. A video walkthrough is on [Software We Use](software-we-use.md#ros-2-humble). Then do the tutorials.
+Open the terminal and install ROS 2 by following the official Humble guide. A video walkthrough is on [Installation Help](installation-help.md#ros-2-humble). Then do the tutorials.
 
 [ROS 2 Humble Installation](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html){ .md-button }
 [ROS 2 Humble Tutorials](https://docs.ros.org/en/humble/Tutorials.html){ .md-button }

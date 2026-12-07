@@ -146,6 +146,7 @@ nav:
   - Software:
       - software/index.md
       - Software We Use: software/software-we-use.md
+      - Installation Help: software/installation-help.md
       - Quadcopter Flight Practice: software/quadcopter-flight-practice.md
       - Upgrading ROS 2: software/upgrading-ros-2.md
       - AI for Debugging Jetsons: software/ai-for-debugging-jetsons.md

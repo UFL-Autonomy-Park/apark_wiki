@@ -23,7 +23,7 @@ glance: >-
 | PX4 | ❌ Not safe | Port the parameters by hand: see [Upgrading PX4 Firmware](../robots/quadcopters/homebrew/maintain/upgrading-px4-firmware.md). |
 | JetPack | ❌ Not safe | Needs a revised `homebrew_docker`. |
 | ROS 2 distribution | ❌ Never | |
-| Ubuntu version | ❌ Never | See [Software We Use](software-we-use.md#ubuntu). |
+| Ubuntu version | ❌ Never | See [Installation Help](installation-help.md#ubuntu). |
 | OptiTrack Motive | ❌ Cannot be upgraded | Our license, and so our access to updates, expired. If the license key is lost, or Motive stops working (for example after a forced Windows upgrade), replacing it is not safe: it would force a switch from VRPN to NatNet. |
 | Freefly Astro software | ⚠️ Sometimes | It depends on if Freefly updates the minor version of the underlying APX4. All updates tested thus far have not changed the PX4 version and have been fine. |
 
