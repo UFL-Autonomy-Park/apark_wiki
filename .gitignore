@@ -1,72 +1,15 @@
-# Wordpress - ignore core, configuration, examples, uploads and logs.
-# https://github.com/github/gitignore/blob/main/WordPress.gitignore
-
-# Core
-#
-# Note: if you want to stage/commit WP core files
-# you can delete this whole section/until Configuration.
-/wp-admin/
-/wp-content/index.php
-/wp-content/languages
-/wp-content/plugins/index.php
-/wp-content/themes/index.php
-/wp-includes/
-/index.php
-/license.txt
-/readme.html
-/wp-*.php
-/xmlrpc.php
-
-# Configuration
-wp-config.php
-
-# Example themes
-/wp-content/themes/twenty*/
-
-# Example plugin
-/wp-content/plugins/hello.php
-
-# Uploads
-/wp-content/uploads/
-
-# Log files
-*.log
-
-# htaccess
-/.htaccess
-
-# All plugins
-#
-# Note: If you wish to whitelist plugins,
-# uncomment the next line
-#/wp-content/plugins
-
-# All themes
-#
-# Note: If you wish to whitelist themes,
-# uncomment the next line
-#/wp-content/themes
 # macOS
 .DS_Store
 
-# Local-only working material (NOT for the public repo: personal data, large raw media, drafts)
-/possible_assets/
-/Autonomy Park and SCC Lab Roster.xlsx
-/*.xlsx
-
-# Python / mkdocs build
+# Python and MkDocs build output
 /site/
 /.venv/
 /venv/
 __pycache__/
 *.pyc
 
-# Local-only security notes (never commit)
+# Local-only notes (never commit)
 /meta/private/
-/unused/originals/
 
-# Raw Google Drive exports and files awaiting review (may hold sensitive data)
-/Relevant Google Drive Files/
-/NDAA Compliant RC Controllers.pdf
-/Mocap/
-/oct22-new-stuff/
+# Spreadsheets and other raw working files stay out of the public repo
+/*.xlsx
