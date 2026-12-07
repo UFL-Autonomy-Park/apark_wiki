@@ -135,7 +135,7 @@
 .logo-row {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 2rem;
   margin: 1rem 0 1.5rem;
   text-align: center;
@@ -146,4 +146,8 @@
 .md-typeset .logo-row img {
   height: 8rem;
   width: auto;
+}
+.md-typeset .pic-card a img:hover,
+.md-typeset .logo-row a img:hover {
+  opacity: 0.8;
 }

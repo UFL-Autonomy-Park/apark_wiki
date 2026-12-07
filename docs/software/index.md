@@ -11,7 +11,7 @@ hide:
 
 <div markdown>
 
-![The Ubuntu logo: a white circle of friends on an orange disc.](../images/software/ubuntu-logo.png){ .off-glb }
+[![The Ubuntu logo: a white circle of friends on an orange disc.](../images/software/ubuntu-logo.png){ .off-glb }](installation-help.md#ubuntu)
 
 **Ubuntu 22.04**
 
@@ -19,7 +19,7 @@ hide:
 
 <div markdown>
 
-![The ROS 2 Humble Hawksbill logo: a cartoon sea turtle in a bow tie.](../images/software/ros-2-humble-logo.jpg){ .off-glb }
+[![The ROS 2 Humble Hawksbill logo: a cartoon sea turtle in a bow tie.](../images/software/ros-2-humble-logo.jpg){ .off-glb }](installation-help.md#ros-2-humble)
 
 **ROS 2 Humble**
 
@@ -31,11 +31,11 @@ Every lab computer runs Ubuntu 22.04, with ROS 2 Humble as the middleware betwee
 
 All of our code is on GitHub.
 
-[:fontawesome-brands-github: UFL-Autonomy-Park on GitHub](https://github.com/UFL-Autonomy-Park/){ .md-button }
+[Autonomy Park GitHub](https://github.com/UFL-Autonomy-Park/){ .md-button }
 
 The Autonomy Park SITL is our sim-to-real pipeline: test your code in a simulated Autonomy Park before you run it on a robot.
 
-![The simulated Autonomy Park in Gazebo: the netted flight area, its poles, a shed, and trees on a flat field.](../images/software/autonomy-park-sitl.jpg){ width="80%" }
+[![The simulated Autonomy Park in Gazebo: the netted flight area, its poles, a shed, and trees on a flat field.](../images/software/autonomy-park-sitl.jpg){ width="56%" .off-glb }](autonomy-park-sitl.md)
 
 *The Autonomy Park in the SITL simulation.*
 
