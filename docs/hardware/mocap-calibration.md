@@ -33,6 +33,10 @@ The [video on the Bebop Overview](../robots/quadcopters/parrot-bebop-2/overview.
 
 The Indoor Lab has 20 OptiTrack Prime 17W cameras mounted. There may be spares, but nobody knows where they are right now.
 
+![An OptiTrack Prime 17W camera: a black square face with a lens ringed by LEDs and a blue light ring.](../images/hardware/optitrack-prime-17w.jpg){ width="50%" }
+
+*The OptiTrack Prime 17W camera (stock image).*
+
 ## Calibration File for MAE-A 313
 
 The current calibration file is `main.cal`. It is already on the Motive computer (MAE-MH-BPLKHL2), in `C:\Motive 2.02 NCR Calibration Files`. This download is a backup copy. It was made in October 2025, and Motive rated its accuracy "Exceptional". Its mean error is *Unknown*{ .unknown }.
