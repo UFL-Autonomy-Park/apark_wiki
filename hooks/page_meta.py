@@ -4,10 +4,10 @@ A page that has an `author` key gets, directly under its title:
   1. a byline box (author, updated, status, facility)
   2. an "At a glance" box built from the `glance` sentence(s)
 
-Pages without `author` are left alone until they are migrated (meta/TASKS.md, T-006),
+Pages without `author` (such as the home page) are left alone,
 except that a `status` other than `active` always draws a status banner, with or without
 an author, because a warning must not wait on authorship.
-The contract for every key is in meta/DESIGN.md, section 6.
+The contract for every key is in meta/DESIGN.md, under Front Matter.
 """
 import datetime
 import html
@@ -54,7 +54,7 @@ def _check(meta, src):
     if meta.get("status", "active") not in STATUSES:
         log.warning("%s: status must be one of %s", src, sorted(STATUSES))
     if "author_confidence" in meta:
-        log.warning("%s: 'author_confidence' is obsolete; ask Max for the author, or write Unknown", src)
+        log.warning("%s: 'author_confidence' is obsolete; ask the page's writers or the maintainers for the author, or write Unknown", src)
     for facility in _as_list(meta.get("applies_to")):
         if facility not in FACILITIES:
             log.warning("%s: applies_to '%s' is not one of %s", src, facility, sorted(FACILITIES))
