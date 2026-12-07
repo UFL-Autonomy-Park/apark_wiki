@@ -92,7 +92,7 @@ chmod +x ~/Downloads/QGroundControl.AppImage
 
 ### Gazebo
 
-PX4 SITL uses Gazebo Harmonic. Install it following the vendor guide linked above.
+Autonomy Park SITL uses Gazebo Harmonic. Install it following the vendor guide linked above.
 
 ### Planned Change: MAVROS to uXRCE-DDS
 
