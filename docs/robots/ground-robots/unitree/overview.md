@@ -7,7 +7,7 @@ glance: >-
   Our Unitree robot dogs, the Go1 and the B1, and harness information.
 ---
 
-![The unitree b1 and go1 in a field.](../../../images/ground-robots/unitree-b1-and-go1.jpeg){ width="40%" }
+![The unitree b1 and go1 in a field.](../../../images/ground-robots/unitree-b1-and-go1.jpg){ width="40%" }
 
 
 Unitree makes the Go1 and the B1, our two kinds of robot dog.

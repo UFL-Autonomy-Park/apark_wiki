@@ -9,7 +9,7 @@ glance: >-
   sequence on this page before you touch it.
 ---
 
-![The Unitree Go1 quadruped robot in white and gray, with a carrying handle on top.](../../../images/ground-robots/unitree-go1-orthographicview.jpeg){ width="40%" }
+![The Unitree Go1 quadruped robot in white and gray, with a carrying handle on top.](../../../images/ground-robots/unitree-go1-orthographicview.jpg){ width="40%" }
 
 Go1 is the smaller of the two quadrupeds available. It can be carried by a single person and has a runtime of about 10 minutes with all sensors enabled and high Jetson utilization.
 
@@ -31,7 +31,7 @@ We have three Go1s.
 | 165 | Undergoing software upgrade process | Autonomy Park | 2026-11-18 |
 | 166 (Scooby) | In use by Dr. Mao (has old backpack revision) | Indoor Lab | 2026-11-18 |
 
-![All 3 small quads](../../../images/ground-robots/unitree-go1-fleet.jpeg){ width="40%" }
+![All 3 small quads](../../../images/ground-robots/unitree-go1-fleet.jpg){ width="40%" }
 
 ## Quadruped Startup
 
