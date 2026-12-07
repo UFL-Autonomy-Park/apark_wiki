@@ -54,7 +54,6 @@ nav:
       - FAQ: start-here/faq.md
   - Robots:
       - Quadcopters:
-          - Starling 2 Max: robots/quadcopters/starling-2-max.md
           - Parrot Bebop 2:
               - Overview: robots/quadcopters/parrot-bebop-2/overview.md
               - Known Issues: robots/quadcopters/parrot-bebop-2/known-issues.md
