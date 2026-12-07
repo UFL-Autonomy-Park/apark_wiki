@@ -15,6 +15,7 @@ extra_css:
   - stylesheets/extra.css
 hooks:
   - hooks/page_meta.py
+  - hooks/css_version.py
 markdown_extensions:
   - attr_list
   - md_in_html
