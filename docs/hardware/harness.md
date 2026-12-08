@@ -7,7 +7,7 @@ glance: >-
   A harness lets you test a low-level motor controller (for example, reinforcement learning) on a Go1 or B1 safely.
 ---
 
-![A Unitree robot dog hanging by a strap from the crossbar of an aluminum frame, its feet just off the floor.](../../../images/ground-robots/unitree-harness.jpg){ width="40%" }
+![A Unitree robot dog hanging by a strap from the crossbar of an aluminum frame, its feet just off the floor.](../images/ground-robots/unitree-harness.jpg){ width="40%" }
 
 *The harness frame holding a robot dog (from the Unitree Harness Manual).*
 

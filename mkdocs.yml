@@ -111,15 +111,10 @@ nav:
               - Repairs: robots/quadcopters/freefly/repairs.md
           - Freefly Alta X: robots/quadcopters/freefly/retired/freefly-alta-x.md
       - Ground Robots:
-          - Clearpath:
-              - Overview: robots/ground-robots/clearpath/overview.md
-              - Husky A200: robots/ground-robots/clearpath/husky-a200.md
-              - Jackal UGV: robots/ground-robots/clearpath/jackal-ugv.md
-          - Unitree:
-              - Overview: robots/ground-robots/unitree/overview.md
-              - Go1: robots/ground-robots/unitree/go1.md
-              - B1: robots/ground-robots/unitree/b1.md
-              - Harness: robots/ground-robots/unitree/harness.md
+          - Clearpath Husky A200: robots/ground-robots/clearpath/husky-a200.md
+          - Clearpath Jackal UGV: robots/ground-robots/clearpath/jackal-ugv.md
+          - Unitree Go1: robots/ground-robots/unitree/go1.md
+          - Unitree B1: robots/ground-robots/unitree/b1.md
           - ROSbot 2 Pro: robots/ground-robots/rosbot-2-pro.md
   - Hardware:
       - hardware/index.md
@@ -131,6 +126,7 @@ nav:
       - Mocap Calibration: hardware/mocap-calibration.md
       - Security Cameras: hardware/security-cameras.md
       - Weather Station: hardware/weather-station.md
+      - Harness: hardware/harness.md
       - Miscellaneous Equipment: hardware/miscellaneous-equipment.md
   - Networking:
       - networking/index.md

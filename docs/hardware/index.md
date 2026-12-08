@@ -83,6 +83,16 @@ glance: >-
 
 <div class="pic-card" markdown>
 
+[![A Unitree robot dog hanging by a strap from the crossbar of an aluminum frame, its feet just off the floor.](../images/ground-robots/unitree-harness.jpg){ .off-glb }](harness.md)
+
+**Robot Dog Harness**
+
+<span class="place-tag place-tag--indoor-lab">Indoor Lab</span>
+
+</div>
+
+<div class="pic-card" markdown>
+
 [![A coiled yellow extension cord.](../images/hardware/extension-cable.jpg){ .off-glb }](miscellaneous-equipment.md)
 
 **Miscellaneous Equipment**
