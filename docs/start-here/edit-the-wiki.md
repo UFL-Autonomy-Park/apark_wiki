@@ -1,13 +1,13 @@
 ---
 title: Edit the Wiki
 author: Max Gardenswartz
-updated: 2026-11-30
+updated: 2026-12-08
 status: active
 glance: >-
   All users of the Autonomy Park and the Indoor Lab are expected to track their hardware issues, document useful facts, and correct errors in this wiki. This guide teaches how to edit it.
 ---
 
-This wiki is a folder of Markdown files in a GitHub repository. [MkDocs](https://www.mkdocs.org/) with the [Material](https://squidfunk.github.io/mkdocs-material/) theme turns them into the website. Pushing to the `main` branch publishes the site automatically.
+This wiki is a folder of Markdown files in a GitHub repository. [Zensical](https://zensical.org/), from the team that made the Material for MkDocs theme, turns them into the website. Pushing to the `main` branch publishes the site automatically.
 
 ## Requirements
 
@@ -19,7 +19,7 @@ You need three tools.
 | [Git LFS](https://git-lfs.com/) | Stores large files (PDFs, photos, videos) outside the normal Git history |
 | [uv](https://docs.astral.sh/uv/) | Installs the correct Python and every package the wiki needs, at exact locked versions |
 
-You do **not** install Python or MkDocs yourself. `uv` does that for you. Everything on this page runs on your own computer.
+You do **not** install Python or Zensical yourself. `uv` does that for you. Everything on this page runs on your own computer.
 
 === "Linux / WSL"
 
@@ -94,13 +94,24 @@ uv sync
 Preview the site on your computer:
 
 ```bash
-uv run mkdocs serve
+uv run zensical serve
 ```
 
-Open <http://127.0.0.1:8000/>. The page reloads every time you save a file. Stop the server with `Ctrl+C`.
+Open <http://localhost:8000/>. The page reloads every time you save a file. Stop the server with `Ctrl+C`.
 
 !!! note "Read the terminal output"
-    The preview prints `WARNING` lines in the terminal for broken links and missing files. Fix them before you push. A clean build prints none. The boxed notice from the Material team about MkDocs 2.0 is expected and is not about our site.
+    Fix every problem the preview prints before you push. A clean build ends with `No issues found`.
+
+    - **Broken links and missing files** are printed as warnings and counted in the summary at the end.
+    - **Front-matter problems**, such as a missing `updated` date, print as plain lines that start with the page's path. They are **not** counted in the summary, so read the whole output.
+
+!!! warning "Publishing Stops on Problems"
+    Publishing runs the same checks. If your push has a broken link or a front-matter problem, your commit still goes in, but the site is not updated until someone fixes it. The repository's **Actions** tab shows what failed. To run the checks yourself before you push, stop the preview and run:
+
+    ```bash
+    uv run zensical build --clean --strict
+    uv run python tools/check_build.py
+    ```
 
 ## Change or Add a Page
 

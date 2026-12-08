@@ -112,7 +112,7 @@ A warning that appears on more than one page lives **once** in `snippets/` (repo
 
 ## Front Matter (the Byline)
 
-Every page, no exceptions. Rendered by `hooks/page_meta.py`; the build warns on missing or invalid fields.
+Every page, no exceptions. Rendered by `hooks/page_meta.py`, which Zensical loads as a Markdown extension; the build prints a line for each missing or invalid field, and `tools/check_build.py` (run before every publish) fails on them.
 
 ```yaml
 ---
@@ -174,7 +174,7 @@ A missing fact is written as **<em class="unknown">Unknown</em>**, in red italic
 - **All figures are formatted the same way.** Widths: `60%` for screenshots, `50%` for photos of parts, `80%` for plan-view diagrams. A one-line italic caption is required for standalone figures (photos, maps, diagrams) and not used for step-by-step screenshots, where the step text is the caption.
 - Standard syntax: `![Alt text](../../images/homebrew/esc-finish.jpg){ width="60%" }`. Caption in the line below, in italics.
 - Screenshots of UIs: crop to the relevant window; **blur credentials and personal names**.
-- Check every image with `uv run mkdocs serve`; a broken path is a build warning.
+- Check every image with `uv run zensical serve`; a broken path is a build warning.
 
 **Video**
 - Short clips (< 60 s, < 20 MB, muted) can be stored in Git LFS as `.mp4`. Anything longer: upload it as an unlisted YouTube video and embed it with a title and a one-line description of what to watch for.
@@ -270,7 +270,7 @@ Second person, imperative, plain. Prefer "Do X" to "You should consider X". Stat
 - Internal files (this guide) live in `meta/`, never in `docs/`. Nothing in `docs/` should exist only for editors: everything there is published.
 - Delete files that are no longer used, in the same commit that stops using them; git history keeps them. Raw or unprocessed media stays outside the repository until it is chosen and converted.
 - Renaming a published page changes its URL. There are no redirects; old links are not maintained.
-- Dependencies: `uv` with `pyproject.toml` and `uv.lock`; no `requirements.txt`. `uv run mkdocs serve` must show no `WARNING` lines.
+- Dependencies: `uv` with `pyproject.toml` and `uv.lock`; no `requirements.txt`. The site is built with Zensical, pinned to an exact version (see AGENTS.md before upgrading). `uv run zensical build --clean --strict` must end with `No issues found` and print no front-matter lines, and `uv run python tools/check_build.py` must pass.
 - Commits: small and single-purpose, imperative subject with a `fix:`/`feat:`/`docs:`/`chore:`/`refactor:`/`build:`/`ci:` prefix. Committing to `main` is fine; pushing `main` publishes the site.
 
 ## Software Installs: One Hub
