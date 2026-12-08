@@ -112,7 +112,7 @@ A warning that appears on more than one page lives **once** in `snippets/` (repo
 
 ## Front Matter (the Byline)
 
-Every page, no exceptions. Rendered by `hooks/page_meta.py`, which Zensical loads as a Markdown extension; the build prints a line for each missing or invalid field, and `tools/check_build.py` (run before every publish) fails on them.
+Every page, no exceptions. Rendered by `hooks/page_meta.py`, which Zensical loads as a Markdown extension; the build prints a line for a missing or invalid field when it re-renders that page, and `tools/check_build.py` (run before every publish) checks every page and fails on them.
 
 ```yaml
 ---
@@ -270,7 +270,7 @@ Second person, imperative, plain. Prefer "Do X" to "You should consider X". Stat
 - Internal files (this guide) live in `meta/`, never in `docs/`. Nothing in `docs/` should exist only for editors: everything there is published.
 - Delete files that are no longer used, in the same commit that stops using them; git history keeps them. Raw or unprocessed media stays outside the repository until it is chosen and converted.
 - Renaming a published page changes its URL. There are no redirects; old links are not maintained.
-- Dependencies: `uv` with `pyproject.toml` and `uv.lock`; no `requirements.txt`. The site is built with Zensical, pinned to an exact version (see AGENTS.md before upgrading). `uv run zensical build --clean --strict` must end with `No issues found` and print no front-matter lines, and `uv run python tools/check_build.py` must pass.
+- Dependencies: `uv` with `pyproject.toml` and `uv.lock`; no `requirements.txt`. The site is built with Zensical, pinned to an exact version (see AGENTS.md before upgrading). `uv run zensical build --clean --strict` must end with `No issues found`, and `uv run python tools/check_build.py` must pass (it is the complete front-matter check).
 - Commits: small and single-purpose, imperative subject with a `fix:`/`feat:`/`docs:`/`chore:`/`refactor:`/`build:`/`ci:` prefix. Committing to `main` is fine; pushing `main` publishes the site.
 
 ## Software Installs: One Hub

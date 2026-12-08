@@ -103,7 +103,7 @@ Open <http://localhost:8000/>. The page reloads every time you save a file. Stop
     Fix every problem the preview prints before you push. A clean build ends with `No issues found`.
 
     - **Broken links and missing files** are printed as warnings and counted in the summary at the end.
-    - **Front-matter problems**, such as a missing `updated` date, print as plain lines that start with the page's path. They are **not** counted in the summary, so read the whole output.
+    - **Front-matter problems**, such as a missing `updated` date, print as plain lines that start with the page's path, when you save that page. They are **not** counted in the summary, so read the whole output.
 
 !!! warning "Publishing Stops on Problems"
     Publishing runs the same checks. If your push has a broken link or a front-matter problem, your commit still goes in, but the site is not updated until someone fixes it. The repository's **Actions** tab shows what failed. To run the checks yourself before you push, stop the preview and run:
