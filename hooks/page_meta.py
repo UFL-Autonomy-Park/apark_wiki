@@ -14,7 +14,7 @@ import html
 import logging
 import re
 
-log = logging.getLogger("mkdocs.hooks.page_meta")
+log = logging.getLogger("apark.page_meta")
 
 STATUSES = {"active", "deprecated", "unknown", "draft"}
 FACILITIES = {"apark": "Autonomy Park", "indoor-lab": "Indoor Lab"}
@@ -94,11 +94,6 @@ def _glance(text):
     return "\n".join(lines)
 
 
-def on_page_markdown(markdown, page, config, files):
-    """MkDocs hook entry point."""
-    return add_header(markdown, page.meta, page.file.src_uri, page.title)
-
-
 def add_header(markdown, meta, src, page_title=None):
     banner = _banner(meta)
     if "author" not in meta and not banner:
@@ -125,8 +120,7 @@ def add_header(markdown, meta, src, page_title=None):
     return f"# {title}\n\n{header}\n\n{markdown}"
 
 
-# Zensical entry point. Zensical does not run MkDocs hooks, so it loads this
-# module as a Markdown extension (listed under markdown_extensions in mkdocs.yml).
+# Zensical entry point. Zensical loads this module as a Markdown extension (listed under markdown_extensions in mkdocs.yml).
 # Zensical's context extension hands it the page being rendered.
 # WARNING: that context extension is a Zensical internal, not a documented API. If a
 # Zensical update changes it, every header and status banner vanishes without an error.
