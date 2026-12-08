@@ -10,7 +10,7 @@ Hard rules:
 - Never infer a page's `author`, from git history or anything else. Ask the user; if the answer is unknown, write `Unknown` (rendered red italic). The same goes for any other missing fact.
 - The repo and site are public. No passwords, tokens, 2FA details, or personal data beyond what the maintainers have approved.
 - Never write security findings, or how credentials are arranged, into any tracked file. If `meta/private/` exists (local, gitignored), read it for open security items and keep such notes only there. Do not push or merge `overhaul/foundation` until the maintainers have approved cleaning its history (see `meta/private/SECURITY.md`).
-- Use `uv` (`uv sync`, `uv run mkdocs serve`). The build must show no `WARNING` lines; `uv run python tools/lint_pages.py` runs the mechanical style checks.
+- Use `uv` (`uv sync`, `uv run zensical serve`). The build must end with `No issues found` and print no front-matter warnings. Zensical prints those as plain lines that start with the page's path (for example `hardware/jetsons.md: front matter is missing 'updated'`) and does not count them as issues, so read the whole output. `uv run python tools/lint_pages.py` runs the mechanical style checks.
 - Follow the attachment standards in DESIGN (Media). Large binaries go through Git LFS. Use `.jpg`, never `.jpeg`.
 - Use the canonical names: Autonomy Park, Indoor Lab, SCC Lab. Never "Mocap Lab", "Outdoor Lab", or NCR.
 - Raw material (exports, unconverted photos, drafts) stays outside the repository until it is converted and placed in `docs/`.
