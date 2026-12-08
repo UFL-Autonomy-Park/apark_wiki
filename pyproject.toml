@@ -6,11 +6,11 @@ readme = "README.md"
 authors = [
     { name = "Max Gardenswartz", email = "134117510+mgardenswartz@users.noreply.github.com" }
 ]
-requires-python = ">=3.10.14"
+requires-python = ">=3.11"
 dependencies = [
     "mkdocs>=1.6.1",
     "mkdocs-glightbox>=0.5.2",
-    "mkdocs-material>=9.7.7",
+    "mkdocs-material>=9.8.2",
     "mkdocs-pdf>=0.1.2",
     # mkdocs-glightbox 0.5.2 allows any selectolax >= 0.3.29, but selectolax 1.x makes
     # it silently replace every content <img> with an empty <p>. Remove the cap once
