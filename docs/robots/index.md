@@ -53,7 +53,7 @@ glance: >-
 
 [![A yellow and black Clearpath Husky A200 with large knobby tires.](../images/ground-robots/husky-a200.jpg){ .off-glb }](ground-robots/clearpath/husky-a200.md)
 
-**Husky A200**
+**Clearpath Husky A200**
 
 <span class="place-tag place-tag--apark">Autonomy Park</span>
 
@@ -63,7 +63,7 @@ glance: >-
 
 [![A small yellow and black Clearpath Jackal UGV.](../images/ground-robots/jackal-ugv.jpg){ .off-glb }](ground-robots/clearpath/jackal-ugv.md)
 
-**Jackal UGV**
+**Clearpath Jackal UGV**
 
 <span class="place-tag place-tag--apark">Autonomy Park</span>
 
