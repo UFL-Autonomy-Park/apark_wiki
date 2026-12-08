@@ -25,7 +25,7 @@ Before this, read [RTK Setup](../../../../hardware/rtk-setup.md): the ground sta
 
 ## The NTRIP Client App
 
-Each Astro runs an `ntrip-client` app. Open the Astro's dashboard in a browser (see [Astro Overview](overview.md#astro-dashboard)), go to **Apps**, and click **Settings** on `ntrip-client`.
+Each Astro runs an `ntrip-client` app. Open the Astro's dashboard in a browser (see [Astro Overview](overview.md)), go to **Apps**, and click **Settings** on `ntrip-client`.
 
 ![The Apps page of an Astro dashboard listing app-base-v2, ntrip-client with a Settings button, astro_mavros, camera-distance-sensor and payload-manager-env.](../../../../images/freefly/astro-ntrip-apps.jpg){ width="60%" }
 
