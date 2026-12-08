@@ -2,35 +2,48 @@ name: ci
 on:
   push:
     branches:
-      - master
       - main
+  workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
+  pages: write
+  id-token: write
+# One deployment at a time; a newer push waits rather than cancelling one in progress.
+concurrency:
+  group: pages
+  cancel-in-progress: false
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # LFS files are cached to stay inside GitHub's free LFS bandwidth quota.
       - name: Hash LFS objects
         run: git lfs ls-files -l | cut -d' ' -f1 | sort > .lfs-assets-id
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: .git/lfs
           key: lfs-${{ hashFiles('.lfs-assets-id') }}
       - name: Fetch LFS files
         run: git lfs pull
-      - name: Configure Git Credentials
-        run: |
-          git config user.name github-actions[bot]
-          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-      - uses: astral-sh/setup-uv@v6
-      - run: echo "cache_id=$(date --utc '+%V')" >> $GITHUB_ENV
-      - uses: actions/cache@v4
-        with:
-          key: mkdocs-material-${{ env.cache_id }}
-          path: .cache
-          restore-keys: |
-            mkdocs-material-
+      - uses: astral-sh/setup-uv@v10
       - run: uv sync --locked
-      - run: uv run mkdocs gh-deploy --force
+      # --strict stops on broken links and anchors.
+      - name: Build
+        run: uv run zensical build --clean --strict
+      # Stops on front-matter problems and on missing bylines or status banners
+      # (see AGENTS.md: the header code relies on Zensical internals).
+      - name: Check page headers
+        run: uv run python tools/check_build.py
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
