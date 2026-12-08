@@ -5,9 +5,9 @@ updated: 2026-12-07
 applies_to: [apark, indoor-lab]
 hide:
   - toc
+glance: >-
+  The equipment that is not a robot, at the Autonomy Park and the Indoor Lab. The tag under each item says where it is used.
 ---
-
-The equipment that is not a robot, at the Autonomy Park and the Indoor Lab. The tag under each item says where it is used.
 
 <div class="card-grid" markdown>
 

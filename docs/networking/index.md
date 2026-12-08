@@ -5,9 +5,9 @@ updated: 2026-12-07
 applies_to: [apark, indoor-lab]
 hide:
   - toc
+glance: >-
+  Each facility has its own network. The Autonomy Park's gets its Internet from Starlink; the Indoor Lab's has no Internet.
 ---
-
-Each facility has its own network. The Autonomy Park's gets its Internet from Starlink; the Indoor Lab's has no Internet.
 
 ## Autonomy Park
 

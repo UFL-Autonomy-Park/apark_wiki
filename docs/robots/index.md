@@ -5,9 +5,9 @@ updated: 2026-12-07
 applies_to: [apark, indoor-lab]
 hide:
   - toc
+glance: >-
+  The robots in use at the Autonomy Park and the Indoor Lab. The tag under each robot says where it is used.
 ---
-
-The robots in use at the Autonomy Park and the Indoor Lab. The tag under each robot says where it is used.
 
 ## Quadcopters
 

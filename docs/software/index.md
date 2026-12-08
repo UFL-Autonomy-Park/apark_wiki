@@ -5,6 +5,8 @@ updated: 2026-12-07
 applies_to: [apark, indoor-lab]
 hide:
   - toc
+glance: >-
+  Every lab computer runs Ubuntu 22.04, with ROS 2 Humble as the middleware between our code and the robots.
 ---
 
 <div class="logo-row" markdown>
@@ -26,8 +28,6 @@ hide:
 </div>
 
 </div>
-
-Every lab computer runs Ubuntu 22.04, with ROS 2 Humble as the middleware between our code and the robots.
 
 All of our code is on GitHub.
 
