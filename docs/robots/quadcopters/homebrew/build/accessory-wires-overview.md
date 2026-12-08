@@ -1,7 +1,7 @@
 ---
 title: Accessory Wires Overview
 author: "Mingyuan (Damian) Gao"
-updated: 2026-10-21
+updated: 2026-12-08
 applies_to: [apark]
 glance: >-
   The accessory wires a Homebrew needs, which can be used out of the box and which need modification.
@@ -18,10 +18,8 @@ From top to bottom, the wires are:
 - [**CAN bus power**]()  
 - [**PX4 to CAN**]() *(short wire)*  
 - **Optic flow** *(OB)*  
-- [**Lidar**]()  
+- **Lidar** *(OB)*  
 - [**Landing gears**]()  
-- [**FTDI to USB**]()  
-- [**Jetson Power**]()
+- [**FTDI to USB**](Jetson-data-cable.md)  
+- [**Jetson Power**](Jetson-power-cable.md)
 
-
-Other OB wires are:
