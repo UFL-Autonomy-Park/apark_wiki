@@ -26,7 +26,7 @@ hide:
 
 <div style="text-align: center;" markdown="1">
 
-[Start Here](start-here/start-here.md){ .md-button .md-button--primary }
+[Start Here](start-here/index.md){ .md-button .md-button--primary }
 [Autonomy Park SITL](software/autonomy-park-sitl.md){ .md-button }
 [Autonomy Park GitHub](https://github.com/UFL-Autonomy-Park/){ .md-button }
 [SCC Lab Website](https://scc-lab.github.io/){ .md-button }

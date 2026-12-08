@@ -43,7 +43,7 @@ plugins:
 nav:
   - Home: index.md
   - Start Here:
-      - Start Here: start-here/start-here.md
+      - start-here/index.md
       - Contacts: start-here/contacts.md
       - Safety: start-here/safety.md
       - Report an Incident: start-here/report-an-incident.md
