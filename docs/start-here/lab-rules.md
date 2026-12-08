@@ -1,7 +1,7 @@
 ---
 title: Lab Rules
 author: Max Gardenswartz
-updated: 2026-11-10
+updated: 2026-12-08
 status: active
 status_note: This list is not complete. Rules are added as they are decided.
 applies_to: [apark, indoor-lab]
@@ -13,14 +13,15 @@ glance: >-
 
 * **All hardware belongs to Dr. Kamalapurkar.** We do not lend hardware to anyone outside the SCC roster.
 * **No removing robots/equipment from the Autonomy Park.** SCC Lab Members are exempt.
-* **Do not leave the Emlid RTK units outside.** It's not waterproof and it's expensive to replace. Bring inside when done.
+* **Do not leave the Emlid RTK units outside.**  Bring inside when done. It's not waterproof and it's expensive to replace.
 * **Read the documentation for a robot before you use it.** Every robot has pages in the Robots tab. Read all of them first.
 * **Safety glasses are required outdoors.**
-* **No operating robots in weather.** Rain and high wind ruin equipment. Bring it inside.
-* **Minimize spectators.** Our labs are for research and must be shared. Lots of unnecessary workers can become a safety issue.
-* **Every robot must have an RC with a kill switch.** For quadcopters, a disarm switch **is not enough**. For ground robots, this usually means a dead-man switch.
-* **Keep things nice.** Put all robots away when done, close the blinds, and turn off all lights.
-* **Never enter the net with a live robot.** An armed but crashed quadcopter is a good example. If you cannot remotely kill a robot, that is your failure to follow the rules and good coding practices. Wait for the battery to die. Never try and manually overpower it.
+* **Close all doors when you leave.**
+* **No operating robots in weather.** Rain and high wind ruin equipment. Bring robots inside.
+* **Minimize spectators.** Our labs are for research and must be shared. Unnecessary third parties can become a safety issue.
+* **Every robot must have an RC with a kill switch.** For quadcopters, a disarm switch **is not enough**. For ground robots, this means a dead-man switch is required.
+* **Keep things nice.** When done working, put all robots and equipment away, close the blinds, clean up, and turn off all lights.
+* **Never enter the net with a live robot.** An armed but crashed quadcopter is a good example. If you cannot remotely kill a robot, that is **your failure to follow the rules** and good coding practices. Wait for the battery to die. **Never** try and manually overpower it!
 * **Report all crashes and injuries to Dr. Kamalapurkar.** See [Report an Incident](report-an-incident.md).
 
 ## Flying
