@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "Max Gardenswartz", email = "134117510+mgardenswartz@users.noreply.github.com" }
 ]
-requires-python = ">=3.11"
+requires-python = ">=3.14"
 dependencies = [
     "mkdocs>=1.6.1",
     "mkdocs-glightbox>=0.5.2",
