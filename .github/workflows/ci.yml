@@ -26,7 +26,7 @@ jobs:
           key: lfs-${{ hashFiles('.lfs-assets-id') }}
       - name: Fetch LFS files
         run: git lfs pull
-      - uses: astral-sh/setup-uv@v10
+      - uses: astral-sh/setup-uv@v10.4.2
       - run: uv sync --locked
       # --strict stops on broken links and anchors.
       - name: Build
