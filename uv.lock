@@ -22,7 +22,7 @@ requires-dist = [
     { name = "mkdocs-material", specifier = ">=9.8.2" },
     { name = "mkdocs-pdf", specifier = ">=0.1.2" },
     { name = "selectolax", specifier = "<1" },
-    { name = "zensical", specifier = ">=0.1.5" },
+    { name = "zensical", specifier = "==0.1.5" },
 ]
 
 [[package]]

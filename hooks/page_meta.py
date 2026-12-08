@@ -128,6 +128,9 @@ def add_header(markdown, meta, src, page_title=None):
 # Zensical entry point. Zensical does not run MkDocs hooks, so it loads this
 # module as a Markdown extension (listed under markdown_extensions in mkdocs.yml).
 # Zensical's context extension hands it the page being rendered.
+# WARNING: that context extension is a Zensical internal, not a documented API. If a
+# Zensical update changes it, every header and status banner vanishes without an error.
+# Zensical is pinned in pyproject.toml for this reason; see AGENTS.md before upgrading.
 from markdown import Extension  # noqa: E402
 from markdown.preprocessors import Preprocessor  # noqa: E402
 

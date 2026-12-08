@@ -16,7 +16,10 @@ dependencies = [
     # it silently replace every content <img> with an empty <p>. Remove the cap once
     # glightbox supports selectolax 1.x.
     "selectolax<1",
-    "zensical>=0.1.5",
+    # Pinned exactly. hooks/page_meta.py (bylines, "At a glance", status banners such as
+    # Draft) reaches into Zensical internals, so an update can silently drop them. Before
+    # raising this pin, follow the upgrade check in AGENTS.md.
+    "zensical==0.1.5",
 ]
 
 # Installed (editable) only so the build can import the wiki's own Python code in
