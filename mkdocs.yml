@@ -97,22 +97,19 @@ nav:
                   - "Case Study: MAVROS Link Saturation": robots/quadcopters/homebrew/case-studies/mavros-link-saturation.md
                   - "Case Study: Lidar and CAN Sensor Burnout": robots/quadcopters/homebrew/case-studies/lidar-and-can-sensor-burnout.md
                   - "Case Study: Position Mode Instability": robots/quadcopters/homebrew/case-studies/position-mode-instability.md
-          - Freefly:
-              - Overview: robots/quadcopters/freefly/overview.md
-              - Astro:
-                  - Overview: robots/quadcopters/freefly/astro/overview.md
-                  - Known Issues: robots/quadcopters/freefly/astro/known-issues.md
-                  - RTK Setup: robots/quadcopters/freefly/astro/rtk-setup.md
-                  - USB-C Port: robots/quadcopters/freefly/astro/usb-c-port.md
-                  - Batteries: robots/quadcopters/freefly/astro/batteries.md
-                  - Operate:
-                      - Parameters: robots/quadcopters/freefly/astro/operate/parameters.md
-                      - Dashboard: robots/quadcopters/freefly/astro/operate/dashboard.md
-                      - Flying Manually: robots/quadcopters/freefly/astro/operate/flying-manually.md
-                  - Autonomy: robots/quadcopters/freefly/astro/autonomy.md
-              - Retired:
-                  - Freefly Alta X: robots/quadcopters/freefly/retired/freefly-alta-x.md
+          - Freefly Astro:
+              - Overview: robots/quadcopters/freefly/astro/overview.md
+              - Known Issues: robots/quadcopters/freefly/astro/known-issues.md
+              - RTK Setup: robots/quadcopters/freefly/astro/rtk-setup.md
+              - USB-C Port: robots/quadcopters/freefly/astro/usb-c-port.md
+              - Batteries: robots/quadcopters/freefly/astro/batteries.md
+              - Operate:
+                  - Parameters: robots/quadcopters/freefly/astro/operate/parameters.md
+                  - Dashboard: robots/quadcopters/freefly/astro/operate/dashboard.md
+                  - Flying Manually: robots/quadcopters/freefly/astro/operate/flying-manually.md
+              - Autonomy: robots/quadcopters/freefly/astro/autonomy.md
               - Repairs: robots/quadcopters/freefly/repairs.md
+          - Freefly Alta X: robots/quadcopters/freefly/retired/freefly-alta-x.md
       - Ground Robots:
           - Clearpath:
               - Overview: robots/ground-robots/clearpath/overview.md

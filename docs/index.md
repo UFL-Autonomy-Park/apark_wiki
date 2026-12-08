@@ -42,7 +42,7 @@ hide:
 
 - **[Robots](robots/quadcopters/homebrew/overview.md)**
 
-    [Homebrew](robots/quadcopters/homebrew/overview.md), [Freefly](robots/quadcopters/freefly/overview.md), [Parrot Bebop 2](robots/quadcopters/parrot-bebop-2/overview.md), [Clearpath](robots/ground-robots/clearpath/overview.md), and [Unitree](robots/ground-robots/unitree/overview.md).
+    [Homebrew](robots/quadcopters/homebrew/overview.md), [Freefly Astro](robots/quadcopters/freefly/astro/overview.md), [Parrot Bebop 2](robots/quadcopters/parrot-bebop-2/overview.md), [Clearpath](robots/ground-robots/clearpath/overview.md), and [Unitree](robots/ground-robots/unitree/overview.md).
 
 - **[Hardware](hardware/computing-hardware.md)**
 
