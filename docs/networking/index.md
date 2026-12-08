@@ -63,6 +63,16 @@ glance: >-
 
 <div class="pic-card" markdown>
 
+[![The Home Assistant dashboard, showing the computers, the NAS, the UPS and the weather sensors.](../images/networking/home-assistant.jpg){ .off-glb }](home-assistant.md)
+
+**Home Assistant**
+
+<span class="place-tag place-tag--apark">Autonomy Park</span>
+
+</div>
+
+<div class="pic-card" markdown>
+
 [![A drawing of two GNSS receivers on poles, linked through a cloud.](../images/networking/ntrip-caster.jpg){ .off-glb }](ntrip-caster-for-rtk-on-quadcopters.md)
 
 **NTRIP Caster for RTK on Quadcopters**

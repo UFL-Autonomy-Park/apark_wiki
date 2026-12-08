@@ -131,6 +131,7 @@ nav:
       - Chrony Time Sync: networking/chrony-time-sync.md
       - ZeroTier VPN Install: networking/zerotier-vpn-install.md
       - File Backup Server: networking/file-backup-server.md
+      - Home Assistant: networking/home-assistant.md
       - NTRIP Caster for RTK on Quadcopters: networking/ntrip-caster-for-rtk-on-quadcopters.md
   - Software:
       - software/index.md
