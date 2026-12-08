@@ -45,7 +45,7 @@ glance: >-
 
 [![An Emlid Reach RS3 GNSS receiver beside its carrying case.](../images/facilities/emlid-reach-rs3.jpg){ .off-glb }](rtk-setup.md)
 
-**Emlid Reach RS3**
+**Emlid RTK GNSS Receivers**
 
 <span class="place-tag place-tag--apark">Autonomy Park</span>
 
@@ -78,7 +78,7 @@ glance: >-
 **Weather Station**
 
 <span class="place-tag place-tag--apark">Autonomy Park</span>
-
+Reach RS3
 </div>
 
 <div class="pic-card" markdown>
