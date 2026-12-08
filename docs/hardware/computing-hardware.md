@@ -1,11 +1,15 @@
 ---
 title: Computing Hardware
 author: "Brandon Fallin, Max Gardenswartz"
-updated: 2026-11-06
+updated: 2026-12-08
 applies_to: [apark]
 glance: >-
   The specifications and roles of the Autonomy Park's computers and the NAS. Look here to pick the right machine for a job.
 ---
+
+![A tall black server rack with a glass door, its open side showing shelves of equipment, a keyboard, and coiled cables.](../images/computing/server-rack.jpg){ width="40%" }
+
+*The server rack.*
 
 | Computer | Role | CPU | GPU | RAM | Storage | Last Updated |
 |---|---|---|---|---|---|---|

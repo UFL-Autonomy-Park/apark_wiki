@@ -1,7 +1,7 @@
 ---
 title: Hardware
 author: Max Gardenswartz
-updated: 2026-12-07
+updated: 2026-12-08
 applies_to: [apark, indoor-lab]
 hide:
   - toc
@@ -10,6 +10,16 @@ glance: >-
 ---
 
 <div class="card-grid" markdown>
+
+<div class="pic-card" markdown>
+
+[![A drawing of a gray server rack holding eight servers.](../images/hardware/computing-hardware.jpg){ .off-glb }](computing-hardware.md)
+
+**Computing Hardware**
+
+<span class="place-tag place-tag--apark">Autonomy Park</span>
+
+</div>
 
 <div class="pic-card" markdown>
 
@@ -78,7 +88,7 @@ glance: >-
 **Weather Station**
 
 <span class="place-tag place-tag--apark">Autonomy Park</span>
-Reach RS3
+
 </div>
 
 <div class="pic-card" markdown>
