@@ -1,7 +1,7 @@
 ---
 title: RTK Setup
 author: Max Gardenswartz
-updated: 2026-12-07
+updated: 2026-12-09
 applies_to: [apark]
 glance: >-
   RTK corrections come from our Emlid Reach RS3 ground station. Ground robots with an Emlid unit get them over LoRa radio; all other robots get them from the RTKLib caster, never the RS3's embedded caster.
@@ -17,7 +17,7 @@ Our ground station is an Emlid Reach RS3. It is configured from the Emlid Flow m
 
 *The Emlid Reach RS3 (product image).*
 
-The ground station is mounted at the Autonomy Park **main shed** (not the storage shed), on the mounting tower seen in the video below.
+The ground station is mounted at the Autonomy Park **main shed** (not the storage shed), on the mounting tower seen in the video below. The same tower holds the Starlink dish and the [weather station](weather-station.md).
 
 ### Setting Up
 
@@ -30,7 +30,7 @@ The Emlid is battery powered, and the battery lasts about 24 hours. To charge wh
 !!! danger "Do Not Break the Equipment Cabinet's Lock"
     The cabinet requires a key, but the key has been lost. Take the smallest pliers from the toolbox in the main shed and carefully open the cabinet by twisting each of the key slots. Spread the pliers' jaws apart (do not twist the center part).
 
-    If you break this piece, all the equipment in the cabinet (for example, the barometer) is no longer weatherproof and will be damaged.
+    If you break this piece, all the equipment in the cabinet is no longer weatherproof and will be damaged.
 
 ### Before You Leave
 

@@ -1,7 +1,7 @@
 ---
 title: Weather Station
 author: Max Gardenswartz
-updated: 2026-12-08
+updated: 2026-12-09
 applies_to: [apark]
 glance: >-
   The anemometer and barometer at the Autonomy Park, and how to read the local wind and pressure, for example when a reviewer asks for the wind in a controls experiment.
@@ -13,12 +13,14 @@ The Autonomy Park has an anemometer (wind) and a barometer (pressure). Both are 
 
 Observer sends the wind and pressure readings to [Home Assistant](../networking/home-assistant.md). When Observer is off, Home Assistant shows no readings.
 
-## Anemometer
+![The weather tower at the Autonomy Park: a galvanized lattice mast with the Starlink dish halfway up, the Emlid RTK base station beside the gray equipment cabinet near its base, and a wooden pole with netting to its right.](../images/hardware/weather-station-tower.jpg){ width="50%" }
 
-NPort 5150A
+*The weather tower, 2026-12-09. The anemometer/barometer is too small to see in this photo.*
 
-It has a web portal as its IP. For IPs, see [IP Reservations](../networking/ip-reservations.md).
+The tower also holds the Starlink dish (see [Networking Equipment](../networking/networking-equipment.md)) and the Emlid RTK base station (see [RTK Setup](rtk-setup.md)).
 
-## Barometer
+## Anemometer and Barometer
 
-*Unknown*{ .unknown }
+The anemometer and barometer are a single two-in-one unit, a Moxa NPort 5150A. It is at the top of the tower.
+
+It has a web portal at its IP. For IPs, see [IP Reservations](../networking/ip-reservations.md).

@@ -1,7 +1,7 @@
 ---
 title: Networking Equipment
 author: Max Gardenswartz
-updated: 2026-11-10
+updated: 2026-12-09
 status: draft
 status_note: Copied from the Autonomy Park's UniFi device list on 2026-11-06. The physical locations are not documented yet.
 applies_to: [apark, indoor-lab]
@@ -15,7 +15,7 @@ All our networking equipment is Ubiquiti. It is managed in the UniFi network con
 
 ### How It Connects
 
-The gateway (Dream Machine Special Edition) gets its Internet from Starlink. Everything else hangs off it, as a tree:
+The gateway (Dream Machine Special Edition) gets its Internet from Starlink. The Starlink dish is on the weather tower (see [Weather Station](../hardware/weather-station.md)). Everything else hangs off it, as a tree:
 
 * **Dream Machine Special Edition** (the gateway)
     * port 1: U7 Pro Outdoor Front
