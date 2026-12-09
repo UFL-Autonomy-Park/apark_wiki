@@ -11,8 +11,6 @@ The Autonomy Park has an anemometer (wind) and a barometer (pressure). Both are 
 
 [weather_package](https://github.com/UFL-Autonomy-Park/weather_package){ .md-button }
 
-Observer sends the wind and pressure readings to [Home Assistant](../networking/home-assistant.md). When Observer is off, Home Assistant shows no readings.
-
 ![The weather tower at the Autonomy Park: a galvanized lattice mast with the Starlink dish halfway up, the Emlid RTK base station beside the gray equipment cabinet near its base, and a wooden pole with netting to its right.](../images/hardware/weather-station-tower.jpg){ width="50%" }
 
 *The weather tower, 2026-12-09. The anemometer and barometer are too small to see in this photo.*
