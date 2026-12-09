@@ -24,3 +24,6 @@ The tower also holds the Starlink dish (see [Networking Equipment](../networking
 The anemometer and barometer are on the tower. Whether they are one unit or two, and their make and model, are *Unknown*{ .unknown }.
 
 They are connected to the network through a Moxa NPort 5150A, a serial-to-network adapter. The NPort does not measure anything itself. It has a web portal at its IP. For IPs, see [IP Reservations](../networking/ip-reservations.md).
+
+!!! warning "Only One Connection at a Time"
+    A second connection is blocked. The NPort allows only one connection at a time.
