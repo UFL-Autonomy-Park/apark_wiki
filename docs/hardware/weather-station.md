@@ -21,6 +21,6 @@ The tower also holds the Starlink dish (see [Networking Equipment](../networking
 
 ## Anemometer and Barometer
 
-The anemometer and barometer are a single two-in-one unit, a Moxa NPort 5150A. It is at the top of the tower.
+The anemometer and barometer are a single two-in-one unit at the top of the tower. Its make and model are *Unknown*{ .unknown }.
 
-It has a web portal at its IP. For IPs, see [IP Reservations](../networking/ip-reservations.md).
+The unit is connected to the network through a Moxa NPort 5150A, a serial-to-network adapter. The NPort does not measure anything itself. It has a web portal at its IP. For IPs, see [IP Reservations](../networking/ip-reservations.md).
