@@ -1,7 +1,7 @@
 ---
 title: Go1
 author: "Wyatt Cross, Max Gardenswartz"
-updated: 2026-12-07
+updated: 2026-12-08
 applies_to: [apark]
 glance: >-
   The Go1 is the smaller of our two robot dogs, light enough for one person to carry.
@@ -10,6 +10,12 @@ glance: >-
 ---
 
 ![The Unitree Go1 quadruped robot in white and gray, with a carrying handle on top.](../../../images/ground-robots/unitree-go1-orthographicview.jpg){ width="40%" }
+
+![The Unitree Go1 and B1 side by side on grass. The Go1, on the left and labeled "Go1 (small)", is about half the height of the B1, on the right and labeled "B1 (large)".](../../../images/ground-robots/unitree-go1-and-b1-labeled.jpg){ width="60%" }
+
+*Left: the Go1, the small dog. Right: the B1, the large dog.*
+
+To test a low-level motor controller on the Go1 safely, use the [Harness](../../../hardware/harness.md).
 
 Go1 is the smaller of the two quadrupeds available. It can be carried by a single person and has a runtime of about 10 minutes with all sensors enabled and high Jetson utilization.
 

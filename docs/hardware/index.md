@@ -1,15 +1,25 @@
 ---
 title: Hardware
 author: Max Gardenswartz
-updated: 2026-12-07
+updated: 2026-12-08
 applies_to: [apark, indoor-lab]
 hide:
   - toc
+glance: >-
+  The equipment that is not a robot, at the Autonomy Park and the Indoor Lab. The tag under each item says where it is used.
 ---
 
-The equipment that is not a robot, at the Autonomy Park and the Indoor Lab. The tag under each item says where it is used.
-
 <div class="card-grid" markdown>
+
+<div class="pic-card" markdown>
+
+[![A drawing of a gray server rack holding eight servers.](../images/hardware/computing-hardware.jpg){ .off-glb }](computing-hardware.md)
+
+**Computing Hardware**
+
+<span class="place-tag place-tag--apark">Autonomy Park</span>
+
+</div>
 
 <div class="pic-card" markdown>
 
@@ -45,7 +55,7 @@ The equipment that is not a robot, at the Autonomy Park and the Indoor Lab. The 
 
 [![An Emlid Reach RS3 GNSS receiver beside its carrying case.](../images/facilities/emlid-reach-rs3.jpg){ .off-glb }](rtk-setup.md)
 
-**Emlid Reach RS3**
+**Emlid RTK GNSS Receivers**
 
 <span class="place-tag place-tag--apark">Autonomy Park</span>
 
@@ -78,6 +88,16 @@ The equipment that is not a robot, at the Autonomy Park and the Indoor Lab. The 
 **Weather Station**
 
 <span class="place-tag place-tag--apark">Autonomy Park</span>
+
+</div>
+
+<div class="pic-card" markdown>
+
+[![A Unitree robot dog hanging by a strap from the crossbar of an aluminum frame, its feet just off the floor.](../images/ground-robots/unitree-harness.jpg){ .off-glb }](harness.md)
+
+**Robot Dog Harness**
+
+<span class="place-tag place-tag--indoor-lab">Indoor Lab</span>
 
 </div>
 

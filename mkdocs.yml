@@ -1,4 +1,4 @@
-site_name: Autonomy Park - Wiki
+site_name: Autonomy Park Wiki
 theme:
   name: material
   favicon: images/index/favicon.ico
@@ -11,19 +11,16 @@ theme:
     - navigation.indexes
 extra:
   generator: false
-extra_css:
-  - stylesheets/extra.css
-hooks:
-  - hooks/page_meta.py
+# Stylesheets are listed in hooks/css_version.py, which adds a content fingerprint.
+extra_css: !!python/name:hooks.css_version.EXTRA_CSS
 markdown_extensions:
+  # Draws the byline, "At a glance" box and status banners from front matter.
+  - hooks.page_meta
   - attr_list
   - md_in_html
   - admonition
   - codehilite
   - pymdownx.details
-  - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - pymdownx.superfences
   - pymdownx.snippets:
       base_path: snippets
@@ -36,13 +33,12 @@ markdown_extensions:
       absolute: false # default: false
       tags: "a script img link object embed"
 plugins:
-  - mkdocs-pdf
   - glightbox
   - search
 nav:
   - Home: index.md
   - Start Here:
-      - Start Here: start-here/start-here.md
+      - start-here/index.md
       - Contacts: start-here/contacts.md
       - Safety: start-here/safety.md
       - Report an Incident: start-here/report-an-incident.md
@@ -96,32 +92,24 @@ nav:
                   - "Case Study: MAVROS Link Saturation": robots/quadcopters/homebrew/case-studies/mavros-link-saturation.md
                   - "Case Study: Lidar and CAN Sensor Burnout": robots/quadcopters/homebrew/case-studies/lidar-and-can-sensor-burnout.md
                   - "Case Study: Position Mode Instability": robots/quadcopters/homebrew/case-studies/position-mode-instability.md
-          - Freefly:
-              - Overview: robots/quadcopters/freefly/overview.md
-              - Astro:
-                  - Overview: robots/quadcopters/freefly/astro/overview.md
-                  - Known Issues: robots/quadcopters/freefly/astro/known-issues.md
-                  - RTK Setup: robots/quadcopters/freefly/astro/rtk-setup.md
-                  - USB-C Port: robots/quadcopters/freefly/astro/usb-c-port.md
-                  - Batteries: robots/quadcopters/freefly/astro/batteries.md
-                  - Operate:
-                      - Parameters: robots/quadcopters/freefly/astro/operate/parameters.md
-                      - Dashboard: robots/quadcopters/freefly/astro/operate/dashboard.md
-                      - Flying Manually: robots/quadcopters/freefly/astro/operate/flying-manually.md
-                  - Autonomy: robots/quadcopters/freefly/astro/autonomy.md
-              - Retired:
-                  - Freefly Alta X: robots/quadcopters/freefly/retired/freefly-alta-x.md
+          - Freefly Astro:
+              - Overview: robots/quadcopters/freefly/astro/overview.md
+              - Known Issues: robots/quadcopters/freefly/astro/known-issues.md
+              - RTK Setup: robots/quadcopters/freefly/astro/rtk-setup.md
+              - USB-C Port: robots/quadcopters/freefly/astro/usb-c-port.md
+              - Batteries: robots/quadcopters/freefly/astro/batteries.md
+              - Operate:
+                  - Parameters: robots/quadcopters/freefly/astro/operate/parameters.md
+                  - Dashboard: robots/quadcopters/freefly/astro/operate/dashboard.md
+                  - Flying Manually: robots/quadcopters/freefly/astro/operate/flying-manually.md
+              - Autonomy: robots/quadcopters/freefly/astro/autonomy.md
               - Repairs: robots/quadcopters/freefly/repairs.md
+          - Freefly Alta X: robots/quadcopters/freefly/retired/freefly-alta-x.md
       - Ground Robots:
-          - Clearpath:
-              - Overview: robots/ground-robots/clearpath/overview.md
-              - Husky A200: robots/ground-robots/clearpath/husky-a200.md
-              - Jackal UGV: robots/ground-robots/clearpath/jackal-ugv.md
-          - Unitree:
-              - Overview: robots/ground-robots/unitree/overview.md
-              - Go1: robots/ground-robots/unitree/go1.md
-              - B1: robots/ground-robots/unitree/b1.md
-              - Harness: robots/ground-robots/unitree/harness.md
+          - Clearpath Husky A200: robots/ground-robots/clearpath/husky-a200.md
+          - Clearpath Jackal UGV: robots/ground-robots/clearpath/jackal-ugv.md
+          - Unitree Go1: robots/ground-robots/unitree/go1.md
+          - Unitree B1: robots/ground-robots/unitree/b1.md
           - ROSbot 2 Pro: robots/ground-robots/rosbot-2-pro.md
   - Hardware:
       - hardware/index.md
@@ -133,6 +121,7 @@ nav:
       - Mocap Calibration: hardware/mocap-calibration.md
       - Security Cameras: hardware/security-cameras.md
       - Weather Station: hardware/weather-station.md
+      - Harness: hardware/harness.md
       - Miscellaneous Equipment: hardware/miscellaneous-equipment.md
   - Networking:
       - networking/index.md
@@ -142,6 +131,7 @@ nav:
       - Chrony Time Sync: networking/chrony-time-sync.md
       - ZeroTier VPN Install: networking/zerotier-vpn-install.md
       - File Backup Server: networking/file-backup-server.md
+      - Home Assistant: networking/home-assistant.md
       - NTRIP Caster for RTK on Quadcopters: networking/ntrip-caster-for-rtk-on-quadcopters.md
   - Software:
       - software/index.md

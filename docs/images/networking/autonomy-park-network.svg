@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 495" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif" font-size="15">
   <title id="t">Autonomy Park network, plan view</title>
-  <desc id="d">Schematic plan of the Autonomy Park network. A Starlink dish feeds the gateway in the main shed. The gateway connects, by Ethernet, to the main switch, to a Wi-Fi access point in the main shed, and to an outdoor Wi-Fi access point at the near end of the field. The main switch connects to a Wi-Fi access point and a small switch in the storage shed, and to an outdoor Wi-Fi access point at the far end of the field. Robots on the field join over Wi-Fi. It is a general overview; device locations are illustrative.</desc>
+  <desc id="d">Schematic plan of the Autonomy Park network. A Starlink dish feeds the gateway in the main shed. The gateway connects, by Ethernet, to the main switch, to a Wi-Fi access point in the main shed, and to an outdoor Wi-Fi access point at the near corner of the field, nearest the sheds. The main switch connects to a Wi-Fi access point and a small switch in the storage shed, and to an outdoor Wi-Fi access point at the far corner of the field. Robots on the field join over Wi-Fi. It is a general overview; device locations are illustrative.</desc>
   <defs>
     <symbol id="ap" viewBox="-20 -20 40 40" overflow="visible">
       <circle r="13" fill="#ffffff" stroke="#212121" stroke-width="2"/>
@@ -36,8 +36,8 @@
   <text x="90" y="340" text-anchor="middle" fill="#737373" font-size="13">storage shed</text>
 
   <!-- Starlink -->
-  <path d="M222,96 a26,26 0 0 1 46,-14 l-36,36 a26,26 0 0 1 -10,-22 z" fill="#ffffff" stroke="#212121" stroke-width="2"/>
   <line x1="240" y1="110" x2="236" y2="132" stroke="#212121" stroke-width="2"/>
+  <path d="M250,96 a26,26 0 0 1 -46,14 l36,-36 a26,26 0 0 1 10,22 z" fill="#ffffff" stroke="#212121" stroke-width="2"/>
   <line x1="226" y1="132" x2="248" y2="132" stroke="#212121" stroke-width="3" stroke-linecap="round"/>
   <text x="282" y="84" fill="#212121" font-weight="600">Starlink</text>
   <text x="282" y="102" fill="#737373" font-size="13">Internet</text>
@@ -47,10 +47,10 @@
     <line x1="237" y1="134" x2="237" y2="214"/>
     <line x1="237" y1="240" x2="237" y2="256"/>
     <path d="M276,227 H286 V290"/>
-    <path d="M276,227 C 330,227 330,150 362,150 H372"/>
+    <path d="M276,227 C 322,227 296,320 318,320"/>
     <path d="M200,269 H120 V256"/>
     <path d="M200,276 H66 V284"/>
-    <path d="M237,282 V420 H854 V340"/>
+    <path d="M237,282 V420 H890 V170 H882"/>
   </g>
 
   <!-- Main shed: gateway, main switch, access point -->
@@ -66,17 +66,17 @@
   <text x="66" y="298" text-anchor="middle" fill="#212121" font-size="11">switch</text>
 
   <!-- Outdoor access points at both ends of the field -->
-  <use href="#ap" x="364" y="136" width="28" height="28"/>
-  <text x="400" y="138" fill="#212121" font-size="13">outdoor Wi-Fi</text>
-  <use href="#ap" x="840" y="312" width="28" height="28"/>
-  <text x="832" y="362" text-anchor="end" fill="#212121" font-size="13">outdoor Wi-Fi</text>
+  <use href="#ap" x="316" y="306" width="28" height="28"/>
+  <text x="318" y="362" fill="#212121" font-size="13">outdoor Wi-Fi</text>
+  <use href="#ap" x="856" y="156" width="28" height="28"/>
+  <text x="870" y="140" text-anchor="end" fill="#212121" font-size="13">outdoor Wi-Fi</text>
 
   <!-- Robots on Wi-Fi -->
   <use href="#quad" x="560" y="200" width="56" height="56"/>
   <use href="#rover" x="660" y="230" width="48" height="48"/>
   <g fill="none" stroke="#1e88e5" stroke-width="2.5" stroke-dasharray="8 6">
-    <path d="M392,160 C 470,170 520,190 560,218"/>
-    <path d="M842,316 C 780,300 740,270 708,258"/>
+    <path d="M344,312 C 430,300 510,270 562,244"/>
+    <path d="M858,180 C 800,190 750,220 708,244"/>
   </g>
 
   <!-- Legend -->

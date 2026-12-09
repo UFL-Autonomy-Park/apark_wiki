@@ -14,7 +14,7 @@ import html
 import logging
 import re
 
-log = logging.getLogger("mkdocs.hooks.page_meta")
+log = logging.getLogger("apark.page_meta")
 
 STATUSES = {"active", "deprecated", "unknown", "draft"}
 FACILITIES = {"apark": "Autonomy Park", "indoor-lab": "Indoor Lab"}
@@ -94,13 +94,12 @@ def _glance(text):
     return "\n".join(lines)
 
 
-def on_page_markdown(markdown, page, config, files):
-    meta = page.meta
+def add_header(markdown, meta, src, page_title=None):
     banner = _banner(meta)
     if "author" not in meta and not banner:
         return markdown
     if "author" in meta:
-        _check(meta, page.file.src_uri)
+        _check(meta, src)
         header = _byline(meta)
         if isinstance(meta.get("glance"), str) and meta["glance"].strip():
             header += "\n\n" + _glance(meta["glance"])
@@ -117,5 +116,37 @@ def on_page_markdown(markdown, page, config, files):
     if heading:
         end = heading.end()
         return markdown[:end] + "\n\n" + header + "\n" + markdown[end:]
-    title = meta.get("title") or page.title
+    title = meta.get("title") or page_title
     return f"# {title}\n\n{header}\n\n{markdown}"
+
+
+# Zensical entry point. Zensical loads this module as a Markdown extension (listed under markdown_extensions in mkdocs.yml).
+# Zensical's context extension hands it the page being rendered.
+# WARNING: that context extension is a Zensical internal, not a documented API. If a
+# Zensical update changes it, every header and status banner vanishes without an error.
+# Zensical is pinned in pyproject.toml for this reason; see AGENTS.md before upgrading.
+from markdown import Extension  # noqa: E402
+from markdown.preprocessors import Preprocessor  # noqa: E402
+
+
+class _PageMetaPreprocessor(Preprocessor):
+    def run(self, lines):
+        from zensical.extensions.context import ContextPreprocessor
+
+        context = ContextPreprocessor.from_markdown(self.md)
+        if context is None:
+            return lines
+        page = context.page
+        markdown = "\n".join(lines)
+        result = add_header(markdown, page.meta, page.path, page.title)
+        return lines if result is markdown else result.split("\n")
+
+
+class PageMetaExtension(Extension):
+    def extendMarkdown(self, md):
+        # Above the snippets and fence preprocessors, so the header is drawn first.
+        md.preprocessors.register(_PageMetaPreprocessor(md), "apark_page_meta", 40)
+
+
+def makeExtension(**kwargs):
+    return PageMetaExtension(**kwargs)

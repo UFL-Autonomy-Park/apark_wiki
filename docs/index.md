@@ -26,7 +26,7 @@ hide:
 
 <div style="text-align: center;" markdown="1">
 
-[Start Here](start-here/start-here.md){ .md-button .md-button--primary }
+[Start Here](start-here/index.md){ .md-button .md-button--primary }
 [Autonomy Park SITL](software/autonomy-park-sitl.md){ .md-button }
 [Autonomy Park GitHub](https://github.com/UFL-Autonomy-Park/){ .md-button }
 [SCC Lab Website](https://scc-lab.github.io/){ .md-button }
@@ -42,7 +42,7 @@ hide:
 
 - **[Robots](robots/quadcopters/homebrew/overview.md)**
 
-    [Homebrew](robots/quadcopters/homebrew/overview.md), [Freefly](robots/quadcopters/freefly/overview.md), [Parrot Bebop 2](robots/quadcopters/parrot-bebop-2/overview.md), [Clearpath](robots/ground-robots/clearpath/overview.md), and [Unitree](robots/ground-robots/unitree/overview.md).
+    [Homebrew](robots/quadcopters/homebrew/overview.md), [Freefly Astro](robots/quadcopters/freefly/astro/overview.md), [Parrot Bebop 2](robots/quadcopters/parrot-bebop-2/overview.md), [Clearpath Husky A200](robots/ground-robots/clearpath/husky-a200.md), [Clearpath Jackal UGV](robots/ground-robots/clearpath/jackal-ugv.md), [Unitree Go1](robots/ground-robots/unitree/go1.md), and [Unitree B1](robots/ground-robots/unitree/b1.md).
 
 - **[Hardware](hardware/computing-hardware.md)**
 

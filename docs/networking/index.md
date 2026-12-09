@@ -1,18 +1,84 @@
 ---
 title: Networking
 author: Max Gardenswartz
-updated: 2026-12-07
+updated: 2026-12-08
 applies_to: [apark, indoor-lab]
 hide:
   - toc
+glance: >-
+  Each facility has its own network. The Autonomy Park's gets its Internet from Starlink; the Indoor Lab's has no Internet.
 ---
-
-Each facility has its own network. The Autonomy Park's gets its Internet from Starlink; the Indoor Lab's has no Internet.
 
 ## Autonomy Park
 
-[![Plan of the Autonomy Park: Starlink feeds the gateway in the main shed; the gateway and the main switch connect Wi-Fi access points in both sheds and at both ends of the field, where the robots join over Wi-Fi.](../images/networking/autonomy-park-network.svg){ width="80%" .off-glb }](networking-equipment.md)
+[![Plan of the Autonomy Park: Starlink feeds the gateway in the main shed; the gateway and the main switch connect Wi-Fi access points in both sheds and at two corners of the netted flight area, where the robots join over Wi-Fi.](../images/networking/autonomy-park-network.svg){ width="80%" .off-glb }](networking-equipment.md)
 
 ## Indoor Lab
 
 [![Plan of the Indoor Lab: four desktop computers along the east wall, three Ubuntu and one Windows, all wired to one router and access point with no Internet; robots join that router over Wi-Fi, and the Ubuntu computers also reach the Internet over eduroam.](../images/networking/indoor-lab-network.svg){ width="80%" .off-glb }](networking-setup-indoor-lab.md)
+
+## Guides
+
+<div class="card-grid" markdown>
+
+<div class="pic-card" markdown>
+
+[![A drawing of a "Reserved" sign on a stand.](../images/networking/ip-reservations.jpg){ .off-glb }](ip-reservations.md)
+
+**IP Reservations**
+
+<span class="place-tag place-tag--apark">Autonomy Park</span> <span class="place-tag place-tag--indoor-lab">Indoor Lab</span>
+
+</div>
+
+<div class="pic-card" markdown>
+
+[![A drawing of a black stopwatch reading 00:15:30.](../images/networking/chrony-time-sync.jpg){ .off-glb }](chrony-time-sync.md)
+
+**Chrony Time Sync**
+
+<span class="place-tag place-tag--apark">Autonomy Park</span>
+
+</div>
+
+<div class="pic-card" markdown>
+
+[![The ZeroTier logo: an orange square with a white symbol, beside the word ZeroTier.](../images/networking/zerotier-logo.jpg){ .off-glb }](zerotier-vpn-install.md)
+
+**ZeroTier VPN Install**
+
+<span class="place-tag place-tag--apark">Autonomy Park</span>
+
+</div>
+
+<div class="pic-card" markdown>
+
+[![A drawing of a blue database stack with a circular arrow.](../images/networking/file-backup-server.jpg){ .off-glb }](file-backup-server.md)
+
+**File Backup Server**
+
+<span class="place-tag place-tag--apark">Autonomy Park</span>
+
+</div>
+
+<div class="pic-card" markdown>
+
+[![The Home Assistant dashboard, showing the computers, the NAS, the UPS and the weather sensors.](../images/networking/home-assistant.jpg){ .off-glb }](home-assistant.md)
+
+**Home Assistant**
+
+<span class="place-tag place-tag--apark">Autonomy Park</span>
+
+</div>
+
+<div class="pic-card" markdown>
+
+[![A drawing of two GNSS receivers on poles, linked through a cloud.](../images/networking/ntrip-caster.jpg){ .off-glb }](ntrip-caster-for-rtk-on-quadcopters.md)
+
+**NTRIP Caster for RTK on Quadcopters**
+
+<span class="place-tag place-tag--apark">Autonomy Park</span>
+
+</div>
+
+</div>

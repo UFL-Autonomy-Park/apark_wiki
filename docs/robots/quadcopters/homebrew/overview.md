@@ -1,6 +1,6 @@
 ---
 title: Overview
-author: "Brandon Fallin, Max Gardenswartz"
+author: "Max Gardenswartz"
 updated: 2026-12-03
 applies_to: [apark]
 glance: >-

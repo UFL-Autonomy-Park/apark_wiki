@@ -1,7 +1,7 @@
 ---
 title: Software We Use
 author: "Max Gardenswartz, Brandon Fallin"
-updated: 2026-12-07
+updated: 2026-12-08
 applies_to: [apark, indoor-lab]
 glance: >-
   Every piece of software the lab uses, with the version, a download link, and lab-specific install notes. Check it before you install anything.
@@ -29,6 +29,7 @@ When you write or edit a page that uses software, check that it has a row here. 
 | Mission Planner | Updating the Here4 GNSS firmware | Latest | [Mission Planner installer (.msi)](https://firmware.ardupilot.org/Tools/MissionPlanner/MissionPlanner-latest.msi) | [Mission Planner docs](https://ardupilot.org/planner/) | [Updating Here4 GNSS Firmware](../robots/quadcopters/homebrew/maintain/updating-here4-gnss-firmware.md) |
 | OptiTrack Motive | Motion capture in the Indoor Lab | 2.0.2. Needs the USB license key (see Mocap Calibration). May not run on newer Windows | [Motive 2.0.2 installer (no login)](https://drive.google.com/file/d/1-iwubh2fYvJMuSaYW6uyuK_54jqeBLSN/view?usp=drive_link), [OptiTrack downloads](https://optitrack.com/support/downloads/) | [Motive](https://optitrack.com/software/motive/) | [Mocap Calibration](../hardware/mocap-calibration.md) |
 | VMware, VirtualBox | Running Ubuntu in a virtual machine | Latest | [VMware Workstation and Fusion](https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion), [VirtualBox downloads](https://www.virtualbox.org/wiki/Downloads) | [vmware.com](https://www.vmware.com/), [virtualbox.org](https://www.virtualbox.org/) | [Ubuntu in VMware](ubuntu-in-vmware.md), [Ubuntu in VirtualBox](ubuntu-in-virtualbox.md), [Installation Help](installation-help.md#ubuntu) |
+| Home Assistant | Status dashboard for the Autonomy Park equipment | 2026.10.2, the TrueNAS Home Assistant app | [Install Home Assistant](https://www.home-assistant.io/installation/) | [home-assistant.io](https://www.home-assistant.io/) | [Home Assistant](../networking/home-assistant.md) |
 | RTKLib | Serves RTK corrections to the quadcopters (the caster) | 2.4.3 (very stable; no update since 2020) | [RTKLib releases](https://github.com/tomojitakasu/RTKLIB/releases) | [RTKLib on GitHub](https://github.com/tomojitakasu/RTKLIB) | [RTK Setup](../hardware/rtk-setup.md), [Setting Up RTK on the Astros](../robots/quadcopters/freefly/astro/rtk-setup.md) |
 | Emlid Flow | Mobile app that configures the Emlid ground station and rovers | Latest | [App Store](https://apps.apple.com/us/app/emlid-flow/id1463967138), [Google Play](https://play.google.com/store/apps/details?id=com.emlid.reachview3) | [Emlid Flow](https://emlid.com/emlid-flow/), [Emlid docs](https://docs.emlid.com/) | [RTK Setup](../hardware/rtk-setup.md) |
 | uv | Python environment for this wiki | Latest, locked in `uv.lock` | [Install uv](https://docs.astral.sh/uv/getting-started/installation/) | [uv docs](https://docs.astral.sh/uv/) | [Edit the Wiki](../start-here/edit-the-wiki.md) |
