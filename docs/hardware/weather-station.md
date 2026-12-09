@@ -15,12 +15,12 @@ Observer sends the wind and pressure readings to [Home Assistant](../networking/
 
 ![The weather tower at the Autonomy Park: a galvanized lattice mast with the Starlink dish halfway up, the Emlid RTK base station beside the gray equipment cabinet near its base, and a wooden pole with netting to its right.](../images/hardware/weather-station-tower.jpg){ width="50%" }
 
-*The weather tower, 2026-12-09. The anemometer/barometer is too small to see in this photo.*
+*The weather tower, 2026-12-09. The anemometer and barometer are too small to see in this photo.*
 
 The tower also holds the Starlink dish (see [Networking Equipment](../networking/networking-equipment.md)) and the Emlid RTK base station (see [RTK Setup](rtk-setup.md)).
 
 ## Anemometer and Barometer
 
-The anemometer and barometer are a single two-in-one unit at the top of the tower. Its make and model are *Unknown*{ .unknown }.
+The anemometer and barometer are on the tower. Whether they are one unit or two, and their make and model, are *Unknown*{ .unknown }.
 
-The unit is connected to the network through a Moxa NPort 5150A, a serial-to-network adapter. The NPort does not measure anything itself. It has a web portal at its IP. For IPs, see [IP Reservations](../networking/ip-reservations.md).
+They are connected to the network through a Moxa NPort 5150A, a serial-to-network adapter. The NPort does not measure anything itself. It has a web portal at its IP. For IPs, see [IP Reservations](../networking/ip-reservations.md).
