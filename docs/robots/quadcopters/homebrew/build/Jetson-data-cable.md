@@ -30,11 +30,11 @@ Twist the strands on each cable, bend them backward to a hook shape, then hook t
 
 ## Solder
 
-!!! Be patient
+!!! note "Be patient"
     These wires are thin and finicky.
 
 Use a conical solder tip at 750&deg F. As usual, apply a bit of solder flux then feed solder tin at the connection. Wait till the tin cools and inspect. Color code: Black-Black, Yellow-Yellow, Green-Green, **White-Orange**, **Purple-Brown**
-!!! Do not press the wires into the connector before soldering
+!!! note "Do not press the wires into the connector before soldering"
     Doing so will limit the space the wires could go and make your experience worse.
 
 ![Soldering](../../../../images/homebrew/jetson_cables/Jetson_Data_6.jpg){ align="center" width="50%" }

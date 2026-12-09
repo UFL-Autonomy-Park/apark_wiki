@@ -29,7 +29,7 @@ Grab 2 pieces of heat shrink tube with a diameter of 3mm and split the 6 leads o
 
 ## Solder
 
-!!! Be patient
+!!! note "Be patient"
     These wires are thin and finicky.
 
 Twist the strands on the grouped cables together and twist them again to the leads on the barrel jack, use a conical solder tip at 750&deg F. As usual, apply a bit of solder flux then feed solder tin at the connection. Wait till the tin cools and inspect. 
