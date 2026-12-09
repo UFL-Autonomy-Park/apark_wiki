@@ -39,7 +39,7 @@ There are 21 Homebrews. There is no Homebrew 01.
 | Homebrew 06 | 1.16.2 | ✅ | ❌ | Wired incorrectly | None reported | Has not crashed | Yes | Yes |  | 2026-11-06 |
 | Homebrew 07 | 1.16.2 | ✅ | ❌ | Wired incorrectly | None reported | Has not crashed | Yes | Yes |  | 2026-11-06 |
 | Homebrew 08 | 1.16.2 | ✅ | ✅ | Wired correctly | None reported | Crashed before | Yes | Yes |  | 2026-11-06 |
-| Homebrew 09 | 1.16.2 | ✅ | ✅ | Wired incorrectly | None reported | Has not crashed | Yes | Yes |  | 2026-11-06 |
+| Homebrew 09 | 1.16.2 | ✅ | ✅ | Wired incorrectly | None reported | Has not crashed | Yes | Yes |  | 2026-12-09 |
 | Homebrew 10 | 1.16.2 | ❌ | ❌ | No lidar | None reported | Crashed before | No | Yes | The first Homebrew ever made. Brandon Fallin and Jordan Insinger crashed it before Max took over flight tests. Max has never flown it. | 2026-11-06 |
 | Homebrew 11 | 1.16.2 | ✅ | ❌ | Wired incorrectly | None reported | Crashed before | Yes | Yes |  | 2026-11-06 |
 | Homebrew 12 | 1.16.2 | ✅ | ❌ | No lidar | None reported | Crashed before | Yes | Yes |  | 2026-11-06 |
