@@ -63,7 +63,7 @@ glance: >-
 
 <div class="pic-card" markdown>
 
-[![The Home Assistant dashboard, showing the computers, the NAS, the UPS and the weather sensors.](../images/networking/home-assistant.jpg){ .off-glb }](home-assistant.md)
+[![The Home Assistant logo: a white branching circuit inside a light-blue house shape.](../images/networking/home-assistant-logo.png){ .off-glb }](home-assistant.md)
 
 **Home Assistant**
 
