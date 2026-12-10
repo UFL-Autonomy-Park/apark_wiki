@@ -1,7 +1,7 @@
 ---
 title: Go1
 author: "Wyatt Cross, Max Gardenswartz"
-updated: 2026-12-08
+updated: 2026-12-10
 applies_to: [apark]
 glance: >-
   The Go1 is the smaller of our two robot dogs, light enough for one person to carry.
@@ -33,9 +33,9 @@ We have three Go1s.
 
 | ID | Ready to Use | Location | Last Updated |
 |---|---|---|---|
-| 164 | Updated to latest `ground_docker`, discovery server integration broken | Autonomy Park | 2026-11-18 |
-| 165 | Undergoing software upgrade process | Autonomy Park | 2026-11-18 |
-| 166 (Scooby) | In use by Dr. Mao (has old backpack revision) | Indoor Lab | 2026-11-18 |
+| 164 | Updated to latest `ground_docker`, has latest backpack, and works. | Autonomy Park | 2026-12-10 |
+| 165 | Updated to latest `ground_docker`, has latest backpack, and works. | Autonomy Park | 2026-12-10 |
+| 166 (Scooby) | In use by Yihui Mao (has old backpack revision) | Indoor Lab | 2026-11-18 |
 
 ![All 3 small quads](../../../images/ground-robots/unitree-go1-fleet.jpg){ width="40%" }
 
