@@ -10,7 +10,7 @@ glance: >-
 
 ## What Happened
 
-On 2026-01-30, while Max was test flying Homebrew 05 in Position mode, it had a hard fault and did a front flip that broke its GPS antenna. The cause of the hard fault was never found. Max got the drone flying again, and the next day, 2026-01-31, it crashed with uncommanded drift and "toilet bowling" (video and details in [Case Study: Position Mode Instability and Lidar Wiring](position-mode-instability-and-lidar-wiring.md#the-homebrew-05-crash)).
+On 2026-01-30, while Max was test flying Homebrew 05, it had a hard fault right as he tried to take off. Because it happened at takeoff, the drone flipped, which broke its GPS antenna and may also have broken an accelerometer. Whether it was in Position or Stabilized mode is *Unknown*{ .unknown }. The cause of the hard fault was never found. Max got the drone flying again, and the next day, 2026-01-31, it crashed with uncommanded drift and "toilet bowling" (video and details in [Case Study: Position Mode Instability and Lidar Wiring](position-mode-instability-and-lidar-wiring.md#the-homebrew-05-crash)).
 
 After PX4 1.16.2 and the lidar and optical flow were turned on (2026-05-01), Homebrew 05 flew as expected and was certified. Max later found that one of its accelerometers was broken, and retired it on 2026-12-10.
 
@@ -23,10 +23,10 @@ The CubePilot Blue flight controller has three accelerometers. On Homebrew 05, o
 
 ## What Is Unknown
 
-* Whether the hard fault broke the accelerometer, the accelerometer caused the hard fault, or the Cube was bad from the factory. The two may not be related at all.
+* Whether the flip broke the accelerometer, the accelerometer caused the hard fault, or the Cube was bad from the factory. The two may not be related at all.
 * Which of three problems caused the 2026-01-31 crash: the clipped accelerometer (if it was already clipped), the custom lidar connector, or the lidar and optical flow being turned off. See [Case Study: Position Mode Instability and Lidar Wiring](position-mode-instability-and-lidar-wiring.md#the-homebrew-05-crash).
 
-As far as Max has tested, the problem is limited to the flight controller, though this is not fully confirmed. That makes the cause of the hard fault less important: no other Homebrew has had an unexplained hard fault. The only other Homebrew hard faults Max has seen came from a known bug while he was [porting the parameters to PX4 main](porting-the-parameters-to-px4-main.md): CubePilot's PX4 build hard faulted every time unless Disconnect was pressed in QGC first. Max thinks it has since been fixed.
+As far as Max has tested, the problem is limited to the flight controller, though this is not fully confirmed. That makes the cause of the hard fault less important: no other Homebrew has had an unexplained hard fault. The only other Homebrew hard faults Max has seen came from a known bug while he was [porting the parameters to PX4 main](porting-the-parameters-to-px4-main.md): the flight controller hard faulted unless Disconnect was pressed in QGC before the USB cable was unplugged ([PX4 issue #29346](https://github.com/PX4/PX4-Autopilot/issues/29346), "Cube Orange+: hardfault after arming following a USB unplug"). The issue was closed on 2026-11-19.
 
 ## Making It Flyable Again
 

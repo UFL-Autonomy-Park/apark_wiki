@@ -1,7 +1,7 @@
 ---
 title: "Case Study: Porting the Parameters to PX4 Main"
 author: Max Gardenswartz
-updated: 2026-11-03
+updated: 2026-12-10
 status: active
 status_note: Valid only for PX4 main at commit 5f429033bf on 2026-10-22. Do not use it to port to 1.18.0 or any other stable release.
 applies_to: [apark]
@@ -206,6 +206,7 @@ All 107 per-drone names were checked against `main`: `CAL_GYRO*`, `CAL_ACC*`, `C
 
 - **Firmware was built and the drone flew.** The flight tests are described in PR [#29368](https://github.com/PX4/PX4-Autopilot/pull/29368). Max also verified the new kill-switch logic.
 - **Not recorded as verified:** that `SENS_GNSS0_OFFX/Y/Z` reach `vehicle_gnss.antenna_offset`; that the estimator reports GNSS, flow, range, baro and mag as intended with `EKF2_SENS_EN` = 1797 (`estimator_fusion_control`); that the GPS still loads with GNSS 1 off; that arming is denied below RTK fixed; that issue [#29346](https://github.com/PX4/PX4-Autopilot/issues/29346) still affects the vehicle.
+- **Known bug:** on this build, the flight controller hard faulted unless Disconnect was pressed in QGC before the USB cable was unplugged ([#29346](https://github.com/PX4/PX4-Autopilot/issues/29346), "Cube Orange+: hardfault after arming following a USB unplug"). The issue was closed on 2026-11-19. Whether PX4 1.18.0 has the fix is *Unknown*{ .unknown }; Max expects releases after it to. Until you know, press Disconnect in QGC before unplugging the USB cable.
 - The migration-path claim (see "Renamed, and PX4 Migrates the Value") and the claims about PRs [#28185](https://github.com/PX4/PX4-Autopilot/pull/28185) and [#28197](https://github.com/PX4/PX4-Autopilot/pull/28197) are inferences or hearsay, labelled as such.
 - `main` moves daily. The result is valid for commit `5f429033bf` and the PR [#29368](https://github.com/PX4/PX4-Autopilot/pull/29368) branch on 2026-10-22, and for nothing else.
 

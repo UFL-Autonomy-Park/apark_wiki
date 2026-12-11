@@ -37,7 +37,7 @@ Stabilized mode was always fine on every Homebrew, so the problem was in the pos
 |---|---|---|---|
 | 2026-01-23 | 05 | Set `EKF2_MULTI_IMU` to 1 from the usual 3. | Position mode still performed badly. |
 | 2026-01-23 | 12 | Reflashed the whole OS and rewrote all parameters. | Perfect hover for 2 to 3 minutes, then aggressive drift and low-frequency oscillation, then a violent twitch that forced a crash landing from about 2 m. |
-| 2026-01-30 | 05 | Flew repeatedly, with and without restarting. | About every fourth flight was perfect. A front flip in Position mode broke the GPS antenna; the cause was a hard fault of unknown origin. |
+| 2026-01-30 | 05 | Flew repeatedly, with and without restarting. | About every fourth flight was perfect. A hard fault of unknown origin, right at takeoff, flipped the drone and broke the GPS antenna. |
 | 2026-01-30 | 08 | Flew in Position mode with a bad fix. | Twitched and crashed after 12 seconds. |
 | 2026-02-06 | 11 | Tested the vibration hypothesis: remounted the canopy so it does not touch the flight controller, then recalibrated all sensors. | Stabilized was fine. Altitude mode could not hold altitude, and Position mode could not hold position. It twitched a few seconds in and broke a landing gear while about 1 m off the ground. |
 
@@ -47,13 +47,13 @@ Homebrews 03 and 06 gave more clues on 2026-02-06. Neither climbed when flown ov
 
 ## The Homebrew 05 Crash
 
-On 2026-01-31, Homebrew 05 crashed during a manual flight in Position mode. It drifted massively without any command and moved in a random "toilet bowling" pattern. This is a different crash from the front flip the day before, after which Max got the drone flying again.
+On 2026-01-31, Homebrew 05 crashed during a manual flight in Position mode. It drifted massively without any command and moved in a random "toilet bowling" pattern. This is a different crash from the flip at takeoff the day before, after which Max got the drone flying again.
 
 Any of three problems, or a mix of them, could have caused this crash:
 
 * The lidar and optical flow were turned off, as on every Homebrew at the time (see [Enabling the Lidar and Optical Flow](#enabling-the-lidar-and-optical-flow)).
 * Its lidar was wired with the custom connector, as on about half of the Homebrews (see [What Caused the Flicker](#what-caused-the-flicker)).
-* One of its accelerometers may already have been clipped, perhaps since the hard fault the day before. This problem is specific to Homebrew 05 (see [Case Study: Homebrew 05 Hard Fault and Clipped Accelerometer](homebrew-05-hard-fault-and-clipped-accelerometer.md)).
+* One of its accelerometers may already have been clipped, perhaps from the flip the day before. This problem is specific to Homebrew 05 (see [Case Study: Homebrew 05 Hard Fault and Clipped Accelerometer](homebrew-05-hard-fault-and-clipped-accelerometer.md)).
 
 <figure markdown="span">
   <video src="../../../../../videos/homebrew-05-crash-2026-01-31.mp4" autoplay loop muted playsinline controls width="100%"></video>
@@ -92,7 +92,7 @@ Max suspected the custom connector long before he could confirm it. The confirma
 * **Which sensor PX4 used.** This was effectively a coin toss. See [How PX4 Picks a Distance Sensor](#how-px4-picks-a-distance-sensor).
 * **The fix.** Max rewired Homebrew 05's lidar with its included cable on I2C 2, not the CAN extender. The flicker was completely gone. This was tested on Homebrew 05 only.
 
-Afterward, `UAVCAN_SUB_RNG` was set to 0 in the [Parameters](../parameters.md) template, so the optical flow sensor's distance reading is not published as a distance sensor. Its range is only about 2 m (according to [CubePilot's Here Flow documentation](https://docs.cubepilot.org/flow-senor/here-flow)), and the lidar, an LW20/c, is the sensor that was meant to be used all along.
+Afterward, `UAVCAN_SUB_RNG` was set to 0 in the [Parameters](../parameters.md) template, so the optical flow sensor's distance reading is not published as a distance sensor. This may not keep it out of the estimate entirely: EKF2 has a fallback that reads the distance inside the optical flow message itself (see [How PX4 Picks a Distance Sensor](#how-px4-picks-a-distance-sensor)). Whether the Here Flow fills in that distance is not verified. If it does, a Homebrew whose lidar is burned out or missing could quietly fall back to a sensor that reaches only about 2 m. A PX4 log from a drone with a dead lidar would answer this. Its range is only about 2 m (according to [CubePilot's Here Flow documentation](https://docs.cubepilot.org/flow-senor/here-flow)), and the lidar, an LW20/c, is the sensor that was meant to be used all along.
 
 ## How PX4 Picks a Distance Sensor
 
