@@ -8,6 +8,11 @@ glance: >-
   Through the 2025-2026 school year, many Homebrews flew well in Stabilized mode but drifted, twitched or crashed in Position mode. Sensor settings and a miswired lidar were behind it, and the bad wiring still burns out sensors.
 ---
 
+<figure markdown="span">
+  <video src="../../../../../videos/homebrew-05-crash-2026-01-31.mp4" autoplay loop muted playsinline controls width="100%"></video>
+  <figcaption>Homebrew 05 crash, 2026-01-31: manual flight in Position mode with uncommanded drift and toilet bowling.</figcaption>
+</figure>
+
 --8<-- "lidar-wiring-danger.md"
 
 !!! note "Written From Memory"
@@ -47,7 +52,7 @@ Homebrews 03 and 06 gave more clues on 2026-02-06. Neither climbed when flown ov
 
 ## The Homebrew 05 Crash
 
-On 2026-01-31, Homebrew 05 crashed during a manual flight in Position mode. It drifted massively without any command and moved in a random "toilet bowling" pattern. This is a different crash from the flip at takeoff the day before, after which Max got the drone flying again.
+On 2026-01-31, Homebrew 05 crashed during a manual flight in Position mode. It drifted massively without any command and moved in a random "toilet bowling" pattern (the video at the top of this page). This is a different crash from the flip at takeoff the day before, after which Max got the drone flying again.
 
 Any of four problems, or a mix of them, could have caused this crash:
 
@@ -56,10 +61,6 @@ Any of four problems, or a mix of them, could have caused this crash:
 * One of its accelerometers may already have been clipped, perhaps from the flip the day before. This problem is specific to Homebrew 05 (see [Case Study: Homebrew 05 Hard Fault and Clipped Accelerometer](homebrew-05-hard-fault-and-clipped-accelerometer.md)).
 * Loose frame screws, which caused at least one other toilet-bowling crash in the same school year (see the warning below).
 
-<figure markdown="span">
-  <video src="../../../../../videos/homebrew-05-crash-2026-01-31.mp4" autoplay loop muted playsinline controls width="100%"></video>
-  <figcaption>Homebrew 05 crash, 2026-01-31: manual flight in Position mode with uncommanded drift and toilet bowling.</figcaption>
-</figure>
 
 --8<-- "frame-screws-danger.md"
 

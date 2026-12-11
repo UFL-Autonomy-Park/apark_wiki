@@ -151,3 +151,45 @@
 .md-typeset .logo-row a img:hover {
   opacity: 0.8;
 }
+
+/* Landing-page cards whose pictures are drawings or logos: pad them so they look the same size as the robot photos */
+.md-typeset .card-grid--icons .pic-card img {
+  box-sizing: border-box;
+  padding: 1.25rem;
+}
+
+/* Compact cards, so a landing page fits on one screen */
+.card-grid--compact {
+  grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+.card-grid--compact .pic-card {
+  padding: 0.4rem;
+}
+.md-typeset .card-grid--compact .pic-card img {
+  height: 4.5rem;
+  padding: 0.4rem;
+}
+
+/* Two diagrams side by side on wide screens, stacked on narrow ones */
+.diagram-row {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+.diagram-row h2 {
+  margin: 0 0 0.5rem;
+}
+.md-typeset .diagram-row img {
+  width: 100%;
+  max-height: 15rem;
+  object-fit: contain;
+  object-position: top;
+}
+@media screen and (max-width: 60em) {
+  .diagram-row {
+    grid-template-columns: 1fr;
+  }
+}

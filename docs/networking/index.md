@@ -9,17 +9,9 @@ glance: >-
   Each facility has its own network. The Autonomy Park's gets its Internet from Starlink; the Indoor Lab's has no Internet.
 ---
 
-## Autonomy Park
-
-[![Plan of the Autonomy Park: Starlink feeds the gateway in the main shed; the gateway and the main switch connect Wi-Fi access points in both sheds and at two corners of the netted flight area, where the robots join over Wi-Fi.](../images/networking/autonomy-park-network.svg){ width="80%" .off-glb }](networking-equipment.md)
-
-## Indoor Lab
-
-[![Plan of the Indoor Lab: four desktop computers along the east wall, three Ubuntu and one Windows, all wired to one router and access point with no Internet; robots join that router over Wi-Fi, and the Ubuntu computers also reach the Internet over eduroam.](../images/networking/indoor-lab-network.svg){ width="80%" .off-glb }](networking-setup-indoor-lab.md)
-
 ## Guides
 
-<div class="card-grid" markdown>
+<div class="card-grid card-grid--icons card-grid--compact" markdown>
 
 <div class="pic-card" markdown>
 
@@ -78,6 +70,26 @@ glance: >-
 **NTRIP Caster for RTK on Quadcopters**
 
 <span class="place-tag place-tag--apark">Autonomy Park</span>
+
+</div>
+
+</div>
+
+<div class="diagram-row" markdown>
+
+<div markdown>
+
+## Autonomy Park
+
+[![Plan of the Autonomy Park: Starlink feeds the gateway in the main shed; the gateway and the main switch connect Wi-Fi access points in both sheds and at two corners of the netted flight area, where the robots join over Wi-Fi.](../images/networking/autonomy-park-network.svg){ .off-glb }](networking-equipment.md)
+
+</div>
+
+<div markdown>
+
+## Indoor Lab
+
+[![Plan of the Indoor Lab: four desktop computers along the east wall, three Ubuntu and one Windows, all wired to one router and access point with no Internet; robots join that router over Wi-Fi, and the Ubuntu computers also reach the Internet over eduroam.](../images/networking/indoor-lab-network.svg){ .off-glb }](networking-setup-indoor-lab.md)
 
 </div>
 
