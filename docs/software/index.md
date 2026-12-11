@@ -11,7 +11,7 @@ glance: >-
 
 ## Guides
 
-<div class="card-grid card-grid--icons" markdown>
+<div class="card-grid card-grid--icons card-grid--compact" markdown>
 
 <div class="pic-card" markdown>
 

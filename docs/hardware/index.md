@@ -9,7 +9,7 @@ glance: >-
   The equipment that is not a robot, at the Autonomy Park and the Indoor Lab. The tag under each item says where it is used.
 ---
 
-<div class="card-grid" markdown>
+<div class="card-grid card-grid--compact" markdown>
 
 <div class="pic-card" markdown>
 
@@ -83,7 +83,7 @@ glance: >-
 
 <div class="pic-card" markdown>
 
-[![A drawing of weather instruments: a thermometer, a windsock, a barometer, and a pressure gauge.](../images/hardware/weather-station.jpg){ .off-glb }](autonomy-park/weather-station.md)
+[![A drawing of weather instruments: a thermometer, a windsock, a barometer, and a pressure gauge.](../images/hardware/weather-station.jpg){ .off-glb .pic-fill }](autonomy-park/weather-station.md)
 
 **Weather Station**
 

@@ -25,7 +25,7 @@ glance: >-
 
 <div class="pic-card" markdown>
 
-[![A Homebrew quadcopter with a black carbon-pattern canopy and a GPS puck on a short mast.](../images/homebrew/homebrew.jpg){ .off-glb }](quadcopters/homebrew/overview.md)
+[![A Homebrew quadcopter with a black carbon-pattern canopy and a GPS puck on a short mast.](../images/homebrew/homebrew.jpg){ .off-glb .pic-fill }](quadcopters/homebrew/overview.md)
 
 **Homebrew**
 

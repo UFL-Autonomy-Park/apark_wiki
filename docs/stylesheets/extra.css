@@ -172,6 +172,12 @@
   padding: 0.4rem;
 }
 
+/* A picture that should fill its card (crops the edges): a portrait photo, or a drawing with wide margins */
+.md-typeset .pic-card img.pic-fill {
+  object-fit: cover;
+  padding: 0;
+}
+
 /* Two diagrams side by side on wide screens, stacked on narrow ones */
 .diagram-row {
   display: grid;
