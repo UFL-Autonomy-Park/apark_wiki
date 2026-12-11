@@ -79,6 +79,8 @@ glance: >-
 
 </div>
 
+## Our Stack
+
 <div class="logo-row" markdown>
 
 <div markdown>
