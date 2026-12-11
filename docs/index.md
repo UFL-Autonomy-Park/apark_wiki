@@ -27,7 +27,7 @@ hide:
 <div style="text-align: center;" markdown="1">
 
 [Start Here](start-here/index.md){ .md-button .md-button--primary }
-[Autonomy Park SITL](software/autonomy-park-sitl.md){ .md-button }
+[Autonomy Park SITL](software/both-labs/autonomy-park-sitl.md){ .md-button }
 [Autonomy Park GitHub](https://github.com/UFL-Autonomy-Park/){ .md-button }
 [SCC Lab Website](https://scc-lab.github.io/){ .md-button }
 
@@ -36,7 +36,7 @@ hide:
 !!! warning "Notices"
     **Multi-agent quadcopter experiments are not possible right now** (2026-11-03). See [Lab Rules](start-here/essentials/lab-rules.md).
 
-    **Autonomy Park SITL is now the unified pipeline for experiments** (2026-11-10). Multi-agent quads and ground robots coming in 2027. See [Autonomy Park SITL](software/autonomy-park-sitl.md).
+    **Autonomy Park SITL is now the unified pipeline for experiments** (2026-11-10). Multi-agent quads and ground robots coming in 2027. See [Autonomy Park SITL](software/both-labs/autonomy-park-sitl.md).
 
 <div class="grid cards" markdown>
 
@@ -52,7 +52,7 @@ hide:
 
     Network gear, time sync, VPN, and the file backup server.
 
-- **[Software](software/software-we-use.md)**
+- **[Software](software/both-labs/software-we-use.md)**
 
     What we install, and how.
 

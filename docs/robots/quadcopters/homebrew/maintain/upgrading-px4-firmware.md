@@ -12,7 +12,7 @@ glance: >-
     Do not upgrade PX4 on a quadcopter you plan to fly soon. Do it on a single quadcopter, as described below.
 
 [Case Study: Porting the Homebrew Parameters to PX4 Main](../case-studies/porting-the-parameters-to-px4-main.md){ .md-button }
-[What Is Safe to Upgrade](../../../../software/what-is-safe-to-upgrade.md){ .md-button }
+[What Is Safe to Upgrade](../../../../software/both-labs/what-is-safe-to-upgrade.md){ .md-button }
 
 !!! note "Upgrading May Get Easier"
     PX4 pull request [#29363](https://github.com/PX4/PX4-Autopilot/pull/29363) introduces safe parameter migration from 1.17 to the 1.18 beta. Upgrading may be easier someday. For now, manual porting is the only safe way to upgrade from 1.16 to future versions.

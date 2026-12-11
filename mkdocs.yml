@@ -164,15 +164,16 @@ nav:
   - Software:
       - software/index.md
       - Overview: software/index.md
-      - Autonomy Park SITL: software/autonomy-park-sitl.md
-      - Software We Use: software/software-we-use.md
-      - Installation Help: software/installation-help.md
-      - Quadcopter Flight Practice: software/quadcopter-flight-practice.md
-      - AI for Debugging Jetsons: software/ai-for-debugging-jetsons.md
-      - GitHub Contribution Guide: software/github-contribution-guide.md
-      - Ubuntu in VMware: software/ubuntu-in-vmware.md
-      - Ubuntu in VirtualBox: software/ubuntu-in-virtualbox.md
-      - What Is Safe to Upgrade: software/what-is-safe-to-upgrade.md
+      - Both Labs:
+          - Autonomy Park SITL: software/both-labs/autonomy-park-sitl.md
+          - Software We Use: software/both-labs/software-we-use.md
+          - Installation Help: software/both-labs/installation-help.md
+          - Quadcopter Flight Practice: software/both-labs/quadcopter-flight-practice.md
+          - AI for Debugging Jetsons: software/both-labs/ai-for-debugging-jetsons.md
+          - GitHub Contribution Guide: software/both-labs/github-contribution-guide.md
+          - Ubuntu in VMware: software/both-labs/ubuntu-in-vmware.md
+          - Ubuntu in VirtualBox: software/both-labs/ubuntu-in-virtualbox.md
+          - What Is Safe to Upgrade: software/both-labs/what-is-safe-to-upgrade.md
 
 validation:
   links:

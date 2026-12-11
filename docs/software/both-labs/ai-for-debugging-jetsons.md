@@ -11,7 +11,7 @@ Debugging a robot usually means hours of SSH, `docker logs`, copying files, and 
 
 This page sets up that access safely. The agent gets its own SSH key that can only run single commands (no interactive shell), and every command it runs is written to a log on the robot. You keep your normal password login.
 
-The examples use Claude Code, but any agent that runs `ssh` commands works the same way. For the Jetsons themselves, see [Jetsons](../hardware/both-labs/jetsons.md).
+The examples use Claude Code, but any agent that runs `ssh` commands works the same way. For the Jetsons themselves, see [Jetsons](../../hardware/both-labs/jetsons.md).
 
 Two terms are used throughout. The **ground station** is the computer where the agent runs. The **robot** is each Jetson. Every section says which one to run it on. Shell variables do not carry between computers or terminals, so each section sets the ones it needs.
 
@@ -69,7 +69,7 @@ Host ${ROBOT_ALIAS}_me
 EOF
 ```
 
-The robots' IP addresses are on [IP Reservations](../networking/both-labs/ip-reservations.md). For the username, see [Contacts](../start-here/essentials/contacts.md).
+The robots' IP addresses are on [IP Reservations](../../networking/both-labs/ip-reservations.md). For the username, see [Contacts](../../start-here/essentials/contacts.md).
 
 ## Make Sure Password Login Works (Robot)
 

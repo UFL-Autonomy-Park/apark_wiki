@@ -9,7 +9,7 @@ glance: >-
   What the Jetsons are, how to use one that is already set up, and how to flash a new Jetson Orin Nano with JetPack 6.0 rev 2. The full count and labels are still to be done.
 ---
 
-A Jetson lets a robot run high-compute autonomous programs on board, instead of relying only on its low-power computer for low-level control (for example, a flight controller). Each Jetson is a full computer that runs Ubuntu. The Ubuntu release cannot be upgraded the normal way, because it is bundled in a JetPack version. We currently use JetPack 6.0 rev 2 (see [Software We Use](../../software/software-we-use.md)).
+A Jetson lets a robot run high-compute autonomous programs on board, instead of relying only on its low-power computer for low-level control (for example, a flight controller). Each Jetson is a full computer that runs Ubuntu. The Ubuntu release cannot be upgraded the normal way, because it is bundled in a JetPack version. We currently use JetPack 6.0 rev 2 (see [Software We Use](../../software/both-labs/software-we-use.md)).
 
 !!! note "No Wheels for Python JAX"
     The Jetsons do not have prebuilt wheels for Python's `jax` library.
@@ -26,7 +26,7 @@ Most Jetsons are already flashed. To use one, connect it to Ethernet and SSH in,
 
 A Jetson in the Indoor Lab needs Ethernet with Internet access, or its Wi-Fi changed, to download anything: the Indoor Lab network has no Internet. See [Netplan Files (Indoor Lab)](../../networking/indoor-lab/netplan-files-indoor-lab.md).
 
-To pull logs and speed up debugging on a Jetson with an AI agent, see [AI for Debugging Jetsons](../../software/ai-for-debugging-jetsons.md).
+To pull logs and speed up debugging on a Jetson with an AI agent, see [AI for Debugging Jetsons](../../software/both-labs/ai-for-debugging-jetsons.md).
 
 For a reference video on booting a Jetson from an SSD instead of an SD card, see [this video](https://www.youtube.com/watch?v=q4fGac-nrTI).
 

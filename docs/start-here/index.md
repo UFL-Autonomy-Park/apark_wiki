@@ -30,7 +30,7 @@ There are two places. The **Autonomy Park** is the outdoor flight net at the UF 
 | [Lab Rules](essentials/lab-rules.md) | Before you fly, charge a battery, or use anything |
 | [Lab Spaces, Dimensions, and Coordinate Systems](essentials/lab-spaces-dimensions-and-coordinate-systems.md) | You are planning an experiment and need to know how much room you have |
 | [Lab Access](access/lab-access.md) | You need door and gate access |
-| [GitHub Access](access/github-access.md) | You need our private repositories (it links to the [GitHub Contribution Guide](../software/github-contribution-guide.md)) |
+| [GitHub Access](access/github-access.md) | You need our private repositories (it links to the [GitHub Contribution Guide](../software/both-labs/github-contribution-guide.md)) |
 | [Admin Access (Indoor Lab)](access/admin-access-indoor-lab.md) | You need admin rights on an Indoor Lab computer |
 | [Schedule a Time](access/schedule-a-time.md) | You are ready to book time at the Autonomy Park |
 | [Passwords](access/passwords.md) | You need the lab's shared Chrome profile or Bitwarden |

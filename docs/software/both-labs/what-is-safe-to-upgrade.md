@@ -20,7 +20,7 @@ glance: >-
 | Minor `apt` upgrades | ✅ Safe | A minor `apt` upgrade may also update MAVROS, which is not safe. |
 | MAVROS | ❌ Not safe | Needs testing. |
 | Docker | ⚠️ Sometimes | Some upgrades (such as `apt` upgrades) are safe, others are not. Needs testing. |
-| PX4 | ❌ Not safe | Port the parameters by hand: see [Upgrading PX4 Firmware](../robots/quadcopters/homebrew/maintain/upgrading-px4-firmware.md). |
+| PX4 | ❌ Not safe | Port the parameters by hand: see [Upgrading PX4 Firmware](../../robots/quadcopters/homebrew/maintain/upgrading-px4-firmware.md). |
 | JetPack | ❌ Not safe | Needs a revised `homebrew_docker`. |
 | ROS 2 distribution | ❌ Never | See [Upgrading ROS 2](#upgrading-ros-2). |
 | Ubuntu version | ❌ Never | See [Installation Help](installation-help.md#ubuntu). |
@@ -49,6 +49,6 @@ ROS 2 Humble is scheduled to reach end of life in 2027. We will likely switch to
 
 These are optional and not urgent. Whoever wants to spend the time, and the need for it, decides when.
 
-* **MAVROS to uXRCE-DDS for the Homebrews,** after PX4 1.19.0 is released. PX4 1.19.0 is a long way off. See the [Case Study: Porting the Homebrew Parameters to PX4 Main](../robots/quadcopters/homebrew/case-studies/porting-the-parameters-to-px4-main.md).
+* **MAVROS to uXRCE-DDS for the Homebrews,** after PX4 1.19.0 is released. PX4 1.19.0 is a long way off. See the [Case Study: Porting the Homebrew Parameters to PX4 Main](../../robots/quadcopters/homebrew/case-studies/porting-the-parameters-to-px4-main.md).
     * `homebrew_docker` contains [aero_common](https://github.com/UFL-Autonomy-Park/aero_common), which makes offboard programs more modular. `aero_common` will need updates for the switch. Once they are tested in the [Autonomy Park SITL](autonomy-park-sitl.md), it should pretty much work.
     * One caveat: the MicroStrain `ntrip_client` in `homebrew_docker` uses MAVROS. Using XRCE (a brand-new feature) needs code Max wrote in the `rtk_tests_for_px4_1_18` branch of `homebrew_docker`, which would have to be merged into `main`.

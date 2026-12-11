@@ -15,7 +15,7 @@ glance: >-
 
 <div class="pic-card" markdown>
 
-[![A drawing of a computer monitor showing a command prompt.](../images/software/software-we-use.jpg){ .off-glb }](software-we-use.md)
+[![A drawing of a computer monitor showing a command prompt.](../images/software/software-we-use.jpg){ .off-glb }](both-labs/software-we-use.md)
 
 **Software We Use**
 
@@ -23,7 +23,7 @@ glance: >-
 
 <div class="pic-card" markdown>
 
-[![A black silhouette of a quadcopter seen from above.](../images/software/quadcopter-flight-practice.jpg){ .off-glb }](quadcopter-flight-practice.md)
+[![A black silhouette of a quadcopter seen from above.](../images/software/quadcopter-flight-practice.jpg){ .off-glb }](both-labs/quadcopter-flight-practice.md)
 
 **Quadcopter Flight Practice**
 
@@ -31,7 +31,7 @@ glance: >-
 
 <div class="pic-card" markdown>
 
-[![The Claude logo: an orange starburst.](../images/software/claude-logo.jpg){ .off-glb }](ai-for-debugging-jetsons.md)
+[![The Claude logo: an orange starburst.](../images/software/claude-logo.jpg){ .off-glb }](both-labs/ai-for-debugging-jetsons.md)
 
 **AI for Debugging Jetsons**
 
@@ -39,7 +39,7 @@ glance: >-
 
 <div class="pic-card" markdown>
 
-[![The GitHub logo: a black cat silhouette in a circle.](../images/software/github-logo.jpg){ .off-glb }](github-contribution-guide.md)
+[![The GitHub logo: a black cat silhouette in a circle.](../images/software/github-logo.jpg){ .off-glb }](both-labs/github-contribution-guide.md)
 
 **GitHub Contribution Guide**
 
@@ -47,7 +47,7 @@ glance: >-
 
 <div class="pic-card" markdown>
 
-[![The VMware logo: overlapping orange and blue squares above the word vmware.](../images/software/vmware-logo.jpg){ .off-glb }](ubuntu-in-vmware.md)
+[![The VMware logo: overlapping orange and blue squares above the word vmware.](../images/software/vmware-logo.jpg){ .off-glb }](both-labs/ubuntu-in-vmware.md)
 
 **Ubuntu in VMware**
 
@@ -55,7 +55,7 @@ glance: >-
 
 <div class="pic-card" markdown>
 
-[![The VirtualBox logo: a blue cube labeled Oracle and VirtualBox.](../images/software/virtualbox-logo.jpg){ .off-glb }](ubuntu-in-virtualbox.md)
+[![The VirtualBox logo: a blue cube labeled Oracle and VirtualBox.](../images/software/virtualbox-logo.jpg){ .off-glb }](both-labs/ubuntu-in-virtualbox.md)
 
 **Ubuntu in VirtualBox**
 
@@ -63,7 +63,7 @@ glance: >-
 
 <div class="pic-card" markdown>
 
-[![A drawing of a gear between two circular arrows above an "Update..." progress bar.](../images/software/what-is-safe-to-upgrade.jpg){ .off-glb }](what-is-safe-to-upgrade.md)
+[![A drawing of a gear between two circular arrows above an "Update..." progress bar.](../images/software/what-is-safe-to-upgrade.jpg){ .off-glb }](both-labs/what-is-safe-to-upgrade.md)
 
 **What Is Safe to Upgrade**
 
@@ -77,7 +77,7 @@ glance: >-
 
 <div markdown>
 
-[![The Ubuntu logo: a white circle of friends on an orange disc.](../images/software/ubuntu-logo.png){ .off-glb }](installation-help.md#ubuntu)
+[![The Ubuntu logo: a white circle of friends on an orange disc.](../images/software/ubuntu-logo.png){ .off-glb }](both-labs/installation-help.md#ubuntu)
 
 **Ubuntu 22.04**
 
@@ -85,7 +85,7 @@ glance: >-
 
 <div markdown>
 
-[![The ROS 2 Humble Hawksbill logo: a cartoon sea turtle in a bow tie.](../images/software/ros-2-humble-logo.jpg){ .off-glb }](installation-help.md#ros-2-humble)
+[![The ROS 2 Humble Hawksbill logo: a cartoon sea turtle in a bow tie.](../images/software/ros-2-humble-logo.jpg){ .off-glb }](both-labs/installation-help.md#ros-2-humble)
 
 **ROS 2 Humble**
 
@@ -99,8 +99,8 @@ All of our code is on GitHub.
 
 The Autonomy Park SITL is our sim-to-real pipeline: test your code in a simulated Autonomy Park before you run it on a robot.
 
-[![The simulated Autonomy Park in Gazebo: the netted flight area, its poles, a shed, and trees on a flat field.](../images/software/autonomy-park-sitl.jpg){ width="56%" .off-glb }](autonomy-park-sitl.md)
+[![The simulated Autonomy Park in Gazebo: the netted flight area, its poles, a shed, and trees on a flat field.](../images/software/autonomy-park-sitl.jpg){ width="56%" .off-glb }](both-labs/autonomy-park-sitl.md)
 
 *The Autonomy Park in the SITL simulation.*
 
-[Autonomy Park SITL](autonomy-park-sitl.md){ .md-button }
+[Autonomy Park SITL](both-labs/autonomy-park-sitl.md){ .md-button }

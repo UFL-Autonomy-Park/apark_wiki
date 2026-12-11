@@ -28,7 +28,7 @@ glance: >-
 
 ## Requirements
 
-* **QGroundControl** (QGC), see the notes above for the version. Install details: [Software We Use](../../../software/software-we-use.md).
+* **QGroundControl** (QGC), see the notes above for the version. Install details: [Software We Use](../../../software/both-labs/software-we-use.md).
 * A USB connection to the flight controller, directly or through the spare dongle (see [Wired (USB)](#wired-usb)).
 * A wireless telemetry radio for the calibrations (see [Wireless (Radio)](#wireless-radio)).
 * A LiPo voltage checker for the battery voltage calibration (see "Battery Voltage Calibration" in [Sensor Calibration](#sensor-calibration)).

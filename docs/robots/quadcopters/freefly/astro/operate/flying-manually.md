@@ -10,7 +10,7 @@ glance: >-
 
 New to flying? Practice in a simulator first.
 
-[Quadcopter Flight Practice](../../../../../software/quadcopter-flight-practice.md){ .md-button }
+[Quadcopter Flight Practice](../../../../../software/both-labs/quadcopter-flight-practice.md){ .md-button }
 
 --8<-- "rtk-first.md"
 

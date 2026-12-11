@@ -14,4 +14,4 @@ Some of the repositories in the [UFL-Autonomy-Park](https://github.com/UFL-Auton
 
 Once you have access, read how we use GitHub before you push code.
 
-[GitHub Contribution Guide](../../software/github-contribution-guide.md){ .md-button }
+[GitHub Contribution Guide](../../software/both-labs/github-contribution-guide.md){ .md-button }

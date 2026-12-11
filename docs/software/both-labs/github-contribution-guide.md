@@ -7,7 +7,7 @@ glance: >-
   How to commit, branch, review, tag, and archive code in our GitHub organization, and when a repository is public or private. Read it before you push.
 ---
 
-Our code lives in the [UFL-Autonomy-Park](https://github.com/UFL-Autonomy-Park/) GitHub organization. To get access to the private repositories, see [GitHub Access](../start-here/access/github-access.md).
+Our code lives in the [UFL-Autonomy-Park](https://github.com/UFL-Autonomy-Park/) GitHub organization. To get access to the private repositories, see [GitHub Access](../../start-here/access/github-access.md).
 
 ## Commits
 
@@ -43,4 +43,4 @@ Every README must say which paper or project the repository is for.
 
 - Keep shared code public.
 - Keep anything that will go in a paper private until it is published.
-- **Never change a repository between public and private without asking first.** Ask a person on the [Contacts](../start-here/essentials/contacts.md) page.
+- **Never change a repository between public and private without asking first.** Ask a person on the [Contacts](../../start-here/essentials/contacts.md) page.
