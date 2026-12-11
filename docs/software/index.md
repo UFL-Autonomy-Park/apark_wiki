@@ -1,7 +1,7 @@
 ---
 title: Software
 author: Max Gardenswartz
-updated: 2026-12-08
+updated: 2026-12-10
 applies_to: [apark, indoor-lab]
 hide:
   - toc
@@ -12,6 +12,14 @@ glance: >-
 ## Guides
 
 <div class="card-grid card-grid--icons card-grid--compact" markdown>
+
+<div class="pic-card" markdown>
+
+[![The simulated Autonomy Park in Gazebo: the netted flight area, its poles, and trees on a flat field.](../images/software/autonomy-park-sitl-square.jpg){ .off-glb }](both-labs/autonomy-park-sitl.md)
+
+**Autonomy Park SITL**
+
+</div>
 
 <div class="pic-card" markdown>
 
@@ -98,9 +106,5 @@ All of our code is on GitHub.
 [Autonomy Park GitHub](https://github.com/UFL-Autonomy-Park/){ .md-button }
 
 The Autonomy Park SITL is our sim-to-real pipeline: test your code in a simulated Autonomy Park before you run it on a robot.
-
-[![The simulated Autonomy Park in Gazebo: the netted flight area, its poles, a shed, and trees on a flat field.](../images/software/autonomy-park-sitl.jpg){ width="56%" .off-glb }](both-labs/autonomy-park-sitl.md)
-
-*The Autonomy Park in the SITL simulation.*
 
 [Autonomy Park SITL](both-labs/autonomy-park-sitl.md){ .md-button }
