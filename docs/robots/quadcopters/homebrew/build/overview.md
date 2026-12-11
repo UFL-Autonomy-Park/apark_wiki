@@ -1,9 +1,7 @@
 ---
 title: Overview
-author: Max Gardenswartz
+author: "Mingyuan (Damian) Gao"
 updated: 2026-12-07
-status: draft
-status_note: Updated by Mingyuan.
 applies_to: [apark]
 glance: >-
   How the Homebrews were built, and the build guides that are kept as reference. This page is waiting for Mingyuan Gao.
