@@ -43,4 +43,4 @@ Every README must say which paper or project the repository is for.
 
 - Keep shared code public.
 - Keep anything that will go in a paper private until it is published.
-- **Never change a repository between public and private without asking first.** Ask a person on the [Contacts](../start-here/contacts.md) page.
+- **Never change a repository between public and private without asking first.** Ask a person on the [Contacts](../start-here/essentials/contacts.md) page.

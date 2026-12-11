@@ -10,15 +10,15 @@ glance: >-
 
 ## Can I Borrow Hardware?
 
-No. All hardware belongs to Dr. Kamalapurkar, and we do not lend it to anyone outside the SCC roster. See [Lab Rules](lab-rules.md).
+No. All hardware belongs to Dr. Kamalapurkar, and we do not lend it to anyone outside the SCC roster. See [Lab Rules](essentials/lab-rules.md).
 
 ## Which Lab Is Which?
 
-The Autonomy Park is the outdoor space at the UF Energy Park, covered by a flight net. It is a university resource. The Indoor Lab is the motion-capture lab in MAE-A 313, which belongs to the SCC Lab. See [Lab Spaces and Dimensions](lab-spaces-and-dimensions.md).
+The Autonomy Park is the outdoor space at the UF Energy Park, covered by a flight net. It is a university resource. The Indoor Lab is the motion-capture lab in MAE-A 313, which belongs to the SCC Lab. See [Lab Spaces, Dimensions, and Coordinate Systems](essentials/lab-spaces-dimensions-and-coordinate-systems.md).
 
 ## Do I Need Training?
 
-Yes. Everyone must watch the safety video and pass the quiz with at least 80%. The Indoor Lab also needs two EHS trainings. See [Safety](safety.md).
+Yes. Everyone must watch the safety video and pass the quiz with at least 80%. The Indoor Lab also needs two EHS trainings. See [Safety](essentials/safety.md).
 
 ## When Will I Get Access?
 
@@ -30,19 +30,19 @@ See [GitHub Access](access/github-access.md).
 
 ## Where Do I Find the Wi-Fi Password or a Login?
 
-The Wi-Fi password, the Autonomy Park Gmail login (and with it the Autonomy Park Google Chrome profile with all its useful bookmarks), and the logins to robots and computers cannot be published here, because they are sensitive. Ask one of the people on the [Contacts](contacts.md) page.
+The Wi-Fi password, the Autonomy Park Gmail login (and with it the Autonomy Park Google Chrome profile with all its useful bookmarks), and the logins to robots and computers cannot be published here, because they are sensitive. Ask one of the people on the [Contacts](essentials/contacts.md) page.
 
 ## How Do I Schedule Time at the Autonomy Park?
 
-Email one of the people on the [Contacts](contacts.md) page. See [Schedule a Time](schedule-a-time.md).
+Email one of the people on the [Contacts](essentials/contacts.md) page. See [Schedule a Time](schedule-a-time.md).
 
 ## Can I Fly in the Rain?
 
-No. Do not fly in rain, storms, high wind, or other bad weather. See [Lab Rules](lab-rules.md).
+No. Do not fly in rain, storms, high wind, or other bad weather. See [Lab Rules](essentials/lab-rules.md).
 
 ## What Do I Do After a Crash or an Injury?
 
-See [Report an Incident](report-an-incident.md).
+See [Report an Incident](essentials/report-an-incident.md).
 
 ## Where Are the Spare Cables, Keyboards, and Chairs?
 

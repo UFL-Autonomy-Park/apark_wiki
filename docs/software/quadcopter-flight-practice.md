@@ -19,7 +19,7 @@ Liftoff: FPV Drone Racing is a good simulation of flying a quadcopter by hand. I
 
 - An RC controller, such as our Taranis X9D (with a USB-B cable). Liftoff only works with a game or radio controller, not a keyboard.
 - A computer: Mac, Windows, or Linux.
-- A Steam account. The Steam login for the lab is in the Autonomy Park Bitwarden. If you need access, see [Contacts](../start-here/contacts.md).
+- A Steam account. The Steam login for the lab is in the Autonomy Park Bitwarden. If you need access, see [Contacts](../start-here/essentials/contacts.md).
 
 ## How to Connect the Controller
 

@@ -39,7 +39,7 @@ cd multiple_bebops
 ### Edit `shortpress_3.sh` to Set SSID, Password, and Static IP
 
 - Open `shortpress_3.sh` in a text editor.
-- Modify the following variables. The Indoor Lab Wi-Fi name (SSID) is `NCRLab` (the 5 GHz network is `NCRLab_5GHz`). For the password, see [Contacts](../../../start-here/contacts.md).
+- Modify the following variables. The Indoor Lab Wi-Fi name (SSID) is `NCRLab` (the 5 GHz network is `NCRLab_5GHz`). For the password, see [Contacts](../../../start-here/essentials/contacts.md).
 
   ```
   SSID: 'NCRLab'

@@ -76,7 +76,7 @@ uv --version
 
 ## Get the Wiki
 
-You need access to the [UFL-Autonomy-Park](https://github.com/UFL-Autonomy-Park/) GitHub organization. Ask one of the people on the [Contacts](contacts.md) page to add you.
+You need access to the [UFL-Autonomy-Park](https://github.com/UFL-Autonomy-Park/) GitHub organization. Ask one of the people on the [Contacts](essentials/contacts.md) page to add you.
 
 Clone the repository:
 

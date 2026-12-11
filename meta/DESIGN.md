@@ -258,7 +258,7 @@ Robot instructions can break equipment or hurt people. Therefore:
 - Tutorial steps are numbered list items, never headings: no `Step 1:` or `### 1. Do this` headings.
 - No `# H1` in the page body: the theme shows the page title, and body headings start at `##`.
 
-**Never write "ask the admin" (or "ask someone").** Name the people and link the [Contacts](../docs/start-here/contacts.md) page. If a person is not on that page, they are not the answer. Pages that depend on a person (for example a password holder) link to Contacts too, so a staffing change is fixed in one place.
+**Never write "ask the admin" (or "ask someone").** Name the people and link the [Contacts](../docs/start-here/essentials/contacts.md) page. If a person is not on that page, they are not the answer. Pages that depend on a person (for example a password holder) link to Contacts too, so a staffing change is fixed in one place.
 
 Second person, imperative, plain. Prefer "Do X" to "You should consider X". State consequences. Admit uncertainty: "Status unknown as of 2026-10-21."
 

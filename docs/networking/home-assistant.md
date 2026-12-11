@@ -11,7 +11,7 @@ Home Assistant shows whether the Autonomy Park's equipment is up. It runs as an 
 
 [Open Home Assistant](http://192.168.1.32:30027){ .md-button }
 
-The Autonomy Park computer also has a Home Assistant bookmark in Chrome. To get a login, see [Contacts](../start-here/contacts.md).
+The Autonomy Park computer also has a Home Assistant bookmark in Chrome. To get a login, see [Contacts](../start-here/essentials/contacts.md).
 
 ![The Home Assistant dashboard: six computers marked Connected, wind speed and air pressure, the weather forecast, the TrueNAS uptime, CPU, free disk and RAM, the Superman UPS load and battery, and a Climate card that reads "Entity not found".](../images/networking/home-assistant.jpg){ width="60%" }
 

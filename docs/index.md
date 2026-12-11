@@ -34,7 +34,7 @@ hide:
 </div>
 
 !!! warning "Notices"
-    **Multi-agent quadcopter experiments are not possible right now** (2026-11-03). See [Lab Rules](start-here/lab-rules.md).
+    **Multi-agent quadcopter experiments are not possible right now** (2026-11-03). See [Lab Rules](start-here/essentials/lab-rules.md).
 
     **Autonomy Park SITL is now the unified pipeline for experiments** (2026-11-10). Multi-agent quads and ground robots coming in 2027. See [Autonomy Park SITL](software/autonomy-park-sitl.md).
 

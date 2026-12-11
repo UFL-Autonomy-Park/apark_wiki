@@ -23,4 +23,4 @@ It is still in development.
 * **Quadcopters:** it supports one Homebrew or one generic quadcopter. Multi-agent simulation is not supported. A release for this is expected in December 2026.
 * **Unitree quadrupeds, and ground robots such as the Husky A200 and the Jackal UGV:** simulation is in development, and is expected in March 2027.
 
-Anyone using the Astros or Homebrews for offboard control must simulate in the SITL first: see [Lab Rules](../start-here/lab-rules.md).
+Anyone using the Astros or Homebrews for offboard control must simulate in the SITL first: see [Lab Rules](../start-here/essentials/lab-rules.md).

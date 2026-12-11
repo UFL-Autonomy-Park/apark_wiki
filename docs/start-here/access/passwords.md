@@ -9,7 +9,7 @@ glance: >-
 
 
 ## Chrome
-All of the Autonomy Park bookmarks and accounts are saved in our Google Chrome profile. Log in using the Autonomy Park email and password (the lab managers on [Contacts](../contacts.md) can give them to you). Use Chrome on all Autonomy Park computers to keep things consistent. Most things you want for the Autonomy Park are **bookmarked**!
+All of the Autonomy Park bookmarks and accounts are saved in our Google Chrome profile. Log in using the Autonomy Park email and password (the lab managers on [Contacts](../essentials/contacts.md) can give them to you). Use Chrome on all Autonomy Park computers to keep things consistent. Most things you want for the Autonomy Park are **bookmarked**!
 
 ## Bitwarden
 Do not use the default Autonomy Park password for any user account. Generate a strong password and save it to [Bitwarden](https://bitwarden.com/). This is installed as an extension in our Chrome profile. To save a new login, do the following:

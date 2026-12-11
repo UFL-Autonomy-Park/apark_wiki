@@ -50,11 +50,12 @@ nav:
   - Start Here:
       - start-here/index.md
       - Overview: start-here/index.md
-      - Contacts: start-here/contacts.md
-      - Safety: start-here/safety.md
-      - Report an Incident: start-here/report-an-incident.md
-      - Lab Rules: start-here/lab-rules.md
-      - Lab Spaces and Dimensions: start-here/lab-spaces-and-dimensions.md
+      - Essentials:
+          - Contacts: start-here/essentials/contacts.md
+          - Safety: start-here/essentials/safety.md
+          - Report an Incident: start-here/essentials/report-an-incident.md
+          - Lab Rules: start-here/essentials/lab-rules.md
+          - Lab Spaces, Dimensions, and Coordinate Systems: start-here/essentials/lab-spaces-dimensions-and-coordinate-systems.md
       - Access:
           - Lab Access: start-here/access/lab-access.md
           - GitHub Access: start-here/access/github-access.md

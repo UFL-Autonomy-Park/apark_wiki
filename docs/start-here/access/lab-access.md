@@ -10,7 +10,7 @@ glance: >-
 !!! danger "Complete the Safety Training First"
     All access requests will be **DENIED** if you do not first read the Lab Rules, watch the safety video, and pass the quiz.
 
-[Go to Safety](../safety.md){ .md-button }
+[Go to Safety](../essentials/safety.md){ .md-button }
 
 ## When Will I Get Access?
 

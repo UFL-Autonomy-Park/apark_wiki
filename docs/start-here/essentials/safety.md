@@ -56,4 +56,4 @@ To take either training:
 
 [UF MyTraining](https://mytraining.hr.ufl.edu/){ .md-button }
 
-Then request access: [Lab Access](access/lab-access.md).
+Then request access: [Lab Access](../access/lab-access.md).

@@ -92,7 +92,7 @@ In the pop-up window, set:
 - **Device:** Orin Nano Dev Kit
 - **OEM Config:** Pre-Config
 - **User Name:** autonomypark
-- **Password:** the lab managers on [Contacts](../start-here/contacts.md) can give it to you
+- **Password:** the lab managers on [Contacts](../start-here/essentials/contacts.md) can give it to you
 - **Storage Device:** NVMe
 
 ### Flash

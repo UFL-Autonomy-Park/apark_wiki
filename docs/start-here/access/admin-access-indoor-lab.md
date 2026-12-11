@@ -11,7 +11,7 @@ glance: >-
 Two of the Indoor Lab computers, `MAE-WD-DTG7FZ3` and `MAE-BPLKHL2`, are managed by UFIT. Admin access to them is requested with a UF Engineering IT ticket. See [IP Reservations](../../networking/ip-reservations.md) for the computers.
 
 !!! warning "Talk to Dr. Kamalapurkar First"
-    All these requests go through Rushikesh Kamalapurkar, because the computers' tags belong to his lab. Make sure you have spoken to him before you submit the ticket. See [Contacts](../contacts.md).
+    All these requests go through Rushikesh Kamalapurkar, because the computers' tags belong to his lab. Make sure you have spoken to him before you submit the ticket. See [Contacts](../essentials/contacts.md).
 
 ## Steps
 

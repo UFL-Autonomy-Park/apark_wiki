@@ -7,7 +7,7 @@ from pathlib import Path
 SMALL = {"a", "an", "the", "and", "or", "but", "nor", "of", "in", "on", "to", "for", "with", "at", "by", "from", "as", "vs.", "into", "onto"}
 REQUIRED = ["title", "author", "updated", "glance", "applies_to"]
 NUMBERED_OK = set()
-CERTIFIED = {"index", "contacts", "safety", "lab-spaces-and-dimensions", "computing-hardware", "admin-access-indoor-lab", "edit-the-wiki", "file-backup-server"}
+CERTIFIED = {"index", "contacts", "safety", "lab-spaces-dimensions-and-coordinate-systems", "computing-hardware", "admin-access-indoor-lab", "edit-the-wiki", "file-backup-server"}
 
 
 def title_case_problems(text):

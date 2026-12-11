@@ -69,7 +69,7 @@ Host ${ROBOT_ALIAS}_me
 EOF
 ```
 
-The robots' IP addresses are on [IP Reservations](../networking/ip-reservations.md). For the username, see [Contacts](../start-here/contacts.md).
+The robots' IP addresses are on [IP Reservations](../networking/ip-reservations.md). For the username, see [Contacts](../start-here/essentials/contacts.md).
 
 ## Make Sure Password Login Works (Robot)
 

@@ -10,7 +10,7 @@ glance: >-
 
 Some of the repositories in the [UFL-Autonomy-Park](https://github.com/UFL-Autonomy-Park/) GitHub organization are private. To see them, email one of the people listed on the Contacts page. They will add you to the organization.
 
-[Contacts](../contacts.md){ .md-button }
+[Contacts](../essentials/contacts.md){ .md-button }
 
 Once you have access, read how we use GitHub before you push code.
 

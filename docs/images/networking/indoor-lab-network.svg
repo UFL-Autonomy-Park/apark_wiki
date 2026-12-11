@@ -42,7 +42,7 @@
     </symbol>
   </defs>
 
-  <!-- Room: same outline as the Indoor Lab plan on Lab Spaces and Dimensions (12 px per ft) -->
+  <!-- Room: same outline as the Indoor Lab plan on Lab Spaces, Dimensions, and Coordinate Systems (12 px per ft) -->
   <rect x="140" y="60" width="216" height="528" fill="#808080" fill-opacity="0.08"/>
   <path d="M356,96 V60 H140 V588 H356 V132" fill="none" stroke="#737373" stroke-width="2"/>
   <line x1="356" y1="132" x2="320" y2="132" stroke="#737373" stroke-width="3"/>
