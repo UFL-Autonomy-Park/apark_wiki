@@ -1,4 +1,6 @@
 site_name: Autonomy Park Wiki
+# Needed for the sitemap, which instant loading uses to tell which links are part of the site.
+site_url: https://www.autonomypark.org/
 theme:
   name: material
   favicon: images/index/favicon.ico
@@ -19,6 +21,10 @@ theme:
     - navigation.tabs
     - navigation.sections
     - navigation.indexes
+    - navigation.instant
+    - navigation.top
+    - search.highlight
+    - toc.follow
 extra:
   generator: false
 # Stylesheets are listed in hooks/css_version.py, which adds a content fingerprint.
