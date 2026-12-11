@@ -1,11 +1,11 @@
 ---
 title: What Is Safe to Upgrade
 author: Max Gardenswartz
-updated: 2026-11-06
+updated: 2026-12-10
 status: active
 applies_to: [apark, indoor-lab]
 glance: >-
-  Which software and firmware you can upgrade without breaking our code, and which need serious expertise. When in doubt, do not upgrade.
+  Which software and firmware you can upgrade without breaking our code, and which need serious expertise. Also why a ROS 2 upgrade is a months-long project. When in doubt, do not upgrade.
 ---
 
 **Safe** here means reasonably safe: nothing will break if you use the same code, and no documentation will need to change. Anything marked as needing testing must be tested on a single robot first.
@@ -22,10 +22,28 @@ glance: >-
 | Docker | ⚠️ Sometimes | Some upgrades (such as `apt` upgrades) are safe, others are not. Needs testing. |
 | PX4 | ❌ Not safe | Port the parameters by hand: see [Upgrading PX4 Firmware](../robots/quadcopters/homebrew/maintain/upgrading-px4-firmware.md). |
 | JetPack | ❌ Not safe | Needs a revised `homebrew_docker`. |
-| ROS 2 distribution | ❌ Never | |
+| ROS 2 distribution | ❌ Never | See [Upgrading ROS 2](#upgrading-ros-2). |
 | Ubuntu version | ❌ Never | See [Installation Help](installation-help.md#ubuntu). |
 | OptiTrack Motive | ❌ Cannot be upgraded | Our license, and so our access to updates, expired. If the license key is lost, or Motive stops working (for example after a forced Windows upgrade), replacing it is not safe: it would force a switch from VRPN to NatNet. |
 | Freefly Astro software | ⚠️ Sometimes | It depends on if Freefly updates the minor version of the underlying APX4. All updates tested thus far have not changed the PX4 version and have been fine. |
+
+## Upgrading ROS 2
+
+!!! danger "Do Not Take a ROS 2 Upgrade Lightly"
+    Updating ROS 2 requires upgrading every computer, every Docker container, and most of the robots. This will take months or over a year to do, test, and debug.
+
+ROS 2 is released in lockstep with Ubuntu LTS versions: each ROS 2 long-term release is built for one Ubuntu LTS release, so a new ROS 2 distribution means a new Ubuntu on the computers too. The list of distributions and their end-of-life dates is on the [ROS 2 releases page](https://docs.ros.org/en/rolling/Releases.html#list-of-distributions).
+
+### Where We Are
+
+ROS 2 Humble is scheduled to reach end of life in 2027. We will likely switch to the latest stable ROS 2 distribution after this. Since this requires massive effort, we will delay it as long as possible, though.
+
+!!! danger "Approval Needed"
+    Dr. Kamalapurkar owns all robots and thus approves major upgrades like these.
+
+### Finding What an Upgrade Touches
+
+[Software We Use](software-we-use.md) was made to help you check all of the many places whose compatibility with a ROS 2 upgrade must be checked, or reworked from scratch, before an upgrade.
 
 ## Planned Changes
 

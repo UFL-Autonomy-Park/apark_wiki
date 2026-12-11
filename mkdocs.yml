@@ -173,7 +173,6 @@ nav:
       - Ubuntu in VMware: software/ubuntu-in-vmware.md
       - Ubuntu in VirtualBox: software/ubuntu-in-virtualbox.md
       - What Is Safe to Upgrade: software/what-is-safe-to-upgrade.md
-      - Upgrading ROS 2: software/upgrading-ros-2.md
 
 validation:
   links:

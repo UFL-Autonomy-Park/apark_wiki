@@ -31,14 +31,6 @@ glance: >-
 
 <div class="pic-card" markdown>
 
-[![The ROS 2 logo: a grid of dots beside the words ROS 2.](../images/software/ros-2-logo.jpg){ .off-glb }](upgrading-ros-2.md)
-
-**Upgrading ROS 2**
-
-</div>
-
-<div class="pic-card" markdown>
-
 [![The Claude logo: an orange starburst.](../images/software/claude-logo.jpg){ .off-glb }](ai-for-debugging-jetsons.md)
 
 **AI for Debugging Jetsons**
