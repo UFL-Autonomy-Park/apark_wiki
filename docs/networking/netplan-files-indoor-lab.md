@@ -4,11 +4,13 @@ author: "Max Gardenswartz, Brandon Fallin"
 updated: 2026-12-10
 applies_to: [indoor-lab]
 glance: >-
-  The Indoor Lab network has no Internet, so every Ubuntu computer needs a special netplan file. This page records how they are set up.
+  The Indoor Lab network has no Internet, so every Ubuntu computer needs a special netplan file, set once for all its users. This page records how they are set up, and the super client step every user must still do.
 ---
 
 !!! note "Reference Only"
-    This page is for reference. Every Indoor Lab computer already has its netplan file, except the Windows motion-capture computer, which does not need one.
+    The netplan part of this page is for reference. A netplan file is set once per computer and covers all its users. Every Indoor Lab computer already has its netplan file, except the Windows motion-capture computer, which does not need one.
+
+    The super client step is not for reference: every user must still do it. See [Route DDS Traffic Through Robot Network](#route-dds-traffic-through-robot-network).
 
 Everything on this page runs on a Linux computer.
 
