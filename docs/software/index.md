@@ -15,7 +15,7 @@ glance: >-
 
 <div class="pic-card" markdown>
 
-[![The simulated Autonomy Park in Gazebo: the netted flight area, its poles, and trees on a flat field.](../images/software/autonomy-park-sitl-square.jpg){ .off-glb }](both-labs/autonomy-park-sitl.md)
+[![The simulated Autonomy Park in Gazebo: the netted flight area, its poles, and trees on a flat field.](../images/software/autonomy-park-sitl-square.jpg){ .off-glb .pic-fill }](both-labs/autonomy-park-sitl.md)
 
 **Autonomy Park SITL**
 
