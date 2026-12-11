@@ -1,5 +1,6 @@
 """Mechanical style checks from meta/DESIGN.md. Usage: uv run python tools/lint_pages.py [--summary]"""
 import re
+import struct
 import sys
 from pathlib import Path
 
@@ -24,6 +25,35 @@ def title_case_problems(text):
         if i == 0 or w.lower() not in SMALL:
             bad.append(w)
     return bad
+
+
+FIRST_PERSON = re.compile(r"\b(I|I'm|I've|I'd|I'll|me|my|mine|myself)\b")
+HDR_TRANSFERS = {16: "PQ (HDR10)", 18: "HLG"}
+
+
+def first_person(body):
+    """First-person singular in prose. Skips code, blockquotes (quoted prompts), the reader's own
+    questions (headings ending in '?', '**Q:' lines) and bold UI labels."""
+    found = []
+    body = re.sub(r"```.*?```", "", body, flags=re.S)
+    for line in body.split("\n"):
+        s = line.strip()
+        if s.startswith(">") or s.startswith("**Q:") or (s.startswith("#") and s.endswith("?")):
+            continue
+        t = re.sub(r"`[^`]*`|\*\*[^*]*\*\*|<[^>]+>|\]\([^)]*\)|I/O", "", line)
+        found += [m.group() for m in FIRST_PERSON.finditer(t)]
+    return found
+
+
+def mp4_transfer(path):
+    """The transfer characteristic in an MP4's first nclx colr box, or None if it has none."""
+    data = path.read_bytes()
+    if data.startswith(b"version https://git-lfs"):
+        return None
+    i = data.find(b"colrnclx")
+    if i < 0:
+        return None
+    return struct.unpack(">HHH", data[i + 8:i + 14])[1]
 
 
 def check(path):
@@ -65,6 +95,9 @@ def check(path):
     for t in re.findall(r"^\|.*(?:Updated|Date).*\|\s*$", body, re.M):
         if "Last Updated" not in t and "Updated" in t:
             out.append(f"tracking table column should be 'Last Updated': {t[:60]}")
+    fp = first_person(body)
+    if fp:
+        out.append(f"first person ({', '.join(sorted(set(fp)))}): write in the third person (Max did this)")
     for bad in ("Mocap Lab", "Outdoor Lab", "Husky A200 UGV", "Clearpath Jackal"):
         if bad in body:
             out.append(f"non-canonical name: {bad}")
@@ -87,6 +120,14 @@ def main():
                 print(p)
                 for x in problems:
                     print("   -", x)
+    for v in sorted(Path("docs").rglob("*.mp4")):
+        trc = mp4_transfer(v)
+        if trc in HDR_TRANSFERS:
+            total += 1
+            print(v)
+            print(f"   - HDR video ({HDR_TRANSFERS[trc]}): convert it to SDR (see DESIGN, Media)")
+        elif trc is None and v.read_bytes().startswith(b"version https://git-lfs"):
+            print(f"{v}\n   - (not checked for HDR: Git LFS file not pulled)")
     print(f"{total} problems")
 
 

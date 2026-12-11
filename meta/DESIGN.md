@@ -165,6 +165,7 @@ A missing fact is written as **<em class="unknown">Unknown</em>**, in red italic
 - `.webp` is not used anywhere. `.png` stays out of Git LFS, so keep each one small (a `.png` over 1 MB should be a `.jpg`, or reduced).
 - When you turn a transparent `.png` into a `.jpg`, put it on a white background first. A plain conversion can turn the transparent areas black, which browsers show when they draw the picture smaller.
 - Convert video with `ffmpeg -i in.mov -an -vf scale=1280:-2 -c:v libx264 -crf 28 -pix_fmt yuv420p -movflags +faststart out.mp4`.
+- **No HDR video.** Phones (iPhones by default) record HDR (HLG or PQ, BT.2020 colour). On an HDR screen the browser plays it far brighter than the page around it, so the rest of the screen looks dark. The command above keeps the HDR tags, so convert an HDR clip to SDR with `ffmpeg -i in.mov -an -vf "scale=1280:-2,colorspace=all=bt709:iall=bt2020:itrc=bt2020-10:irange=tv:range=tv:format=yuv420p" -c:v libx264 -crf 28 -pix_fmt yuv420p -color_primaries bt709 -color_trc bt709 -colorspace bt709 -movflags +faststart out.mp4`. `tools/lint_pages.py` flags any HDR `.mp4` in `docs/`.
 - Embed a clip that should play by itself like this: `<video src="..." autoplay loop muted playsinline controls width="100%"></video>`. In raw HTML the path is relative to the built page, not to the `.md` file, so check it in the built site.
 - Put the date in a clip's caption.
 
@@ -260,6 +261,8 @@ Robot instructions can break equipment or hurt people. Therefore:
 **Never write "ask the admin" (or "ask someone").** Name the people and link the [Contacts](../docs/start-here/contacts.md) page. If a person is not on that page, they are not the answer. Pages that depend on a person (for example a password holder) link to Contacts too, so a staffing change is fixed in one place.
 
 Second person, imperative, plain. Prefer "Do X" to "You should consider X". State consequences. Admit uncertainty: "Status unknown as of 2026-10-21."
+
+**Narrate in the third person, never the first person singular.** Instructions address the reader ("Connect the lidar"). History and findings name the person: "Max flew Homebrew 05", not "I flew Homebrew 05"; "not verified", not "not verified by me". If it is not known who did something, use the passive voice ("a newer version was installed") rather than guess a name. Exceptions: the reader's own questions (FAQ headings, "Q:" lines), quoted prompts or messages in blockquotes, and UI labels. `tools/lint_pages.py` flags *I*, *me*, *my* and similar words everywhere else.
 
 ## Repository Conventions
 
