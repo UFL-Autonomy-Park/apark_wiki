@@ -49,11 +49,12 @@ Homebrews 03 and 06 gave more clues on 2026-02-06. Neither climbed when flown ov
 
 On 2026-01-31, Homebrew 05 crashed during a manual flight in Position mode. It drifted massively without any command and moved in a random "toilet bowling" pattern. This is a different crash from the flip at takeoff the day before, after which Max got the drone flying again.
 
-Any of three problems, or a mix of them, could have caused this crash:
+Any of four problems, or a mix of them, could have caused this crash:
 
 * The lidar and optical flow were turned off, as on every Homebrew at the time (see [Enabling the Lidar and Optical Flow](#enabling-the-lidar-and-optical-flow)).
 * Its lidar was wired with the custom connector, as on about half of the Homebrews (see [What Caused the Flicker](#what-caused-the-flicker)).
 * One of its accelerometers may already have been clipped, perhaps from the flip the day before. This problem is specific to Homebrew 05 (see [Case Study: Homebrew 05 Hard Fault and Clipped Accelerometer](homebrew-05-hard-fault-and-clipped-accelerometer.md)).
+* Loose frame screws, which caused at least one other toilet-bowling crash in the same school year (see the warning below).
 
 <figure markdown="span">
   <video src="../../../../../videos/homebrew-05-crash-2026-01-31.mp4" autoplay loop muted playsinline controls width="100%"></video>
