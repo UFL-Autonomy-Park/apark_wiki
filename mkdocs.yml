@@ -91,6 +91,7 @@ nav:
                   - Example Parameters for PX4 Main: robots/quadcopters/homebrew/case-studies/example-parameters-for-px4-main.md
                   - "Case Study: MAVROS Link Saturation": robots/quadcopters/homebrew/case-studies/mavros-link-saturation.md
                   - "Case Study: Position Mode Instability and Lidar Wiring": robots/quadcopters/homebrew/case-studies/position-mode-instability-and-lidar-wiring.md
+                  - "Case Study: Homebrew 05 Hard Fault and Clipped Accelerometer": robots/quadcopters/homebrew/case-studies/homebrew-05-hard-fault-and-clipped-accelerometer.md
           - Freefly Astro:
               - Overview: robots/quadcopters/freefly/astro/overview.md
               - Known Issues: robots/quadcopters/freefly/astro/known-issues.md

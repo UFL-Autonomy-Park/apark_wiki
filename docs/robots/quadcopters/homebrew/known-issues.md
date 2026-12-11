@@ -35,7 +35,7 @@ There are 21 Homebrews. There is no Homebrew 01.
 | Homebrew 02 | 1.16.2 | ❌ | ❌ | Wired incorrectly; probably burned out | Bad | Has not crashed | Yes | Yes | The flight controller has USB issues, and XRCE topics run slow (94 Hz). The reason is unknown. | 2026-11-06 |
 | Homebrew 03 | 1.16.2 | ✅ | ❌ | Wired incorrectly; probably burned out | None reported | Crashed before | Yes | Yes | Crashed into the net on 2026-10-09 ([why](case-studies/mavros-link-saturation.md)). | 2026-11-06 |
 | Homebrew 04 | 1.16.2 | ✅ | ❌ | Wired incorrectly; probably burned out | None reported | Crashed before | Yes | Yes |  | 2026-11-06 |
-| Homebrew 05 | 1.16.2 | ❌ | ❌ | Wired correctly | Bad | Crashed before | Yes | Yes | Retired: one of the three accelerometers in its flight controller is permanently clipped upward ([details](case-studies/position-mode-instability-and-lidar-wiring.md#the-clipped-accelerometer-on-homebrew-05)). A hard fault of unknown cause on 2026-01-30 broke the GPS antenna. | 2026-12-10 |
+| Homebrew 05 | 1.16.2 | ❌ | ❌ | Wired correctly | Bad | Crashed before | Yes | Yes | Retired on 2026-12-10: one of the three accelerometers in its flight controller is permanently clipped upward. It needs a new Cube; nothing else is known to be wrong ([why](case-studies/homebrew-05-hard-fault-and-clipped-accelerometer.md)). | 2026-12-10 |
 | Homebrew 06 | 1.16.2 | ✅ | ❌ | Wired incorrectly | None reported | Has not crashed | Yes | Yes |  | 2026-11-06 |
 | Homebrew 07 | 1.16.2 | ✅ | ❌ | Wired incorrectly | None reported | Has not crashed | Yes | Yes |  | 2026-11-06 |
 | Homebrew 08 | 1.16.2 | ✅ | ✅ | Wired correctly | None reported | Crashed before | Yes | Yes |  | 2026-11-06 |

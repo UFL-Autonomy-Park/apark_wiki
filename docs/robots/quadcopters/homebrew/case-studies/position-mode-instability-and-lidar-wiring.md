@@ -16,8 +16,8 @@ glance: >-
 ## The Short Version
 
 * Position mode instability went away after the lidar and optical flow were turned on in PX4, on 2026-05-01.
-* Separately, the lidar on half of the Homebrews was wired with a custom connector. This made the distance reading flicker, may have disturbed PX4's position estimate, and slowly burns out the lidar and other CAN sensors. Wiring the lidar with its included cable on I2C 2 stopped the flicker.
-* Since 2026-10, the Homebrews fly with RTK corrections, and with RTK they hold position without the lidar or optical flow.
+* Separately, the lidar on about half of the Homebrews was wired with a custom connector. This made the distance reading flicker, may have disturbed PX4's position estimate, and slowly burns out the lidar and other CAN sensors. Wiring the lidar with its included cable on I2C 2 stopped the flicker.
+* Since 2026-10, the Homebrews fly with RTK corrections, and with RTK they hold position without the lidar or optical flow. Leave them on anyway unless you have a reason not to (see [Lidar and Optical Flow with RTK](#lidar-and-optical-flow-with-rtk)).
 * Whether these were two problems or one problem all along is unknown (see [One Problem or Two?](#one-problem-or-two)).
 
 ## The Pattern
@@ -47,7 +47,13 @@ Homebrews 03 and 06 gave more clues on 2026-02-06. Neither climbed when flown ov
 
 ## The Homebrew 05 Crash
 
-On 2026-01-31, Homebrew 05 crashed during a manual flight in Position mode. It drifted massively without any command and moved in a random "toilet bowling" pattern. Max attributes this crash mostly to the lidar problems described below.
+On 2026-01-31, Homebrew 05 crashed during a manual flight in Position mode. It drifted massively without any command and moved in a random "toilet bowling" pattern. This is a different crash from the front flip the day before, after which Max got the drone flying again.
+
+Any of three problems, or a mix of them, could have caused this crash:
+
+* The lidar and optical flow were turned off, as on every Homebrew at the time (see [Enabling the Lidar and Optical Flow](#enabling-the-lidar-and-optical-flow)).
+* Its lidar was wired with the custom connector, as on about half of the Homebrews (see [What Caused the Flicker](#what-caused-the-flicker)).
+* One of its accelerometers may already have been clipped, perhaps since the hard fault the day before. This problem is specific to Homebrew 05 (see [Case Study: Homebrew 05 Hard Fault and Clipped Accelerometer](homebrew-05-hard-fault-and-clipped-accelerometer.md)).
 
 <figure markdown="span">
   <video src="../../../../../videos/homebrew-05-crash-2026-01-31.mp4" autoplay loop muted playsinline controls width="100%"></video>
@@ -78,14 +84,26 @@ The two photos below show the same area of a Homebrew. The circled parts are the
 
 ## What Caused the Flicker
 
-The cause came to light after the [Homebrew 03 crash into the net](mavros-link-saturation.md) on 2026-10-09. That crash had nothing to do with the lidar, but the PX4 logs showed that Homebrew 03's lidar and optical flow had stopped working after the drone sat unused for two days: both worked on its successful flight on 2026-10-07 and had failed before the crash. Investigating that led to the wiring.
+Max suspected the custom connector long before he could confirm it. The confirmation came after the [Homebrew 03 crash into the net](mavros-link-saturation.md) on 2026-10-09. That crash had nothing to do with the lidar, but the PX4 logs showed that Homebrew 03's lidar and optical flow had stopped working after the drone sat unused for two days: both worked on its successful flight on 2026-10-07 and had failed before the crash.
 
-* **The connector.** During the build, the lidar cable on half of the Homebrews was cut and re-terminated to fit the CAN extender (or sometimes I2C), instead of using the cable included in the lidar's box. The [status table](../known-issues.md#status-of-each-homebrew) shows which Homebrews.
+* **The connector.** Mingyuan (Damian) Gao built the Homebrews. On Brandon Fallin's recommendation, the lidar cable was cut and re-terminated to fit the CAN extender (or sometimes I2C), instead of using the cable included in the lidar's box. Partway through the build, Max suspected this wiring and asked Mingyuan to override that recommendation and use the included cable. That is why about half of the fleet has good lidar wiring and half has the custom connector. The [status table](../known-issues.md#status-of-each-homebrew) shows which Homebrews.
 * **Two distance sensors.** The optical flow sensor has its own distance sensor, which Max did not know about. When the battery was connected, the optical flow sensor could publish over CAN, and because of the lidar's wiring the two readings clashed. The 0 was one sensor's reading muting the other; which one muted which is *Unknown*{ .unknown }, and it may have varied.
-* **Why simple tests did not show it.** The two sensors sit very close together on the drone, so lifting the drone or moving a finger under it changes both readings at once. PX4 also switches to another distance sensor if the current one's data is stale or invalid for more than 1.0 second, and a lidar that burned out simply disappeared, leaving the other sensor.
+* **Why simple tests did not show it.** The two sensors sit very close together on the drone, so lifting the drone or moving a finger under it changes both readings at once.
+* **Which sensor PX4 used.** This was effectively a coin toss. See [How PX4 Picks a Distance Sensor](#how-px4-picks-a-distance-sensor).
 * **The fix.** Max rewired Homebrew 05's lidar with its included cable on I2C 2, not the CAN extender. The flicker was completely gone. This was tested on Homebrew 05 only.
 
-Afterward, `UAVCAN_SUB_RNG` was set to 0 in the [Parameters](../parameters.md) template, so the optical flow sensor's distance reading can never be used by mistake. Its range is short (*Unknown*{ .unknown } exactly), and the lidar, an LW20/c, is the sensor that was meant to be used all along.
+Afterward, `UAVCAN_SUB_RNG` was set to 0 in the [Parameters](../parameters.md) template, so the optical flow sensor's distance reading is not published as a distance sensor. Its range is only about 2 m (according to [CubePilot's Here Flow documentation](https://docs.cubepilot.org/flow-senor/here-flow)), and the lidar, an LW20/c, is the sensor that was meant to be used all along.
+
+## How PX4 Picks a Distance Sensor
+
+This is how EKF2 chooses, according to the PX4 1.16.2 source (`EKF2::UpdateRangeSample` in `EKF2.cpp`):
+
+* EKF2 fuses only one distance sensor at a time. It does not switch to whichever sensor has the freshest data.
+* On boot, it takes the lowest-numbered uORB `distance_sensor` instance that faces down and has published in the last 100 ms. There is no ranking by quality or range.
+* It keeps that sensor and ignores the others until the chosen one has gone 1 s without new data. Then it chooses again the same way, so it can pick the sensor that just dropped out if that one comes back first in instance order.
+* If no distance sensor sample has been fused for more than 1 s, EKF2 falls back to the distance in the optical flow message (`vehicle_optical_flow.distance_m`), if it has one (`EKF2::UpdateFlowSample`).
+
+Which sensor gets the lowest instance number, and which one publishes first, can differ from boot to boot and from drone to drone. In practice the choice was not deterministic. Max thinks this explains much of the confusion, and why the same problem looked different on different Homebrews and different boots.
 
 ## Burned-Out Sensors
 
@@ -100,26 +118,24 @@ Unknown. Two explanations fit what was seen:
 * **One problem.** The miswired lidar caused both the flicker and the Position mode instability all along, by feeding the estimator bad or switching distance data.
 * **Two problems.** Turning on the sensors fixed the instability, and the flicker was a separate fault that never mattered much, or that RTK corrections later made irrelevant.
 
+Homebrew 05 adds a third possible cause for its own crashes: see [Case Study: Homebrew 05 Hard Fault and Clipped Accelerometer](homebrew-05-hard-fault-and-clipped-accelerometer.md).
+
 Some facts do not fit either neatly. Homebrew 07 flew perfectly before 2026-05-01 even though its lidar is wired incorrectly, and nobody knows why. Since 2026-10, Max has flown only a few Homebrews (at least 02, 03, 04, 05 and 08), all with RTK, and none of these problems has come back. Nobody has flown a correctly wired Homebrew without RTK to separate the two causes, and Max does not plan to test the miswired ones.
-
-## The Clipped Accelerometer on Homebrew 05
-
-Homebrew 05 has one more, unrelated fault. During the 2025-2026 school year it had a hard fault, and the cause was never found. One of the three accelerometers in its CubePilot Blue flight controller is now permanently clipped in the upward direction; whether this caused the hard fault or resulted from it is unknown.
-
-Max found the clipping in the drone's PX4 log. It also shows up in two other ways:
-
-* PX4 reports accelerometer errors on some boots but not others, because the two good accelerometers usually outvote the bad one.
-* Accelerometer calibration in QGC (holding the drone in six poses) always fails with a general error on the upside-down pose, in whatever order the poses are done.
-
-Homebrew 05 is retired. Nothing else is known to be wrong with it. Its carrier board is likely fine, so replacing the Cube should make it flyable again.
 
 ## Lessons
 
 * A Homebrew that is perfect in Stabilized mode can still be bad in Position mode. Stabilized mode is for experienced pilots, but it is a good debugging tool.
 * Without RTK, GPS alone is not enough for stable flight on the Homebrews. It is enough on the Freefly Astros, presumably because of their company-backed design and more expensive sensors.
-* With RTK, the lidar and optical flow are not required, and they even make PX4's setpoint tracking and position hold very slightly worse. Max recommends keeping them off. Your offboard code must then land if the RTK fix drops below 6 (full fix), because there is no other fallback. If flying manually, watch QGC for RTK faults. Falling back from 6 (fixed) to 5 (float) is **not expected except after a crash**.
 * Know every sensor on the drone. The flicker stayed unexplained for months because nobody knew there were two distance sensors.
 * Intermittent faults (perfect every fourth flight) are hard to debug. Save the log of every flight.
+
+## Lidar and Optical Flow with RTK
+
+With RTK, the lidar and optical flow are not required to hold position. Leave them on anyway: that is the [Parameters](../parameters.md) template, and it gives the estimator a fallback if RTK drops out.
+
+Flying is slightly smoother with them off. With them on, `EKF2_RNG_CTRL` is 1 (conditional range aiding, which PX4 recommends) rather than 2, so the estimator keeps switching between using and not using the lidar for height as the drone crosses `EKF2_RNG_A_VMAX` (horizontal speed) or `EKF2_RNG_A_HMAX` (height above ground). The height limit is rarely reached, but it can be: the net is 8 m above the ground. These transitions are not bad, but they hurt the repeatability of experiments. Max turns the lidar and optical flow off for his comparative controls experiments for that reason.
+
+If you turn them off, there is no fallback. Without RTK, the remaining sensors are not enough for stable flight and a good position hold. Your offboard code must land if the RTK fix drops below 6 (fixed). [aero_common](https://github.com/UFL-Autonomy-Park/aero_common) has a library of safety checks that includes this one; use it in any offboard code. If flying manually, watch QGC for RTK faults. Falling back from 6 (fixed) to 5 (float) is **not expected except after a crash**.
 
 ## What to Do
 
@@ -131,4 +147,5 @@ Homebrew 05 is retired. Nothing else is known to be wrong with it. Its carrier b
 
 * [Known Issues](../known-issues.md#status-of-each-homebrew)
 * [Case Study: MAVROS Link Saturation](mavros-link-saturation.md): the Homebrew 03 crash that revealed the lidar wiring problem.
+* [Case Study: Homebrew 05 Hard Fault and Clipped Accelerometer](homebrew-05-hard-fault-and-clipped-accelerometer.md)
 * [Parameters](../parameters.md)
