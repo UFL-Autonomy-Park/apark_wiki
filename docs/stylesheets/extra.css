@@ -193,3 +193,9 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Diagrams (SVG) are drawn for a white page: keep them on white in dark mode. */
+[data-md-color-scheme="slate"] .md-typeset img[src$=".svg"] {
+  background: #fff;
+  border-radius: 0.2rem;
+}
