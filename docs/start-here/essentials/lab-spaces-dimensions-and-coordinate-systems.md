@@ -64,5 +64,5 @@ The origin of the mocap system was calibrated so that, the space is divided arou
 *Plan view, drawn to scale from the table above. West is on the left because north is at the top.*
 
 !!! note "These axes are not ENU"
-    The axes do not follow a convention like ENU. They are simply how OptiTrack Motive, the mocap software, sets them up. See [Mocap Calibration (Indoor Lab)](../../hardware/mocap-calibration-indoor-lab.md) for how the origin and axes are set.
+    The axes do not follow a convention like ENU. They are simply how OptiTrack Motive, the mocap software, sets them up. See [Mocap Calibration (Indoor Lab)](../../hardware/indoor-lab/mocap-calibration-indoor-lab.md) for how the origin and axes are set.
 

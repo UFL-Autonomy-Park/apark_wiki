@@ -16,7 +16,7 @@ New to flying? Practice in a simulator first.
 
 --8<-- "rtk-first.md"
 
-[RTK Setup](../../../hardware/rtk-setup.md){ .md-button }
+[RTK Setup](../../../hardware/autonomy-park/rtk-setup.md){ .md-button }
 
 --8<-- "good-fix-quadcopter.md"
 
@@ -87,4 +87,4 @@ With the sticks centered, a Homebrew in Position Mode holds its position and alt
 * **With RTK:** unbounded drift, or drift of more than 0.5 to 1 m vertically or horizontally, is not normal.
 * **Without RTK:** expect to hold within about 1.5 m vertically and 1 m horizontally, and no worse.
 
-If the quadcopter drifts more than this, land and check the fix: see [RTK Setup](../../../hardware/rtk-setup.md#knowing-the-fix-is-good).
+If the quadcopter drifts more than this, land and check the fix: see [RTK Setup](../../../hardware/autonomy-park/rtk-setup.md#knowing-the-fix-is-good).

@@ -9,7 +9,7 @@ glance: >-
   What the Jetsons are, how to use one that is already set up, and how to flash a new Jetson Orin Nano with JetPack 6.0 rev 2. The full count and labels are still to be done.
 ---
 
-A Jetson lets a robot run high-compute autonomous programs on board, instead of relying only on its low-power computer for low-level control (for example, a flight controller). Each Jetson is a full computer that runs Ubuntu. The Ubuntu release cannot be upgraded the normal way, because it is bundled in a JetPack version. We currently use JetPack 6.0 rev 2 (see [Software We Use](../software/software-we-use.md)).
+A Jetson lets a robot run high-compute autonomous programs on board, instead of relying only on its low-power computer for low-level control (for example, a flight controller). Each Jetson is a full computer that runs Ubuntu. The Ubuntu release cannot be upgraded the normal way, because it is bundled in a JetPack version. We currently use JetPack 6.0 rev 2 (see [Software We Use](../../software/software-we-use.md)).
 
 !!! note "No Wheels for Python JAX"
     The Jetsons do not have prebuilt wheels for Python's `jax` library.
@@ -22,11 +22,11 @@ A Jetson lets a robot run high-compute autonomous programs on board, instead of 
 
 ## Use a Jetson That Is Already Set Up
 
-Most Jetsons are already flashed. To use one, connect it to Ethernet and SSH in, finding its IP address on the Client Devices page of the UniFi gateway. Or connect a keyboard, mouse, and monitor. The Jetsons' IP addresses are on [IP Reservations](../networking/ip-reservations.md).
+Most Jetsons are already flashed. To use one, connect it to Ethernet and SSH in, finding its IP address on the Client Devices page of the UniFi gateway. Or connect a keyboard, mouse, and monitor. The Jetsons' IP addresses are on [IP Reservations](../../networking/both-labs/ip-reservations.md).
 
-A Jetson in the Indoor Lab needs Ethernet with Internet access, or its Wi-Fi changed, to download anything: the Indoor Lab network has no Internet. See [Netplan Files (Indoor Lab)](../networking/netplan-files-indoor-lab.md).
+A Jetson in the Indoor Lab needs Ethernet with Internet access, or its Wi-Fi changed, to download anything: the Indoor Lab network has no Internet. See [Netplan Files (Indoor Lab)](../../networking/indoor-lab/netplan-files-indoor-lab.md).
 
-To pull logs and speed up debugging on a Jetson with an AI agent, see [AI for Debugging Jetsons](../software/ai-for-debugging-jetsons.md).
+To pull logs and speed up debugging on a Jetson with an AI agent, see [AI for Debugging Jetsons](../../software/ai-for-debugging-jetsons.md).
 
 For a reference video on booting a Jetson from an SSD instead of an SD card, see [this video](https://www.youtube.com/watch?v=q4fGac-nrTI).
 
@@ -92,7 +92,7 @@ In the pop-up window, set:
 - **Device:** Orin Nano Dev Kit
 - **OEM Config:** Pre-Config
 - **User Name:** autonomypark
-- **Password:** the lab managers on [Contacts](../start-here/essentials/contacts.md) can give it to you
+- **Password:** the lab managers on [Contacts](../../start-here/essentials/contacts.md) can give it to you
 - **Storage Device:** NVMe
 
 ### Flash
@@ -122,7 +122,7 @@ The Jetson is now ready for commissioning. To log in, connect it to a display an
 
 #### Set the IP Before the Hostname
 
-Jetsons are finicky. Set the Jetson's IP address **before** you change its hostname. At the Autonomy Park, see [Reserving a Static IP Address](../networking/ip-reservations.md#reserving-a-static-ip-address).
+Jetsons are finicky. Set the Jetson's IP address **before** you change its hostname. At the Autonomy Park, see [Reserving a Static IP Address](../../networking/both-labs/ip-reservations.md#reserving-a-static-ip-address).
 
 #### The apt Sources Are Messed Up
 

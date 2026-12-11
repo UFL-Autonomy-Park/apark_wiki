@@ -44,11 +44,11 @@ hide:
 
     [Homebrew](robots/quadcopters/homebrew/overview.md), [Freefly Astro](robots/quadcopters/freefly/astro/overview.md), [Parrot Bebop 2](robots/quadcopters/parrot-bebop-2/overview.md), [Clearpath Husky A200](robots/ground-robots/clearpath/husky-a200.md), [Clearpath Jackal UGV](robots/ground-robots/clearpath/jackal-ugv.md), [Unitree Go1](robots/ground-robots/unitree/go1.md), and [Unitree B1](robots/ground-robots/unitree/b1.md).
 
-- **[Hardware](hardware/computing-hardware.md)**
+- **[Hardware](hardware/autonomy-park/computing-hardware.md)**
 
     Computers, Jetsons, controllers, RTK, and more.
 
-- **[Networking](networking/networking-equipment.md)**
+- **[Networking](networking/both-labs/networking-equipment.md)**
 
     Network gear, time sync, VPN, and the file backup server.
 
@@ -56,7 +56,7 @@ hide:
 
     What we install, and how.
 
-- **[Edit the Wiki](start-here/edit-the-wiki.md)**
+- **[Edit the Wiki](start-here/more/edit-the-wiki.md)**
 
     If you change a robot, document it here.
 

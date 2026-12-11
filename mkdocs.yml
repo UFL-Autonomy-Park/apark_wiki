@@ -53,7 +53,6 @@ nav:
       - Essentials:
           - Contacts: start-here/essentials/contacts.md
           - Safety: start-here/essentials/safety.md
-          - Report an Incident: start-here/essentials/report-an-incident.md
           - Lab Rules: start-here/essentials/lab-rules.md
           - Lab Spaces, Dimensions, and Coordinate Systems: start-here/essentials/lab-spaces-dimensions-and-coordinate-systems.md
       - Access:
@@ -61,9 +60,11 @@ nav:
           - GitHub Access: start-here/access/github-access.md
           - Admin Access (Indoor Lab): start-here/access/admin-access-indoor-lab.md
           - Passwords: start-here/access/passwords.md
-      - Schedule a Time: start-here/schedule-a-time.md
-      - Edit the Wiki: start-here/edit-the-wiki.md
-      - FAQ: start-here/faq.md
+          - Schedule a Time: start-here/access/schedule-a-time.md
+      - More:
+          - Report an Incident: start-here/more/report-an-incident.md
+          - Edit the Wiki: start-here/more/edit-the-wiki.md
+          - FAQ: start-here/more/faq.md
   - Robots:
       - robots/index.md
       - Overview: robots/index.md
@@ -127,27 +128,33 @@ nav:
   - Hardware:
       - hardware/index.md
       - Overview: hardware/index.md
-      - RTK Setup: hardware/rtk-setup.md
-      - Jetsons: hardware/jetsons.md
-      - Computing Hardware: hardware/computing-hardware.md
-      - Radio and RC Setup Guide: hardware/radio-and-rc-setup-guide.md
-      - Wireless Controllers: hardware/wireless-controllers.md
-      - Mocap Calibration (Indoor Lab): hardware/mocap-calibration-indoor-lab.md
-      - Security Cameras: hardware/security-cameras.md
-      - Weather Station: hardware/weather-station.md
-      - Unitree Harness: hardware/unitree-harness.md
-      - Miscellaneous Equipment: hardware/miscellaneous-equipment.md
+      - Both Labs:
+          - Wireless Controllers: hardware/both-labs/wireless-controllers.md
+      - Indoor Lab:
+          - Mocap Calibration (Indoor Lab): hardware/indoor-lab/mocap-calibration-indoor-lab.md
+          - Unitree Harness: hardware/indoor-lab/unitree-harness.md
+      - Autonomy Park:
+          - RTK Setup: hardware/autonomy-park/rtk-setup.md
+          - Jetsons: hardware/autonomy-park/jetsons.md
+          - Computing Hardware: hardware/autonomy-park/computing-hardware.md
+          - Radio and RC Setup Guide: hardware/autonomy-park/radio-and-rc-setup-guide.md
+          - Security Cameras: hardware/autonomy-park/security-cameras.md
+          - Weather Station: hardware/autonomy-park/weather-station.md
+          - Miscellaneous Equipment: hardware/autonomy-park/miscellaneous-equipment.md
   - Networking:
       - networking/index.md
       - Overview: networking/index.md
-      - Networking Equipment: networking/networking-equipment.md
-      - IP Reservations: networking/ip-reservations.md
-      - ZeroTier VPN Install: networking/zerotier-vpn-install.md
-      - File Backup Server: networking/file-backup-server.md
-      - Home Assistant: networking/home-assistant.md
-      - Netplan Files (Indoor Lab): networking/netplan-files-indoor-lab.md
-      - NTRIP Caster for RTK on Quadcopters: networking/ntrip-caster-for-rtk-on-quadcopters.md
-      - Chrony Time Sync: networking/chrony-time-sync.md
+      - Both Labs:
+          - Networking Equipment: networking/both-labs/networking-equipment.md
+          - IP Reservations: networking/both-labs/ip-reservations.md
+      - Indoor Lab:
+          - Netplan Files (Indoor Lab): networking/indoor-lab/netplan-files-indoor-lab.md
+      - Autonomy Park:
+          - ZeroTier VPN Install: networking/autonomy-park/zerotier-vpn-install.md
+          - File Backup Server: networking/autonomy-park/file-backup-server.md
+          - Home Assistant: networking/autonomy-park/home-assistant.md
+          - NTRIP Caster for RTK on Quadcopters: networking/autonomy-park/ntrip-caster-for-rtk-on-quadcopters.md
+          - Chrony Time Sync: networking/autonomy-park/chrony-time-sync.md
   - Software:
       - software/index.md
       - Overview: software/index.md

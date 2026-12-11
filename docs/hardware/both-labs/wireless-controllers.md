@@ -21,11 +21,11 @@ glance: >-
 
 The Xbox Wireless Controller on this page always means the third revision, which is different from the Xbox 360 Wireless controllers. The Autonomy Park used to have a third-revision Xbox Wireless Controller. We broke its USB-C port and it became useless (see below), so it was thrown away. The lab has no Xbox Wireless Controllers now.
 
-![A white PlayStation 5 DualSense wireless controller with black grips and a blue light bar, seen from the front.](../images/controllers/dualsense-wireless-controller.jpg){ width="40%" }
+![A white PlayStation 5 DualSense wireless controller with black grips and a blue light bar, seen from the front.](../../images/controllers/dualsense-wireless-controller.jpg){ width="40%" }
 
 *The PlayStation 5 DualSense Wireless Controller (stock image).*
 
-![A black Xbox Wireless Controller (third revision) seen from the front, with colored A, B, X, and Y buttons.](../images/controllers/xbox-wireless-controller.jpg){ width="40%" }
+![A black Xbox Wireless Controller (third revision) seen from the front, with colored A, B, X, and Y buttons.](../../images/controllers/xbox-wireless-controller.jpg){ width="40%" }
 
 *The Xbox Wireless Controller, third revision (stock image). The lab no longer has one.*
 

@@ -15,7 +15,7 @@ glance: >-
 
 *Left: the Go1, the small dog. Right: the B1, the large dog.*
 
-To test a low-level motor controller on the Go1 safely, use the [Unitree Harness](../../../hardware/unitree-harness.md).
+To test a low-level motor controller on the Go1 safely, use the [Unitree Harness](../../../hardware/indoor-lab/unitree-harness.md).
 
 Go1 is the smaller of the two quadrupeds available. It can be carried by a single person and has a runtime of about 10 minutes with all sensors enabled and high Jetson utilization.
 
@@ -46,7 +46,7 @@ We have three Go1s.
 
 ## Dog ROS2 Startup Instructions
 --8<-- "rtk-first.md"
-[RTK Setup](../../../hardware/rtk-setup.md){ .md-button }
+[RTK Setup](../../../hardware/autonomy-park/rtk-setup.md){ .md-button }
 
 1. Before turning the quadruped on, disconnect the backpack XT-30 connector from the quadruped (it pulls too much power and the go1 computer will not command the dog to initially stand up under the backpack load). Additionally, disconnect the LIDAR USB-Ethernet adapter from the Jetson. 
 2. Turn the quadruped on and wait 2-3 minutes until it stands up. Now plug the backpack back in and wait for the Jetson to boot up for 2-3 minutes before reconnecting the LIDAR USB-Ethernet adapter (it forces the jetson to go into netboot and fail to load the OS from internal EMMC).

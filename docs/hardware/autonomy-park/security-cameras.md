@@ -17,4 +17,4 @@ glance: >-
 * **Quality:** the video quality is poor.
 * **Getting files out:** pulling files directly onto a USB stick is nearly impossible.
 
-The other Autonomy Park addresses are on [IP Reservations](../networking/ip-reservations.md).
+The other Autonomy Park addresses are on [IP Reservations](../../networking/both-labs/ip-reservations.md).

@@ -7,7 +7,7 @@ glance: >-
   Status of the Bebop batteries, and where to record battery and hardware problems. Check it before you pick a battery.
 ---
 
-Keep track of the hardware issues of the Bebops on this page and on [Known Issues](known-issues.md). See [Edit the Wiki](../../../start-here/edit-the-wiki.md).
+Keep track of the hardware issues of the Bebops on this page and on [Known Issues](known-issues.md). See [Edit the Wiki](../../../start-here/more/edit-the-wiki.md).
 
 None of the cycle counts or ages of the LiPos for the Parrot Bebops are known. The following advice is generally given.
 

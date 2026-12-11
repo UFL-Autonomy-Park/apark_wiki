@@ -24,7 +24,7 @@ What a Homebrew should look like, how to set one up and wire the Jetson and othe
 
 --8<-- "rtk-first.md"
 
-[RTK Setup](../../../hardware/rtk-setup.md){ .md-button }
+[RTK Setup](../../../hardware/autonomy-park/rtk-setup.md){ .md-button }
 
 --8<-- "rtk-fix-danger.md"
 
@@ -59,8 +59,8 @@ What a Homebrew should look like, how to set one up and wire the Jetson and othe
 | [Build](build/overview.md) | How the Homebrews were built (kept as reference) |
 | [Maintain](maintain/service-and-repair-manual.md) | Repair, PX4 firmware upgrades, building PX4, and Here4 firmware |
 | [Case Studies](case-studies/porting-the-parameters-to-px4-main.md) | What went wrong, and what we learned |
-| [Jetsons](../../../hardware/jetsons.md) | Using and flashing the Jetsons (in Hardware) |
-| [Radio and RC Setup Guide](../../../hardware/radio-and-rc-setup-guide.md) | The legacy FrSky radio setup (in Hardware) |
+| [Jetsons](../../../hardware/autonomy-park/jetsons.md) | Using and flashing the Jetsons (in Hardware) |
+| [Radio and RC Setup Guide](../../../hardware/autonomy-park/radio-and-rc-setup-guide.md) | The legacy FrSky radio setup (in Hardware) |
 
 ## Manuals
 

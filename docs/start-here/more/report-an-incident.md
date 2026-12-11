@@ -25,8 +25,8 @@ Do these in order:
 
 ## LiPo Fire
 
-Get away and call 911. Do not try to fight it. Never use an extinguisher, water, or sand. See [Lab Rules](lab-rules.md#lipo-batteries).
+Get away and call 911. Do not try to fight it. Never use an extinguisher, water, or sand. See [Lab Rules](../essentials/lab-rules.md#lipo-batteries).
 
 ## After a Crash
 
-Never enter the net while a quadcopter is armed. See [Lab Rules](lab-rules.md#flying).
+Never enter the net while a quadcopter is armed. See [Lab Rules](../essentials/lab-rules.md#flying).

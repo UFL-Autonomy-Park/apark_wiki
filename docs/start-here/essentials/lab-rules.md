@@ -22,7 +22,7 @@ glance: >-
 * **Every robot must have an RC with a kill switch.** For quadcopters, a disarm switch **is not enough**. For ground robots, this means a dead-man switch is required.
 * **Keep things nice.** When done working, put all robots and equipment away, close the blinds, clean up, and turn off all lights.
 * **Never enter the net with a live robot.** An armed but crashed quadcopter is a good example. If you cannot remotely kill a robot, that is **your failure to follow the rules** and good coding practices. Wait for the battery to die. **Never** try and manually overpower it!
-* **Report all crashes and injuries to Dr. Kamalapurkar.** See [Report an Incident](report-an-incident.md).
+* **Report all crashes and injuries to Dr. Kamalapurkar.** See [Report an Incident](../more/report-an-incident.md).
 
 ## Flying
 
@@ -54,5 +54,5 @@ glance: >-
 * **Replace the iron in the holder and turn it off when done.** It's a fire risk.
 
 [Safety](safety.md){ .md-button }
-[Report an Incident](report-an-incident.md){ .md-button }
+[Report an Incident](../more/report-an-incident.md){ .md-button }
 [Contacts](contacts.md){ .md-button }

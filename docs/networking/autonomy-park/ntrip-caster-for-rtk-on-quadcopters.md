@@ -8,10 +8,10 @@ glance: >-
 ---
 
 !!! note "Reference Only"
-    This page is for reference. The Autonomy Park's `discovery` computer (see [IP Reservations](ip-reservations.md)) is already set up as the caster described below. You do not need to follow these steps to use RTK. To use RTK on a robot, see [RTK Setup](../hardware/rtk-setup.md).
+    This page is for reference. The Autonomy Park's `discovery` computer (see [IP Reservations](../both-labs/ip-reservations.md)) is already set up as the caster described below. You do not need to follow these steps to use RTK. To use RTK on a robot, see [RTK Setup](../../hardware/autonomy-park/rtk-setup.md).
 
 !!! warning "A Username and Password Are Required"
-    The caster will not start without a username and password. Every command below that starts it has them in the stream path as `<username>:<password>`. Replace both with the real values, which are not on the wiki: see [Contacts](../start-here/essentials/contacts.md). Every client needs the same pair.
+    The caster will not start without a username and password. Every command below that starts it has them in the stream path as `<username>:<password>`. Replace both with the real values, which are not on the wiki: see [Contacts](../../start-here/essentials/contacts.md). Every client needs the same pair.
 
 This is the setup that is running on the `discovery` computer (Ubuntu 22.04, RTKLIB `str2str`), written up with the fixes found along the way, a section on the required username and password, and a section for undoing everything. It was last written up on 2026-10-16.
 

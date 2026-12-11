@@ -30,7 +30,7 @@ Read [Known Issues](known-issues.md) before you fly: it has the condition of eac
 
 [Known Issues](known-issues.md){ .md-button }
 
-Battery status is on [Batteries](batteries.md). The addresses are on [IP Reservations](../../../networking/ip-reservations.md).
+Battery status is on [Batteries](batteries.md). The addresses are on [IP Reservations](../../../networking/both-labs/ip-reservations.md).
 
 ## Set Up
 

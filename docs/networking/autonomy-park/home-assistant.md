@@ -11,9 +11,9 @@ Home Assistant shows whether the Autonomy Park's equipment is up. It runs as an 
 
 [Open Home Assistant](http://192.168.1.32:30027){ .md-button }
 
-The Autonomy Park computer also has a Home Assistant bookmark in Chrome. To get a login, see [Contacts](../start-here/essentials/contacts.md).
+The Autonomy Park computer also has a Home Assistant bookmark in Chrome. To get a login, see [Contacts](../../start-here/essentials/contacts.md).
 
-![The Home Assistant dashboard: six computers marked Connected, wind speed and air pressure, the weather forecast, the TrueNAS uptime, CPU, free disk and RAM, the Superman UPS load and battery, and a Climate card that reads "Entity not found".](../images/networking/home-assistant.jpg){ width="60%" }
+![The Home Assistant dashboard: six computers marked Connected, wind speed and air pressure, the weather forecast, the TrueNAS uptime, CPU, free disk and RAM, the Superman UPS load and battery, and a Climate card that reads "Entity not found".](../../images/networking/home-assistant.jpg){ width="60%" }
 
 *The Home Assistant dashboard, 2026-12-08.*
 
@@ -24,7 +24,7 @@ The Autonomy Park computer also has a Home Assistant bookmark in Chrome. To get 
 | NAS | Pool and boot-pool health, disk temperatures, CPU, RAM, free space, uptime, file-sharing services, its apps | TrueNAS integration (installed through HACS) | ✅ Works | 2026-12-08 |
 | Computers | Connected or not, for Atlas, Observer, Superman, Discovery, Workstation and the Lorex NVR | Ping | ✅ Works. A computer that is switched off shows as not connected | 2026-12-08 |
 | UPSs | Status, battery charge and load of two UPSs | Network UPS Tools (NUT) | ✅ Works | 2026-12-08 |
-| Security cameras | Live pictures from NVR channels 1–4, 7–9 and 11–16. Channels 5, 6 and 10 have no camera | Generic Camera, from the [Lorex NVR](../hardware/security-cameras.md) | ✅ Works | 2026-12-08 |
+| Security cameras | Live pictures from NVR channels 1–4, 7–9 and 11–16. Channels 5, 6 and 10 have no camera | Generic Camera, from the [Lorex NVR](../../hardware/autonomy-park/security-cameras.md) | ✅ Works | 2026-12-08 |
 | Weather forecast | Forecast, temperature and humidity at the Park | Met.no | ✅ Works | 2026-12-08 |
 
 ## What Does Not Work
@@ -32,8 +32,8 @@ The Autonomy Park computer also has a Home Assistant bookmark in Chrome. To get 
 | Item | Status | Last Updated |
 |---|---|---|
 | GE air conditioner | ❌ The GE Home (SmartHQ) integration does not load on Home Assistant 2026.10, so it was removed. The air conditioner itself works; use the SmartHQ app or its own controls. Not being fixed. The dashboard's Climate card reads "Entity not found" | 2026-12-08 |
-| Weather station | Removed on purpose. Read the wind and pressure with the `weather_package` (see [Weather Station](../hardware/weather-station.md)). The 2026-12-08 screenshot above still shows them | 2026-12-09 |
-| UniFi network equipment | Removed on purpose. Manage the access points and switches in the UniFi network console (see [IP Reservations](ip-reservations.md)) | 2026-12-08 |
+| Weather station | Removed on purpose. Read the wind and pressure with the `weather_package` (see [Weather Station](../../hardware/autonomy-park/weather-station.md)). The 2026-12-08 screenshot above still shows them | 2026-12-09 |
+| UniFi network equipment | Removed on purpose. Manage the access points and switches in the UniFi network console (see [IP Reservations](../both-labs/ip-reservations.md)) | 2026-12-08 |
 
 !!! note "No Automatic Backups"
     Home Assistant does not back up its own settings automatically. This is on purpose.
@@ -41,4 +41,4 @@ The Autonomy Park computer also has a Home Assistant bookmark in Chrome. To get 
 ## Versions
 
 * **Home Assistant:** 2026.10.2, installed as a container (the TrueNAS Home Assistant app).
-* **The NAS:** TrueNAS Scale 24.10 (ElectricEel). See [Computing Hardware](../hardware/computing-hardware.md).
+* **The NAS:** TrueNAS Scale 24.10 (ElectricEel). See [Computing Hardware](../../hardware/autonomy-park/computing-hardware.md).

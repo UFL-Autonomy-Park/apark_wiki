@@ -76,7 +76,7 @@ uv --version
 
 ## Get the Wiki
 
-You need access to the [UFL-Autonomy-Park](https://github.com/UFL-Autonomy-Park/) GitHub organization. Ask one of the people on the [Contacts](essentials/contacts.md) page to add you.
+You need access to the [UFL-Autonomy-Park](https://github.com/UFL-Autonomy-Park/) GitHub organization. Ask one of the people on the [Contacts](../essentials/contacts.md) page to add you.
 
 Clone the repository:
 
@@ -134,13 +134,13 @@ Use paths relative to the page you are editing.
 A PDF sits in the same folder as the page that uses it and is linked by file name:
 
 ```markdown
-[Battery Manual](tattu-manual.pdf)
+[Battery Manual](../tattu-manual.pdf)
 ```
 
 An image goes in `docs/images/`, in a folder named for its topic. From a page in `docs/start-here/`, the path looks like this:
 
 ```markdown
-![Autonomy Park robots](../images/index/robot-banner.jpg)
+![Autonomy Park robots](../../images/index/robot-banner.jpg)
 ```
 
 Count the `../` by how deep the page is. A page in `docs/robots/quadcopters/homebrew/` needs `../../../images/` at the start of the path. If an image does not show up in the preview, the number of `../` is almost always the reason. Always write alt text (the text in the square brackets) that says what the picture shows.
@@ -148,7 +148,7 @@ Count the `../` by how deep the page is. A page in `docs/robots/quadcopters/home
 Another page is linked by its `.md` file:
 
 ```markdown
-[Configure the Bebop network](../robots/quadcopters/parrot-bebop-2/connecting-to-wifi.md)
+[Configure the Bebop network](../../robots/quadcopters/parrot-bebop-2/connecting-to-wifi.md)
 ```
 
 ## Large Files (Git LFS)

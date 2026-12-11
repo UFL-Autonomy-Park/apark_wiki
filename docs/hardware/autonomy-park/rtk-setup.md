@@ -13,7 +13,7 @@ glance: >-
 
 Our ground station is an Emlid Reach RS3. It is configured from the Emlid Flow mobile app.
 
-![An Emlid Reach RS3 GNSS receiver beside its black carrying case, a USB cable, and an antenna.](../images/facilities/emlid-reach-rs3.jpg){ width="50%" }
+![An Emlid Reach RS3 GNSS receiver beside its black carrying case, a USB cable, and an antenna.](../../images/facilities/emlid-reach-rs3.jpg){ width="50%" }
 
 *The Emlid Reach RS3 (product image).*
 
@@ -70,17 +70,17 @@ The screenshots below are the same settings in the app.
 
 <div class="grid cards" markdown>
 
-![Emlid Flow Receivers screen showing the receiver, its Wi-Fi network, and the base outputs.](../images/facilities/emlid-flow-home.jpg){ width="60%" }
+![Emlid Flow Receivers screen showing the receiver, its Wi-Fi network, and the base outputs.](../../images/facilities/emlid-flow-home.jpg){ width="60%" }
 
-![Emlid Flow settings screen.](../images/facilities/emlid-flow-settings.jpg){ width="60%" }
+![Emlid Flow settings screen.](../../images/facilities/emlid-flow-settings.jpg){ width="60%" }
 
-![Base output 1 set to TCP server on localhost port 9000.](../images/facilities/emlid-flow-base-output-1.jpg){ width="60%" }
+![Base output 1 set to TCP server on localhost port 9000.](../../images/facilities/emlid-flow-base-output-1.jpg){ width="60%" }
 
-![Base output 2 set to LoRa radio at 920.0 MHz.](../images/facilities/emlid-flow-base-output-2.jpg){ width="60%" }
+![Base output 2 set to LoRa radio at 920.0 MHz.](../../images/facilities/emlid-flow-base-output-2.jpg){ width="60%" }
 
-![RTCM3 messages and their rates.](../images/facilities/emlid-flow-rtcm3.jpg){ width="60%" }
+![RTCM3 messages and their rates.](../../images/facilities/emlid-flow-rtcm3.jpg){ width="60%" }
 
-![Base settings with manual coordinates and antenna height.](../images/facilities/emlid-flow-base-settings.jpg){ width="60%" }
+![Base settings with manual coordinates and antenna height.](../../images/facilities/emlid-flow-base-settings.jpg){ width="60%" }
 
 </div>
 
@@ -100,7 +100,7 @@ Our ground station is the Emlid Reach RS3 [above](#ground-station). The rovers, 
 | EMLID-M-003 | ❌ | Reach M+ | 2026-12-07 |
 | EMLID-M-004 | ❌ | Reach M+ | 2026-12-07 |
 
-![An Emlid Reach M+ RTK GNSS module, a small black box, wired to a separate Emlid LoRa radio with a black antenna.](../images/facilities/emlid-reach-m-plus.jpg){ width="50%" }
+![An Emlid Reach M+ RTK GNSS module, a small black box, wired to a separate Emlid LoRa radio with a black antenna.](../../images/facilities/emlid-reach-m-plus.jpg){ width="50%" }
 
 *The Emlid Reach M+ with its LoRa radio (stock image).*
 
@@ -134,21 +134,21 @@ These are the settings of one of the rover Emlid RS+ units in the Emlid Flow app
 
 <div class="grid cards" markdown>
 
-![Emlid Flow Receivers screen showing the connected rover Emlid RS 002, an RS+, with its correction input and Wi-Fi network, and the TowerBaseStation RS3 listed as available.](../images/facilities/emlid-rover-home.jpg){ width="60%" }
+![Emlid Flow Receivers screen showing the connected rover Emlid RS 002, an RS+, with its correction input and Wi-Fi network, and the TowerBaseStation RS3 listed as available.](../../images/facilities/emlid-rover-home.jpg){ width="60%" }
 
-![The rover's Correction input screen with LoRa radio selected at 920.0 MHz and receiving corrections.](../images/facilities/emlid-rover-correction-input.jpg){ width="60%" }
+![The rover's Correction input screen with LoRa radio selected at 920.0 MHz and receiving corrections.](../../images/facilities/emlid-rover-correction-input.jpg){ width="60%" }
 
-![The rover's Settings screen listing Base output 2, Bluetooth, GNSS settings, and position streaming.](../images/facilities/emlid-rover-settings.jpg){ width="60%" }
+![The rover's Settings screen listing Base output 2, Bluetooth, GNSS settings, and position streaming.](../../images/facilities/emlid-rover-settings.jpg){ width="60%" }
 
-![Position streaming 1 set to Serial, USB to PC, 57600, NMEA.](../images/facilities/emlid-rover-position-streaming-1.jpg){ width="60%" }
+![Position streaming 1 set to Serial, USB to PC, 57600, NMEA.](../../images/facilities/emlid-rover-position-streaming-1.jpg){ width="60%" }
 
-![Position streaming 2 set to TCP server on localhost port 9001, NMEA.](../images/facilities/emlid-rover-position-streaming-2.jpg){ width="60%" }
+![Position streaming 2 set to TCP server on localhost port 9001, NMEA.](../../images/facilities/emlid-rover-position-streaming-2.jpg){ width="60%" }
 
 </div>
 
 ## How Corrections Reach the Robots
 
-![A diagram of two paths from the Emlid RS3 ground station: LoRa radio directly to a ground robot, and over the local network to the RTKLib caster on the discovery server and then to an NTRIP client on a quadcopter's Jetson, through MAVROS to the flight controller and over UAVCAN to the GPS.](../images/facilities/rtk-overview.svg){ width="80%" }
+![A diagram of two paths from the Emlid RS3 ground station: LoRa radio directly to a ground robot, and over the local network to the RTKLib caster on the discovery server and then to an NTRIP client on a quadcopter's Jetson, through MAVROS to the flight controller and over UAVCAN to the GPS.](../../images/facilities/rtk-overview.svg){ width="80%" }
 
 *How RTK corrections reach ground robots (LoRa) and quadcopters (local NTRIP and a caster).*
 
@@ -161,14 +161,14 @@ This dual system was not chosen because Wi-Fi or the caster would get saturated 
 
 ### The RTKLib Caster
 
-Corrections are served by RTKLib running on the discovery server computer. An NTRIP client on each quadcopter's companion computer publishes them to `<mavros_namespace>/mavros/gps_rtk/send_rtcm`. Serving RTK through QGC does not work: see [PX4 Configuration](../robots/quadcopters/homebrew/px4-configuration.md).
+Corrections are served by RTKLib running on the discovery server computer. An NTRIP client on each quadcopter's companion computer publishes them to `<mavros_namespace>/mavros/gps_rtk/send_rtcm`. Serving RTK through QGC does not work: see [PX4 Configuration](../../robots/quadcopters/homebrew/px4-configuration.md).
 
 **Use the RTKLib caster, never the RS3's embedded caster.**
 
-The caster is already running. For how it was built, see [NTRIP Caster for RTK on Quadcopters](../networking/ntrip-caster-for-rtk-on-quadcopters.md) (reference only).
+The caster is already running. For how it was built, see [NTRIP Caster for RTK on Quadcopters](../../networking/autonomy-park/ntrip-caster-for-rtk-on-quadcopters.md) (reference only).
 
 * **RTKLib version:** 2.4.3. It is very stable and has not needed an update since 2020.
-* **RTKLib configuration:** the access details for getting corrections from the RTKLib caster are in the `homebrew_docker` repository. They are not published on the wiki. See [GitHub Access](../start-here/access/github-access.md).
+* **RTKLib configuration:** the access details for getting corrections from the RTKLib caster are in the `homebrew_docker` repository. They are not published on the wiki. See [GitHub Access](../../start-here/access/github-access.md).
 * **Indoor Lab:** the Indoor Lab has no RTKLib caster. Nothing indoors needs RTK: the Bebops are the only indoor quadcopters.
 
 ## Knowing the Fix Is Good

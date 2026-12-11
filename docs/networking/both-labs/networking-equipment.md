@@ -15,7 +15,7 @@ All our networking equipment is Ubiquiti. It is managed in the UniFi network con
 
 ### How It Connects
 
-The gateway (Dream Machine Special Edition) gets its Internet from Starlink. The Starlink dish is on the weather tower (see [Weather Station](../hardware/weather-station.md)). Everything else hangs off it, as a tree:
+The gateway (Dream Machine Special Edition) gets its Internet from Starlink. The Starlink dish is on the weather tower (see [Weather Station](../../hardware/autonomy-park/weather-station.md)). Everything else hangs off it, as a tree:
 
 * **Dream Machine Special Edition** (the gateway)
     * port 1: U7 Pro Outdoor Front

@@ -27,13 +27,13 @@ The Indoor Lab's motion capture runs on OptiTrack Motive, version 2.0.2.
 
 ## Mocap Tutorial Video
 
-The [video on the Bebop Overview](../robots/quadcopters/parrot-bebop-2/overview.md#mocap-and-autonomy-video) shows how to set up motion capture and run offboard autonomy on the Bebops.
+The [video on the Bebop Overview](../../robots/quadcopters/parrot-bebop-2/overview.md#mocap-and-autonomy-video) shows how to set up motion capture and run offboard autonomy on the Bebops.
 
 ## The Cameras
 
 The Indoor Lab has 20 OptiTrack Prime 17W cameras mounted. There may be spares, but nobody knows where they are right now.
 
-![An OptiTrack Prime 17W camera: a black square face with a lens ringed by LEDs and a blue light ring.](../images/hardware/optitrack-prime-17w.jpg){ width="50%" }
+![An OptiTrack Prime 17W camera: a black square face with a lens ringed by LEDs and a blue light ring.](../../images/hardware/optitrack-prime-17w.jpg){ width="50%" }
 
 *The OptiTrack Prime 17W camera (stock image).*
 
@@ -56,16 +56,16 @@ The Motive 2.0.2 installer needs no login to download. Running Motive still need
 1. **Remove all robots with markers from the camera field of view**  
 	- Place the robots in a locker or cover them to avoid interference.
 
-![The OptiTrack CS-200 calibration square with the X axis (red) along one arm, the Z axis (blue) along the other, and the Y axis (green) pointing up from the corner.](../images/facilities/optitrack-cs-200-axes.jpg){ align="center" width="50%" }
+![The OptiTrack CS-200 calibration square with the X axis (red) along one arm, the Z axis (blue) along the other, and the Y axis (green) pointing up from the corner.](../../images/facilities/optitrack-cs-200-axes.jpg){ align="center" width="50%" }
 
-![Calibration Wand](../images/facilities/wand.jpg){ align="center" width="50%" }
+![Calibration Wand](../../images/facilities/wand.jpg){ align="center" width="50%" }
 
 2. **Set the OptiTrack reference**
 	- Obtain the **wand** and the **OptiTrack calibration square**.
 	- Place the OptiTrack at the lab coordinate origin.
 	- Align the square so its axes match the lab coordinate axes.
 
-![OptiTrack Square Placement](../images/facilities/optitrack.jpg){ align="center" width="50%" }
+![OptiTrack Square Placement](../../images/facilities/optitrack.jpg){ align="center" width="50%" }
    
 3. **Start wanding**
 	- Launch **Motive**.

@@ -24,7 +24,7 @@ To connect to a network, right-click (Windows) or click (macOS) on the the syste
 
 **IMPORTANT:** You must enable "Allow Default Route Override" and "Allow DNS Configuration". This will allow ZeroTier to redirect your network traffic through the ZeroTier network first rather than your default. 
 
-![The ZeroTier network settings with Allow Default Route Override and Allow DNS Configuration checked.](../images/computing/vpn-config.png){ width="60%" }
+![The ZeroTier network settings with Allow Default Route Override and Allow DNS Configuration checked.](../../images/computing/vpn-config.png){ width="60%" }
 
 *The two ZeroTier settings to enable.*
 

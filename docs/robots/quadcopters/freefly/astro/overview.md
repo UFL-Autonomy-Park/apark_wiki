@@ -19,7 +19,7 @@ How flying an Astro manually works, and how autonomy works on the Astros.
 
 --8<-- "rtk-first.md"
 
-[RTK Ground Station](../../../../hardware/rtk-setup.md){ .md-button }
+[RTK Ground Station](../../../../hardware/autonomy-park/rtk-setup.md){ .md-button }
 [Astro RTK Setup](rtk-setup.md){ .md-button }
 
 --8<-- "rtk-fix-danger.md"

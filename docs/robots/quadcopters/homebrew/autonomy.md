@@ -11,7 +11,7 @@ Everything on this page runs on Linux.
 
 --8<-- "rtk-first.md"
 
-[RTK Setup](../../../hardware/rtk-setup.md){ .md-button }
+[RTK Setup](../../../hardware/autonomy-park/rtk-setup.md){ .md-button }
 
 --8<-- "good-fix-quadcopter.md"
 

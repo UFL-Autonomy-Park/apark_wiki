@@ -21,7 +21,7 @@ glance: >-
 !!! note "No License Is Needed"
     A license is not required to use third-party RTK corrections, such as the ones from our Emlid RS3 ground station. The Auterion RTK license is only for Auterion's own corrections.
 
-Before this, read [RTK Setup](../../../../hardware/rtk-setup.md): the ground station must be on.
+Before this, read [RTK Setup](../../../../hardware/autonomy-park/rtk-setup.md): the ground station must be on.
 
 ## The NTRIP Client App
 

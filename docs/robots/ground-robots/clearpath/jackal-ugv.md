@@ -15,7 +15,7 @@ glance: >-
 
 --8<-- "rtk-first.md"
 
-[RTK Setup](../../../hardware/rtk-setup.md){ .md-button }
+[RTK Setup](../../../hardware/autonomy-park/rtk-setup.md){ .md-button }
 
 ## Our Jackals
 

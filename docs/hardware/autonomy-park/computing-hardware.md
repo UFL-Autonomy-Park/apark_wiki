@@ -7,7 +7,7 @@ glance: >-
   The specifications and roles of the Autonomy Park's computers and the NAS. Look here to pick the right machine for a job.
 ---
 
-![A tall black server rack with a glass door, its open side showing shelves of equipment, a keyboard, and coiled cables.](../images/computing/server-rack.jpg){ width="40%" }
+![A tall black server rack with a glass door, its open side showing shelves of equipment, a keyboard, and coiled cables.](../../images/computing/server-rack.jpg){ width="40%" }
 
 *The server rack.*
 
