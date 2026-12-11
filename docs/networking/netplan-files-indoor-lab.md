@@ -7,6 +7,9 @@ glance: >-
   The Indoor Lab network has no Internet, so every computer needs a special netplan file. Follow this page to set one up.
 ---
 
+!!! note "Reference Only"
+    This page is for reference.
+
 Everything on this page runs on a Linux computer.
 
 Our lab's LAN is not connected to the Internet, so each computer needs a special netplan file such that all DNS traffic goes to UF but all robot traffic stays on our private LAN. Our LAN has a WiFi component. While it can be joined, this is only for robots (unless you have two WiFi cards somehow).

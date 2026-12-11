@@ -1,12 +1,15 @@
 ---
 title: Chrony Time Sync
 author: Max Gardenswartz
-updated: 2026-11-06
+updated: 2026-12-10
 status: active
 applies_to: [apark]
 glance: >-
   Every computer that runs our ROS 2 nodes syncs its clock with chrony to the discovery server, which serves time to the Autonomy Park network. How to set up the server and the clients.
 ---
+
+!!! note "Reference Only"
+    This page is for reference. The discovery server and the lab computers that run ROS 2 nodes already run chrony as described below.
 
 Every computer that runs ROS 2 nodes for the lab runs **chrony**: the Homebrew Jetsons, the ground station computers, and the discovery server. The discovery server (`192.168.1.201` on the Autonomy Park network) is the time server. It syncs to the internet and serves time to the network. Everything else syncs to it.
 
