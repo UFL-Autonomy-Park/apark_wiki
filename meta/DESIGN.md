@@ -31,7 +31,7 @@ Organize by what the reader is trying to do, not by who owns the hardware.
 | **Software** | What we install and how: software list, flight practice, GitHub guide, virtual machines, simulation, upgrades |
 
 - Explicit `nav:` in `mkdocs.yml`, with top-level tabs. Folders mirror it: `start-here/` (with `access/`), `robots/`, `hardware/`, `networking/`, `software/`.
-- A tab may have a landing page: an `index.md` in the tab's folder, listed first and without a title in its `nav:` group (`navigation.indexes` is on). The Robots landing page is the model: pictures, names and place tags, minimal text, no links (the navigation bar does that job).
+- A tab may have a landing page: an `index.md` in the tab's folder, listed first and without a title in its `nav:` group (`navigation.indexes` is on), so the tab opens it. List it a second time, right after, as `Overview: <tab>/index.md`, so the sidebar also links to it. The Robots landing page is the model: pictures, names and place tags, minimal text, no links (the navigation bar does that job).
 
 ## Two Facilities, Always Say Which
 
