@@ -23,7 +23,7 @@ To get access to the lists, see [Contacts](../start-here/contacts.md).
 Every device on the Autonomy Park and Indoor Lab networks should have a fixed IP address, listed on its lab's sheet above. Both labs have UniFi (Ubiquiti) Wi-Fi systems, managed in the UniFi network console. On each network, the router (gateway) login portal is at `192.168.1.1`. To get access to it, see [Contacts](../start-here/contacts.md).
 
 !!! note "Netplan Is Indoor Lab Only"
-    The Autonomy Park does not use netplan files. The Indoor Lab computers also need them: see [Networking Setup (Indoor Lab)](networking-setup-indoor-lab.md).
+    The Autonomy Park does not use netplan files. The Indoor Lab computers also need them: see [Netplan Files (Indoor Lab)](netplan-files-indoor-lab.md).
 
 !!! warning "Jetsons: Set the IP Before the Hostname"
     Set a Jetson's IP address before you change its hostname.

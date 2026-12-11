@@ -24,7 +24,7 @@ A Jetson lets a robot run high-compute autonomous programs on board, instead of 
 
 Most Jetsons are already flashed. To use one, connect it to Ethernet and SSH in, finding its IP address on the Client Devices page of the UniFi gateway. Or connect a keyboard, mouse, and monitor. The Jetsons' IP addresses are on [IP Reservations](../networking/ip-reservations.md).
 
-A Jetson in the Indoor Lab needs Ethernet with Internet access, or its Wi-Fi changed, to download anything: the Indoor Lab network has no Internet. See [Networking Setup (Indoor Lab)](../networking/networking-setup-indoor-lab.md).
+A Jetson in the Indoor Lab needs Ethernet with Internet access, or its Wi-Fi changed, to download anything: the Indoor Lab network has no Internet. See [Netplan Files (Indoor Lab)](../networking/netplan-files-indoor-lab.md).
 
 To pull logs and speed up debugging on a Jetson with an AI agent, see [AI for Debugging Jetsons](../software/ai-for-debugging-jetsons.md).
 

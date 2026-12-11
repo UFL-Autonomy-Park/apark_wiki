@@ -89,7 +89,7 @@ glance: >-
 
 ## Indoor Lab
 
-[![Plan of the Indoor Lab: four desktop computers along the east wall, three Ubuntu and one Windows, all wired to one router and access point with no Internet; robots join that router over Wi-Fi, and the Ubuntu computers also reach the Internet over eduroam.](../images/networking/indoor-lab-network.svg){ .off-glb }](networking-setup-indoor-lab.md)
+[![Plan of the Indoor Lab: four desktop computers along the east wall, three Ubuntu and one Windows, all wired to one router and access point with no Internet; robots join that router over Wi-Fi, and the Ubuntu computers also reach the Internet over eduroam.](../images/networking/indoor-lab-network.svg){ .off-glb }](netplan-files-indoor-lab.md)
 
 </div>
 

@@ -63,7 +63,7 @@ glance: >-
 
 <div class="pic-card" markdown>
 
-[![An OptiTrack Prime 17W camera: a black square face with a lens ringed by LEDs and a blue light ring.](../images/hardware/optitrack-prime-17w.jpg){ .off-glb }](mocap-calibration.md)
+[![An OptiTrack Prime 17W camera: a black square face with a lens ringed by LEDs and a blue light ring.](../images/hardware/optitrack-prime-17w.jpg){ .off-glb }](mocap-calibration-indoor-lab.md)
 
 **OptiTrack Motion Capture**
 
@@ -93,7 +93,7 @@ glance: >-
 
 <div class="pic-card" markdown>
 
-[![A Unitree robot dog hanging by a strap from the crossbar of an aluminum frame, its feet just off the floor.](../images/ground-robots/unitree-harness.jpg){ .off-glb }](harness.md)
+[![A Unitree robot dog hanging by a strap from the crossbar of an aluminum frame, its feet just off the floor.](../images/ground-robots/unitree-harness.jpg){ .off-glb }](unitree-harness.md)
 
 **Robot Dog Harness**
 

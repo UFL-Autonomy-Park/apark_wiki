@@ -15,7 +15,7 @@ glance: >-
 
 *Left: the Go1, the small dog. Right: the B1, the large dog.*
 
-To test a low-level motor controller on the Go1 safely, use the [Harness](../../../hardware/harness.md).
+To test a low-level motor controller on the Go1 safely, use the [Unitree Harness](../../../hardware/unitree-harness.md).
 
 Go1 is the smaller of the two quadrupeds available. It can be carried by a single person and has a runtime of about 10 minutes with all sensors enabled and high Jetson utilization.
 

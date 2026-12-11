@@ -1,7 +1,7 @@
 ---
-title: Harness
+title: Unitree Harness
 author: Max Gardenswartz, Wyatt Cross
-updated: 2026-11-18
+updated: 2026-12-10
 applies_to: [indoor-lab]
 glance: >-
   A harness lets you test a low-level motor controller (for example, reinforcement learning) on a Go1 or B1 safely.

@@ -116,40 +116,40 @@ nav:
   - Hardware:
       - hardware/index.md
       - Overview: hardware/index.md
-      - Computing Hardware: hardware/computing-hardware.md
+      - RTK Setup: hardware/rtk-setup.md
       - Jetsons: hardware/jetsons.md
+      - Computing Hardware: hardware/computing-hardware.md
       - Radio and RC Setup Guide: hardware/radio-and-rc-setup-guide.md
       - Wireless Controllers: hardware/wireless-controllers.md
-      - RTK Setup: hardware/rtk-setup.md
-      - Mocap Calibration: hardware/mocap-calibration.md
+      - Mocap Calibration (Indoor Lab): hardware/mocap-calibration-indoor-lab.md
       - Security Cameras: hardware/security-cameras.md
       - Weather Station: hardware/weather-station.md
-      - Harness: hardware/harness.md
+      - Unitree Harness: hardware/unitree-harness.md
       - Miscellaneous Equipment: hardware/miscellaneous-equipment.md
   - Networking:
       - networking/index.md
       - Overview: networking/index.md
       - Networking Equipment: networking/networking-equipment.md
-      - Networking Setup (Indoor Lab): networking/networking-setup-indoor-lab.md
       - IP Reservations: networking/ip-reservations.md
-      - Chrony Time Sync: networking/chrony-time-sync.md
       - ZeroTier VPN Install: networking/zerotier-vpn-install.md
       - File Backup Server: networking/file-backup-server.md
       - Home Assistant: networking/home-assistant.md
+      - Netplan Files (Indoor Lab): networking/netplan-files-indoor-lab.md
       - NTRIP Caster for RTK on Quadcopters: networking/ntrip-caster-for-rtk-on-quadcopters.md
+      - Chrony Time Sync: networking/chrony-time-sync.md
   - Software:
       - software/index.md
       - Overview: software/index.md
+      - Autonomy Park SITL: software/autonomy-park-sitl.md
       - Software We Use: software/software-we-use.md
       - Installation Help: software/installation-help.md
       - Quadcopter Flight Practice: software/quadcopter-flight-practice.md
-      - Upgrading ROS 2: software/upgrading-ros-2.md
       - AI for Debugging Jetsons: software/ai-for-debugging-jetsons.md
       - GitHub Contribution Guide: software/github-contribution-guide.md
       - Ubuntu in VMware: software/ubuntu-in-vmware.md
       - Ubuntu in VirtualBox: software/ubuntu-in-virtualbox.md
       - What Is Safe to Upgrade: software/what-is-safe-to-upgrade.md
-      - Autonomy Park SITL: software/autonomy-park-sitl.md
+      - Upgrading ROS 2: software/upgrading-ros-2.md
 
 validation:
   links:
