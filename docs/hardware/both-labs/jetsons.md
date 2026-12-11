@@ -1,10 +1,10 @@
 ---
 title: Jetsons
 author: "Max Gardenswartz, Wyatt Cross, Willie Warke"
-updated: 2026-11-10
+updated: 2026-12-10
 status: draft
 status_note: Not a complete inventory. No one has counted the Jetsons yet. Only the Jetsons with reserved IP addresses are listed.
-applies_to: [apark]
+applies_to: [apark, indoor-lab]
 glance: >-
   What the Jetsons are, how to use one that is already set up, and how to flash a new Jetson Orin Nano with JetPack 6.0 rev 2. The full count and labels are still to be done.
 ---

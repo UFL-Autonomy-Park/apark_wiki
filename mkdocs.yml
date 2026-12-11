@@ -129,13 +129,13 @@ nav:
       - hardware/index.md
       - Overview: hardware/index.md
       - Both Labs:
+          - Jetsons: hardware/both-labs/jetsons.md
           - Wireless Controllers: hardware/both-labs/wireless-controllers.md
       - Indoor Lab:
           - Mocap Calibration (Indoor Lab): hardware/indoor-lab/mocap-calibration-indoor-lab.md
           - Unitree Harness: hardware/indoor-lab/unitree-harness.md
       - Autonomy Park:
           - RTK Setup: hardware/autonomy-park/rtk-setup.md
-          - Jetsons: hardware/autonomy-park/jetsons.md
           - Computing Hardware: hardware/autonomy-park/computing-hardware.md
           - Radio and RC Setup Guide: hardware/autonomy-park/radio-and-rc-setup-guide.md
           - Security Cameras: hardware/autonomy-park/security-cameras.md

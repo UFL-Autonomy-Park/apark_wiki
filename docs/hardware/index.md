@@ -23,7 +23,7 @@ glance: >-
 
 <div class="pic-card" markdown>
 
-[![An NVIDIA Jetson AGX Orin, a gray box with a slatted top, next to a Jetson Orin Nano developer kit, a small board with a black fan.](../images/hardware/jetson-agx-orin-and-orin-nano.jpg){ .off-glb }](autonomy-park/jetsons.md)
+[![An NVIDIA Jetson AGX Orin, a gray box with a slatted top, next to a Jetson Orin Nano developer kit, a small board with a black fan.](../images/hardware/jetson-agx-orin-and-orin-nano.jpg){ .off-glb }](both-labs/jetsons.md)
 
 **NVIDIA Jetson AGX Orin and Orin Nano**
 
