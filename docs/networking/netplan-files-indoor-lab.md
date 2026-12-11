@@ -4,11 +4,11 @@ author: "Max Gardenswartz, Brandon Fallin"
 updated: 2026-12-10
 applies_to: [indoor-lab]
 glance: >-
-  The Indoor Lab network has no Internet, so every computer needs a special netplan file. Follow this page to set one up.
+  The Indoor Lab network has no Internet, so every Ubuntu computer needs a special netplan file. This page records how they are set up.
 ---
 
 !!! note "Reference Only"
-    This page is for reference.
+    This page is for reference. Every Indoor Lab computer already has its netplan file, except the Windows motion-capture computer, which does not need one.
 
 Everything on this page runs on a Linux computer.
 
