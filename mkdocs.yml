@@ -39,6 +39,7 @@ nav:
   - Home: index.md
   - Start Here:
       - start-here/index.md
+      - Overview: start-here/index.md
       - Contacts: start-here/contacts.md
       - Safety: start-here/safety.md
       - Report an Incident: start-here/report-an-incident.md
@@ -54,6 +55,7 @@ nav:
       - FAQ: start-here/faq.md
   - Robots:
       - robots/index.md
+      - Overview: robots/index.md
       - Quadcopters:
           - Parrot Bebop 2:
               - Overview: robots/quadcopters/parrot-bebop-2/overview.md
@@ -113,6 +115,7 @@ nav:
           - ROSbot 2 Pro: robots/ground-robots/rosbot-2-pro.md
   - Hardware:
       - hardware/index.md
+      - Overview: hardware/index.md
       - Computing Hardware: hardware/computing-hardware.md
       - Jetsons: hardware/jetsons.md
       - Radio and RC Setup Guide: hardware/radio-and-rc-setup-guide.md
@@ -125,6 +128,7 @@ nav:
       - Miscellaneous Equipment: hardware/miscellaneous-equipment.md
   - Networking:
       - networking/index.md
+      - Overview: networking/index.md
       - Networking Equipment: networking/networking-equipment.md
       - Networking Setup (Indoor Lab): networking/networking-setup-indoor-lab.md
       - IP Reservations: networking/ip-reservations.md
@@ -135,6 +139,7 @@ nav:
       - NTRIP Caster for RTK on Quadcopters: networking/ntrip-caster-for-rtk-on-quadcopters.md
   - Software:
       - software/index.md
+      - Overview: software/index.md
       - Software We Use: software/software-we-use.md
       - Installation Help: software/installation-help.md
       - Quadcopter Flight Practice: software/quadcopter-flight-practice.md
