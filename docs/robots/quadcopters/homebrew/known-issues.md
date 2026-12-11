@@ -1,7 +1,7 @@
 ---
 title: Known Issues
 author: Max Gardenswartz
-updated: 2026-12-09
+updated: 2026-12-10
 status: active
 applies_to: [apark]
 glance: >-
@@ -12,7 +12,7 @@ glance: >-
     If a Homebrew is on but not armed, nothing shuts it off when the battery runs low. You are responsible for watching its battery in QGC and unplugging it, especially if debugging takes hours.
 
 !!! danger "Half of the Homebrews Have Bad Lidar Cables"
-    Half of the Homebrews' lidars were soldered with a custom cable that proved devastating to safe flight. See the [status table](#status-of-each-homebrew) below for which ones, and [Case Study: Lidar and CAN Sensor Burnout](case-studies/lidar-and-can-sensor-burnout.md).
+    Half of the Homebrews' lidars were soldered with a custom cable that proved devastating to safe flight. See the [status table](#status-of-each-homebrew) below for which ones, and [Case Study: Position Mode Instability and Lidar Wiring](case-studies/position-mode-instability-and-lidar-wiring.md).
 
 ## The Homebrew SD Cards Are Slow
 
@@ -35,7 +35,7 @@ There are 21 Homebrews. There is no Homebrew 01.
 | Homebrew 02 | 1.16.2 | ❌ | ❌ | Wired incorrectly; probably burned out | Bad | Has not crashed | Yes | Yes | The flight controller has USB issues, and XRCE topics run slow (94 Hz). The reason is unknown. | 2026-11-06 |
 | Homebrew 03 | 1.16.2 | ✅ | ❌ | Wired incorrectly; probably burned out | None reported | Crashed before | Yes | Yes | Crashed into the net on 2026-10-09 ([why](case-studies/mavros-link-saturation.md)). | 2026-11-06 |
 | Homebrew 04 | 1.16.2 | ✅ | ❌ | Wired incorrectly; probably burned out | None reported | Crashed before | Yes | Yes |  | 2026-11-06 |
-| Homebrew 05 | 1.16.2 | ❌ | ❌ | Wired correctly | Bad | Crashed before | Yes | Yes | A hard fault of unknown cause on 2026-01-30 broke the GPS antenna. | 2026-11-06 |
+| Homebrew 05 | 1.16.2 | ❌ | ❌ | Wired correctly | Bad | Crashed before | Yes | Yes | Retired: one of the three accelerometers in its flight controller is permanently clipped upward ([details](case-studies/position-mode-instability-and-lidar-wiring.md#the-clipped-accelerometer-on-homebrew-05)). A hard fault of unknown cause on 2026-01-30 broke the GPS antenna. | 2026-12-10 |
 | Homebrew 06 | 1.16.2 | ✅ | ❌ | Wired incorrectly | None reported | Has not crashed | Yes | Yes |  | 2026-11-06 |
 | Homebrew 07 | 1.16.2 | ✅ | ❌ | Wired incorrectly | None reported | Has not crashed | Yes | Yes |  | 2026-11-06 |
 | Homebrew 08 | 1.16.2 | ✅ | ✅ | Wired correctly | None reported | Crashed before | Yes | Yes |  | 2026-11-06 |

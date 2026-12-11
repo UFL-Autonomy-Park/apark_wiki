@@ -90,8 +90,7 @@ nav:
                   - "Case Study: Porting the Parameters to PX4 Main": robots/quadcopters/homebrew/case-studies/porting-the-parameters-to-px4-main.md
                   - Example Parameters for PX4 Main: robots/quadcopters/homebrew/case-studies/example-parameters-for-px4-main.md
                   - "Case Study: MAVROS Link Saturation": robots/quadcopters/homebrew/case-studies/mavros-link-saturation.md
-                  - "Case Study: Lidar and CAN Sensor Burnout": robots/quadcopters/homebrew/case-studies/lidar-and-can-sensor-burnout.md
-                  - "Case Study: Position Mode Instability": robots/quadcopters/homebrew/case-studies/position-mode-instability.md
+                  - "Case Study: Position Mode Instability and Lidar Wiring": robots/quadcopters/homebrew/case-studies/position-mode-instability-and-lidar-wiring.md
           - Freefly Astro:
               - Overview: robots/quadcopters/freefly/astro/overview.md
               - Known Issues: robots/quadcopters/freefly/astro/known-issues.md

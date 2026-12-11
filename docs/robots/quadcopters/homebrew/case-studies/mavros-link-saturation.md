@@ -1,7 +1,7 @@
 ---
 title: "Case Study: MAVROS Link Saturation"
 author: Max Gardenswartz
-updated: 2026-11-10
+updated: 2026-12-10
 status: active
 applies_to: [apark]
 glance: >-
@@ -37,4 +37,4 @@ The serial link out of PX4 carries only 40 to 64 KB/s. With all the MAVROS plugi
 ## Related
 
 * The Homebrew 02 flight controller has slow XRCE topics (94 Hz); the cause is unknown. See [Known Issues](../known-issues.md#status-of-each-homebrew).
-* [Case Study: Lidar and CAN Sensor Burnout](lidar-and-can-sensor-burnout.md): the lidar and optical flow on this drone had also failed before the crash.
+* [Case Study: Position Mode Instability and Lidar Wiring](position-mode-instability-and-lidar-wiring.md): the lidar and optical flow on this drone had also failed before the crash, which revealed the lidar wiring problem.
