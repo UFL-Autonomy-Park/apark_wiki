@@ -39,7 +39,7 @@ Auterion Mission Control (AMC) is the ground control software the Astros use. It
 | Astro | AMC version |  Issues | Last Updated |
 | :---: | :--- | :---: | :---: |
 | astro1 | 1.34.21 | No issues | 2026-11-06 |
-| astro2 | N/A | The remote has a weak connection unless it is very close; this began with a software update, and Max is working on a fix. Needs Freefly's help. I accidentally installed a newer version via adb and this caused issues (poor radio connection, newer versions of the app don't function, some PX4 parameters have new maximum values like `BAT_EMERGEN_THR`). Waiting on Freefly support. | 2026-11-10 |
+| astro2 | N/A | The remote has a weak connection unless it is very close; this began with a software update, and Max is working on a fix. Needs Freefly's help. A newer version was accidentally installed via adb, and this caused issues (poor radio connection, newer versions of the app don't function, some PX4 parameters have new maximum values like `BAT_EMERGEN_THR`). Waiting on Freefly support. | 2026-11-10 |
 | astro3 | *Unknown*{ .unknown } | *Unknown*{ .unknown } | 2026-11-06 |
 
 
