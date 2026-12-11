@@ -77,6 +77,20 @@
 .md-typeset .md-button {
   border-radius: 2rem;
 }
+.md-typeset .md-button--primary {
+  border: 0.1rem solid var(--md-primary-fg-color);
+}
+/* Default buttons: outlined in the link color, filled on hover (the theme's default is gray on gray) */
+.md-typeset .md-button:not(.md-button--primary) {
+  background-color: transparent;
+  border: 0.1rem solid var(--md-typeset-a-color);
+  color: var(--md-typeset-a-color);
+}
+.md-typeset .md-button:not(.md-button--primary):is(:hover, :focus) {
+  background-color: var(--md-typeset-a-color);
+  color: var(--md-default-bg-color);
+  opacity: 1;
+}
 
 .md-typeset table:not([class]) {
   display: table;
@@ -211,4 +225,22 @@
   background: #fff;
   border-radius: 0.4rem;
   padding: 0.6rem 1rem;
+}
+
+/* Denser desktop layout: everything is sized in rem, so a smaller root font fits more on screen.
+   The theme's steps are 125% / 137.5% / 150%; these are about 0.84 of each. Phones keep the theme's size. */
+@media screen and (min-width: 76.25em) {
+  html {
+    font-size: 105%;
+  }
+}
+@media screen and (min-width: 100em) {
+  html {
+    font-size: 115%;
+  }
+}
+@media screen and (min-width: 125em) {
+  html {
+    font-size: 125%;
+  }
 }
