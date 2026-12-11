@@ -1,7 +1,7 @@
 ---
 title: Overview
 author: "Max Gardenswartz"
-updated: 2026-12-03
+updated: 2026-12-10
 applies_to: [apark]
 glance: >-
   Quick facts about the Homebrew: physical measurements, manuals, and video guides. Look here when you need a number or a manual.
@@ -35,6 +35,8 @@ What a Homebrew should look like, how to set one up and wire the Jetson and othe
 --8<-- "battery-watch-danger.md"
 
 --8<-- "lidar-wiring-danger.md"
+
+--8<-- "frame-screws-danger.md"
 
 !!! warning "Attaching a Payload"
     Disable `EKF2_OF_CTRL` and `EKF2_RNG_CTRL` if you attach a payload. Move slowly. Do not attach more than 1 kg: this is the tested safe limit.

@@ -60,6 +60,8 @@ Any of three problems, or a mix of them, could have caused this crash:
   <figcaption>Homebrew 05 crash, 2026-01-31: manual flight in Position mode with uncommanded drift and toilet bowling.</figcaption>
 </figure>
 
+--8<-- "frame-screws-danger.md"
+
 ## Enabling the Lidar and Optical Flow
 
 On 2026-05-01 the fleet moved to PX4 1.16.2, and the lidar and optical flow were turned on. Until then they had been off: Max was new to these quadcopters and did not know the sensors were there. Which parameters were off is *Unknown*{ .unknown }: either the driver parameters for the lidar and optical flow, or the estimator parameters `EKF2_RNG_CTRL` and `EKF2_OF_CTRL`, or both. The [Parameters](../parameters.md) template now turns all of them on.

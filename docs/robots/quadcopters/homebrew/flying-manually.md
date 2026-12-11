@@ -1,7 +1,7 @@
 ---
 title: Flying Manually
 author: "Max Gardenswartz"
-updated: 2026-11-10
+updated: 2026-12-10
 applies_to: [apark]
 glance: >-
   How to fly a Homebrew manually: pre-flight, the transmitter's switches, takeoff, in-flight conduct, and landing. Read the warnings first.
@@ -23,6 +23,8 @@ New to flying? Practice in a simulator first.
 --8<-- "flight-modes-danger.md"
 
 --8<-- "lidar-flow-clearance.md"
+
+--8<-- "frame-screws-danger.md"
 
 --8<-- "battery-watch-danger.md"
 
